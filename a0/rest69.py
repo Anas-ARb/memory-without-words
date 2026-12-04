@@ -20,6 +20,11 @@ STD_U, STD_TAU_D, STD_TAU_F = 0.2, 20.0, 1500.0      # P3 Table 1 (audits/2026-1
 # Applied as a shift of the cell's resting level (v_rest - w), which is the same as subtracting w from the input in
 # V += dt (v_rest - V) / tau + (Ie - Ii) dt / tau. Updated once per 1 ms chunk. ADAPT_B = 0 (default): code path unchanged.
 ADAPT_B, ADAPT_TAU = 0.0, 84.9                       # Ecker 2022 tau_w 84.93 ms; b translated per the design note
+# Step 2B-2 (audits/2026-12-05_step2b2_design.md): CCK brake + TORO cells (a0/brake2b2.py) in the rest copy only.
+# BRAKE_MODE None (default): code path unchanged; "weak", "tight" or "nostd": the brake runs beside the circuit and adds
+# its inhibition to the CA3 cells' inhibitory current once per 1 ms chunk.
+BRAKE_MODE = None
+_BRAKE_BG = {}                                       # background-rate calibration per mode, reused across rests
 
 
 def attach(r, hn1):
@@ -62,6 +67,13 @@ def attach(r, hn1):
             wa = np.zeros(n)                             # adaptation drive per CA3 pyramidal cell (mV)
             vb = rest_v[c0:c1].copy()                    # resting level without adaptation (kicks write here as well)
             ad = float(np.exp(-CHUNK_MS / ADAPT_TAU))
+        brake = None
+        if BRAKE_MODE:                                   # Step 2B-2 switch
+            from a0 import brake2b2 as BK
+            brake = BK.Brake(n, BRAKE_MODE, seed=int(r.seed) * 1000 + int(day) * 10 + int(BLOCK or 0),
+                             tau_pyr=float(c.p["tau_pyr"]), tau_i_circuit=float(c.p["tau_i"]), bg_hz=_BRAKE_BG.get(BRAKE_MODE))
+            _BRAKE_BG[BRAKE_MODE] = (brake.bg_hz, brake.bg_rate_at_cal)
+            inh_next = np.zeros(n)
         try:
             c.set_place(None)
             c.set_events([])
@@ -88,8 +100,14 @@ def attach(r, hn1):
                     c.w[ee] = w_ee * (su * sx / STD_U)[ee_pre]
                 if ADP:
                     c.v_rest[c0:c1] = vb - wa
+                if brake is not None:
+                    c.Ii[c0:c1] += inh_next                  # the brake's inhibition from the previous chunk
                 out = c.run(CHUNK_MS, plastic=False, noise_mv=float(c.p["sleep_noise_mv"]), record=True)
                 rec = out[1]
+                if brake is not None:
+                    if rec.shape[1] != n:
+                        raise RuntimeError(f"Step 2B-2: record has {rec.shape[1]} columns, CA3 has {n}")
+                    inh_next = brake.chunk(rec.sum(0), CHUNK_MS)
                 if ADP:
                     if rec.shape[1] != n:
                         raise RuntimeError(f"Step 2B: record has {rec.shape[1]} columns, CA3 has {n}")
@@ -145,7 +163,8 @@ def attach(r, hn1):
         st["nights"].append({"day": int(day), "spikes": int(len(ce)), "rate_hz": round(len(ce) / (n * REST_MS / 1000.0), 4),
                              "max_bin_frac": round(frac_max, 4), "aborted_ms": aborted_ms,
                              **({"adapt_b": ADAPT_B, "adapt_tau": ADAPT_TAU, "adapt_w_mean_end": round(float(wa.mean()), 4),
-                                 "adapt_w_max_end": round(float(wa.max()), 4)} if ADP else {})})
+                                 "adapt_w_max_end": round(float(wa.max()), 4)} if ADP else {}),
+                             **({"brake": brake.summary()} if brake is not None else {})})
 
     def sleep(day):
         res = sleep0(day)

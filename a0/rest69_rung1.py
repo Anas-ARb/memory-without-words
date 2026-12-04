@@ -16,6 +16,7 @@ STEPS, ADAPT_MS, BLOCK_MS, N_BLOCKS = int(os.environ.get("NEURA_MAX_STEPS", "40"
 DOWN, UP, DV = (float(x) for x in os.environ.get("NEURA_STEP", "0.8,1.25,0.5").split(","))   # Item 69d: NEURA_STEP=0.9,1.11,0.25
 STD_ON, ABORT_ON = os.environ.get("NEURA_REST_STD") == "1", os.environ.get("NEURA_ABORT_FULL") == "1"
 ADAPT_B, ADAPT_TAU = float(os.environ.get("NEURA_ADAPT_B", "0")), float(os.environ.get("NEURA_ADAPT_TAU", "84.9"))   # Step 2B
+BRAKE_MODE = os.environ.get("NEURA_BRAKE") or None   # Step 2B-2: weak / tight / nostd
 INH0, INH_LO, INH_HI, VS_LO, VS_HI = 0.30, 0.05, 1.0, 0.0, 5.0
 VARIANTS = {"A_kicks": {"KICK_HZ": 0.1, "SYN_HZ": 0.0}, "B_synaptic": {"KICK_HZ": 0.0, "SYN_HZ": 0.1}}
 
@@ -51,8 +52,10 @@ def main():
         r._sleep = orig_sleep
         RS.STD, RS.ABORT_FULL = STD_ON, ABORT_ON
         RS.ADAPT_B, RS.ADAPT_TAU = ADAPT_B, ADAPT_TAU                   # Step 2B (0 = off, unchanged path)
+        RS.BRAKE_MODE = BRAKE_MODE                                       # Step 2B-2 (None = off, unchanged path)
         out["std"], out["abort_full"], out["steps"] = STD_ON, ABORT_ON, [STEPS, DOWN, UP, DV]
         out["adapt_b"], out["adapt_tau"] = ADAPT_B, ADAPT_TAU
+        out["brake_mode"] = BRAKE_MODE
         defaults = {k: getattr(RS, k) for k in ("REST_MS", "KICK_HZ", "SYN_HZ", "INH_SCALE", "V_SHIFT", "BLOCK")}
 
         def run(ms, block):

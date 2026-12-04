@@ -1155,3 +1155,11 @@ audits/2026-11-23_item71s2_report.md: updated on 0 of 3 seeds. Old memories kept
 
 ## 2026-12-04 23:4x Step 2B LAUNCH (owner "go ahead", "keep working"; reviewer: 2B first)
 - Declared audits/2026-12-04_step2b_declared.md (design note 2e49386). Adaptation added to the rest copy only (a0/rest69.py ADAPT_B, default 0: unchanged path); rung counts bounded replay. One cpx62: 2 fast-noise day-5 states (s117, s119) + 8 rest rungs (b_a 0 / 3.525 / 7.05 / 14.1 mV). Expected 0.8 to 1.1 h, 0.20 to 0.27 EUR; fixed limit 110 min = cap 0.45. Envelope: 1.20 + at most 0.45 = 1.65 of the 1.80 hard stop.
+
+## 2026-12-05 00:2x WAVE END step2b (0.16 EUR, list empty): uninformative + not supported. Public repo Anas-ARb/memory-without-words created (owner: CC BY-NC-SA 4.0; PRs reviewed by the owner).
+
+## 2026-12-05 owner: dedicated 24/7 server (AX42-1, Helsinki) ordered, under Hetzner review; toolkit cloud/dedicated/ (ca8a2de). Until approved: work normally on the on-demand cloud. Free research sent: Musset 2026 (CCK brake STD) and Kim and Kim 2025 (selective inhibition rule) equations.
+
+## DECISION (owner 5 Dec): "its ok to pass the 1.8": the 4 Dec envelope hard stop (1.80 EUR) is lifted. Kept: every test still declares its own cost cap before running; any single test above 1 EUR is put to the owner first; TODAY and CUMULATIVE (since 4 Dec) reported in every report. CUMULATIVE now 1.36 EUR.
+
+## 2026-12-05 01:25 mww.py new-user test on a fresh server: info, pack (Zenodo), check ALL MATCH, figures, demo all rc 0 (3 min, 0.01 EUR). Syncing the public repo.

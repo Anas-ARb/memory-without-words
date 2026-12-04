@@ -8,6 +8,17 @@ A spiking model of the hippocampus (entorhinal input, dentate gyrus, CA3 with it
 - **Author:** Anas M Albearoti ([LinkedIn](https://www.linkedin.com/in/anas-albearoti)).
 - **Licence:** [CC BY-NC-SA 4.0](LICENSE) (credit the author, non-commercial use only, share changes under the same licence). The ported Ecker et al. code in `vendor/ca3net/` keeps its MIT licence (see [NOTICE](NOTICE)).
 
+## Quick start
+```
+git clone https://github.com/Anas-ARb/memory-without-words.git && cd memory-without-words
+pip install -r requirements.txt          # Python 3.11; numpy and numba
+python mww.py info                       # check the install
+python mww.py pack && python mww.py check   # download the proof pack and recompute the published table (MATCH / DIFFERENT)
+python mww.py demo                       # a small run of the model (minutes)
+python mww.py run --world 1170 --seed 117   # a full 5-day run (30 min to 2 h on one core)
+```
+Step by step: **[docs/GETTING_STARTED.md](docs/GETTING_STARTED.md)** · Which files matter: **[docs/CODE_MAP.md](docs/CODE_MAP.md)** · Adding a test: **[docs/HOW_TO_ADD_AN_EXPERIMENT.md](docs/HOW_TO_ADD_AN_EXPERIMENT.md)** · Contributing: **[CONTRIBUTING.md](CONTRIBUTING.md)**
+
 ## Where it stands (details in the PDF)
 | Target | Result | Status |
 |---|---|---|
