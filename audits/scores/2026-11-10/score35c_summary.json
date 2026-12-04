@@ -1,0 +1,122 @@
+{
+ "all": {
+  "L1": {
+   "n": 18,
+   "r_B": 0.485,
+   "r_B_se": 0.022,
+   "r_B_lesion": 0.112,
+   "lesion_ratio": 0.23,
+   "r_B_other": 0.024,
+   "rB_gt_other": "18 of 18",
+   "r_own": 0.518,
+   "gain_own_spk": 20.6,
+   "gain_mis_spk": 19.1,
+   "ca3_rec_a1": 0.581
+  },
+  "g1": {
+   "n": 18,
+   "r_B": 0.516,
+   "r_B_se": 0.017,
+   "r_B_lesion": 0.003,
+   "lesion_ratio": 0.01,
+   "r_B_other": 0.017,
+   "rB_gt_other": "18 of 18",
+   "r_own": 0.549,
+   "gain_own_spk": 8.1,
+   "gain_mis_spk": 4.3,
+   "ca3_rec_a1": 0.19
+  },
+  "L1_minus_g1": {
+   "d": -0.031,
+   "se": 0.028,
+   "above_2se": false
+  },
+  "g1_quiet": false,
+  "line4_parts": {
+   "above_g1": false,
+   "lesion": true,
+   "specific": true
+  },
+  "line4_pass": false
+ },
+ "w1001": {
+  "L1": {
+   "n": 10,
+   "r_B": 0.482,
+   "r_B_se": 0.027,
+   "r_B_lesion": 0.127,
+   "lesion_ratio": 0.26,
+   "r_B_other": 0.028,
+   "rB_gt_other": "10 of 10",
+   "r_own": 0.51,
+   "gain_own_spk": 19.2,
+   "gain_mis_spk": 21.8,
+   "ca3_rec_a1": 0.607
+  },
+  "g1": {
+   "n": 10,
+   "r_B": 0.516,
+   "r_B_se": 0.02,
+   "r_B_lesion": 0.02,
+   "lesion_ratio": 0.04,
+   "r_B_other": 0.03,
+   "rB_gt_other": "10 of 10",
+   "r_own": 0.559,
+   "gain_own_spk": 12.6,
+   "gain_mis_spk": -6.2,
+   "ca3_rec_a1": 0.197
+  },
+  "L1_minus_g1": {
+   "d": -0.034,
+   "se": 0.034,
+   "above_2se": false
+  },
+  "g1_quiet": false,
+  "line4_parts": {
+   "above_g1": false,
+   "lesion": true,
+   "specific": true
+  },
+  "line4_pass": false
+ },
+ "w1170": {
+  "L1": {
+   "n": 8,
+   "r_B": 0.489,
+   "r_B_se": 0.039,
+   "r_B_lesion": 0.094,
+   "lesion_ratio": 0.19,
+   "r_B_other": 0.019,
+   "rB_gt_other": "8 of 8",
+   "r_own": 0.529,
+   "gain_own_spk": 22.2,
+   "gain_mis_spk": 15.6,
+   "ca3_rec_a1": 0.548
+  },
+  "g1": {
+   "n": 8,
+   "r_B": 0.515,
+   "r_B_se": 0.032,
+   "r_B_lesion": -0.019,
+   "lesion_ratio": -0.04,
+   "r_B_other": 0.001,
+   "rB_gt_other": "8 of 8",
+   "r_own": 0.537,
+   "gain_own_spk": 2.4,
+   "gain_mis_spk": 17.5,
+   "ca3_rec_a1": 0.181
+  },
+  "L1_minus_g1": {
+   "d": -0.026,
+   "se": 0.05,
+   "above_2se": false
+  },
+  "g1_quiet": false,
+  "line4_parts": {
+   "above_g1": false,
+   "lesion": true,
+   "specific": true
+  },
+  "line4_pass": false
+ }
+}

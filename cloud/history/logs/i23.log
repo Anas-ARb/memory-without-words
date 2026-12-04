@@ -1,0 +1,37 @@
+11:33:10 [i23] begin: expected 70 min, hard limit 140 min (until 13:53)
+preflight: smoke 1 passed in 87 s (10.7 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d50 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.7 --w-ca3i-ca3 4.5 --memory-gate
+preflight: smoke 2 passed in 82 s (11.5 GB free): --kind r6a --seed 116 --scale 0.01 --trigger d36a --cf g66d50 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.7 --w-ca3i-ca3 4.5 --dg-gate hard:p5
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of 84c12da6754fc94515039da13b0705e2938e35b8
+11:36:11 [i23] preflight smokes passed from a clean export of 84c12da6754fc94515039da13b0705e2938e35b8
+created neura-1 138.201.189.55
+11:37:15 watchdog installed: active; token present
+11:37:17 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+11:39:09 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+11:39:09 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+11:39:12 [i23] server up; deadline written on the server
+84c12da6754fc94515039da13b0705e2938e35b8
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+7
+11:40:58 [i23] i23 running (commit 84c12da6754fc94515039da13b0705e2938e35b8)
+11:40:58 [i23] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 19:32 (2.0 EUR)
+11:48:36 [i23] projection after first units: finish about 12:29, about 0.27 EUR (cap 19:32; slowest unit 8.3 min)
+DONE: Item 23 finished
+12:33:12 [i23] pulled i23 home into /d/PP/cell-place-memory-a0/results/i23_cloud/results (try 1)
+12:33:12 [i23] i23 done
+12:33:12 [i23] exit code 0 after 60 min: bringing results home and the server down
+12:33:12 [i23] results already home; duplicate copies skipped
+12:33:14 bringing results, audits and run copies home
+12:33:32 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+12:33:32 refreshing the snapshot
+snapshot 454015599 (1 older removed)
+deleted neura-1
+12:34:25 deleted; billing stopped (snapshot kept for the next 'up')
+12:34:25 [i23] server gone; billing stopped
+12:34:25 [i23] job time 1.00 h, about 0.25 EUR at 0.2452 EUR/h

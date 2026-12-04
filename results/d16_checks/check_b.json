@@ -1,0 +1,414 @@
+{
+ "label": "D16 build check, not a result. Stage A0. Mechanism only, synthetic data. Not a Stage A result.",
+ "version": "77c57dc7bba94aa11032ce93e242b79f78d255634d0ff1f7b25e5e797ccba8f9",
+ "params_sha256": "d7ba0dec5b8e7b38a7c7b8dd1c55ac8d021db542160161f626a402ec9c2795bc",
+ "b": {
+  "pass": true,
+  "b1_old_wiring_identical": true,
+  "b2_initial_V_identical": true,
+  "b3_freeze_invariants": true,
+  "b4_old_weight_hash": [
+   "7a262ec1b84d3efbdbaaaa77ab0f2182a1d4bfb05c188ea20cdffad05d6b67f3",
+   "7a262ec1b84d3efbdbaaaa77ab0f2182a1d4bfb05c188ea20cdffad05d6b67f3"
+  ],
+  "status": "complete",
+  "differences_vs_d10_seed101_days_1_5 (new, D10)": {
+   "1": {
+    "ca3_cue_mean": [
+     0.106875,
+     0.10640625
+    ],
+    "ca3_cue_min": [
+     0.08875,
+     0.09375
+    ],
+    "ca1i": [
+     11.86930881119742,
+     9.251635144743615
+    ],
+    "ev": [
+     0.8376213987739657,
+     0.8324259524686827
+    ],
+    "ca1": [
+     0.4508608303724622,
+     0.575109928763306
+    ]
+   },
+   "2": {
+    "ca3_cue_mean": [
+     0.10479166666666667,
+     0.10671875000000001
+    ],
+    "ca3_cue_min": [
+     0.0875,
+     0.08875
+    ],
+    "ca1i": [
+     12.68630527338679,
+     9.725489523708841
+    ],
+    "ev": [
+     1.1829877866750649,
+     1.252308034308643
+    ],
+    "ca1": [
+     0.44909573717119566,
+     0.590809286817502
+    ]
+   },
+   "3": {
+    "ca3_cue_mean": [
+     0.10713541666666666,
+     0.10552083333333333
+    ],
+    "ca3_cue_min": [
+     0.09375,
+     0.085
+    ],
+    "ca1i": [
+     13.996093703921268,
+     9.506241663102612
+    ],
+    "ev": [
+     2.5579588893542393,
+     2.9459931641340518
+    ],
+    "ca1": [
+     0.36684427550772986,
+     0.6196942304937725
+    ]
+   },
+   "4": {
+    "ca3_cue_mean": [
+     0.10588541666666666,
+     0.10395833333333333
+    ],
+    "ca3_cue_min": [
+     0.0925,
+     0.085
+    ],
+    "ca1i": [
+     13.315861080555418,
+     10.076143584353508
+    ],
+    "ev": [
+     1.8526615793611907,
+     2.1975354838694856
+    ],
+    "ca1": [
+     0.40851828637912496,
+     0.5949366131403656
+    ]
+   },
+   "5": {
+    "ca3_cue_mean": [
+     0.10802083333333334,
+     0.10718749999999999
+    ],
+    "ca3_cue_min": [
+     0.0925,
+     0.08625
+    ],
+    "ca1i": [
+     13.525898672037384,
+     9.14996656745936
+    ],
+    "ev": [
+     2.706724465911564,
+     3.199577314715574
+    ],
+    "ca1": [
+     0.41956682004760726,
+     0.6758487358194386
+    ]
+   }
+  },
+  "sim_s": 597.3239123032822,
+  "wall_s": 499.9
+ },
+ "c": {
+  "label": "D16 build check, not a result. Stage A0. Mechanism only, synthetic data. Not a Stage A result.",
+  "places": {
+   "0": [
+    0,
+    23
+   ],
+   "1": [
+    9,
+    18
+   ],
+   "2": [
+    17,
+    23
+   ],
+   "3": [
+    3,
+    9
+   ],
+   "4": [
+    3,
+    6
+   ],
+   "5": [
+    20,
+    4
+   ],
+   "6": [
+    9,
+    10
+   ],
+   "7": [
+    6,
+    4
+   ],
+   "8": [
+    0,
+    10
+   ]
+  },
+  "baseline_p99": [
+   0.16666666666666669,
+   0.16666666666666669,
+   0.16666666666666669,
+   0.1683333333333342,
+   0.16666666666666669,
+   0.1683333333333342,
+   0.1683333333333342,
+   0.16666666666666669,
+   0.16666666666666669
+  ],
+  "rows": [
+   {
+    "level_hz": 0.0,
+    "loop_cut": true,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 6.481481481481483,
+    "n": 18
+   },
+   {
+    "level_hz": 0.0,
+    "loop_cut": false,
+    "hit": 0.05555555555555555,
+    "ensemble_spikes_per_s": 4.62962962962963,
+    "n": 18
+   },
+   {
+    "level_hz": 3.0,
+    "loop_cut": true,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 32.96296296296296,
+    "n": 18
+   },
+   {
+    "level_hz": 3.0,
+    "loop_cut": false,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 30.185185185185187,
+    "n": 18
+   },
+   {
+    "level_hz": 5.0,
+    "loop_cut": true,
+    "hit": 0.1111111111111111,
+    "ensemble_spikes_per_s": 51.2962962962963,
+    "n": 18
+   },
+   {
+    "level_hz": 5.0,
+    "loop_cut": false,
+    "hit": 0.05555555555555555,
+    "ensemble_spikes_per_s": 49.07407407407407,
+    "n": 18
+   },
+   {
+    "level_hz": 7.5,
+    "loop_cut": true,
+    "hit": 0.05555555555555555,
+    "ensemble_spikes_per_s": 72.5925925925926,
+    "n": 18
+   },
+   {
+    "level_hz": 7.5,
+    "loop_cut": false,
+    "hit": 0.3333333333333333,
+    "ensemble_spikes_per_s": 75.37037037037038,
+    "n": 18
+   },
+   {
+    "level_hz": 9.0,
+    "loop_cut": true,
+    "hit": 0.2777777777777778,
+    "ensemble_spikes_per_s": 84.07407407407408,
+    "n": 18
+   },
+   {
+    "level_hz": 9.0,
+    "loop_cut": false,
+    "hit": 0.3888888888888889,
+    "ensemble_spikes_per_s": 91.29629629629629,
+    "n": 18
+   },
+   {
+    "level_hz": 11.0,
+    "loop_cut": true,
+    "hit": 0.3888888888888889,
+    "ensemble_spikes_per_s": 101.2962962962963,
+    "n": 18
+   },
+   {
+    "level_hz": 11.0,
+    "loop_cut": false,
+    "hit": 0.3888888888888889,
+    "ensemble_spikes_per_s": 117.03703703703705,
+    "n": 18
+   },
+   {
+    "level_hz": 15.0,
+    "loop_cut": true,
+    "hit": 0.8888888888888888,
+    "ensemble_spikes_per_s": 155.37037037037038,
+    "n": 18
+   },
+   {
+    "level_hz": 15.0,
+    "loop_cut": false,
+    "hit": 0.8888888888888888,
+    "ensemble_spikes_per_s": 169.44444444444446,
+    "n": 18
+   }
+  ],
+  "event_cues_hit": 0.0,
+  "turn_on_spikes_per_s": 145.75720164609055,
+  "c1_pass": true,
+  "c2_pass": true,
+  "c3_pass": true,
+  "loop": {
+   "L1_max_ca3_cells_over_100hz_in_a_read": 0,
+   "L1_pass": true,
+   "L2_amplification": [
+    {
+     "level_hz": 0.0,
+     "intact_over_cut": 0.7142857142857142,
+     "pass": true
+    },
+    {
+     "level_hz": 3.0,
+     "intact_over_cut": 0.9157303370786518,
+     "pass": true
+    },
+    {
+     "level_hz": 5.0,
+     "intact_over_cut": 0.9566787003610107,
+     "pass": true
+    },
+    {
+     "level_hz": 7.5,
+     "intact_over_cut": 1.0382653061224492,
+     "pass": true
+    },
+    {
+     "level_hz": 9.0,
+     "intact_over_cut": 1.0859030837004404,
+     "pass": true
+    },
+    {
+     "level_hz": 11.0,
+     "intact_over_cut": 1.1553930530164533,
+     "pass": true
+    },
+    {
+     "level_hz": 15.0,
+     "intact_over_cut": 1.0905840286054826,
+     "pass": true
+    }
+   ],
+   "L2_pass": true,
+   "L3_max_layer_mean_hz": {
+    "dg": 0.18437499999999998,
+    "ca3": 0.7187499999999999,
+    "ca1": 1.0333333333333334,
+    "ev": 1.5555555555555556,
+    "ca1r": 4.814814814814814,
+    "ec5": 2.2685185185185186
+   },
+   "L3_pass": true,
+   "L3_reading": "per-segment means (0.2, 0.3, 0.3, 0.7 s windows; shorter than 1 s, so stricter)"
+  },
+  "after_discharge": {
+   "n": 126,
+   "n_fail": 0,
+   "pass": true,
+   "worst": [
+    {
+     "group": 5,
+     "place": 20,
+     "level_hz": 5.0,
+     "ens": [
+      0.0,
+      1.0
+     ],
+     "ev": [
+      0.14285714285714288,
+      1.0
+     ],
+     "ca1r": [
+      0.0,
+      1.0
+     ],
+     "ec5": [
+      0.0,
+      1.0
+     ],
+     "pass": true
+    },
+    {
+     "group": 0,
+     "place": 23,
+     "level_hz": 0.0,
+     "ens": [
+      0.0,
+      1.0
+     ],
+     "ev": [
+      0.07142857142857144,
+      1.0
+     ],
+     "ca1r": [
+      0.0,
+      1.0
+     ],
+     "ec5": [
+      0.0,
+      1.0
+     ],
+     "pass": true
+    },
+    {
+     "group": 2,
+     "place": 23,
+     "level_hz": 0.0,
+     "ens": [
+      0.0,
+      1.0
+     ],
+     "ev": [
+      0.07142857142857144,
+      1.0
+     ],
+     "ca1r": [
+      0.0,
+      1.0
+     ],
+     "ec5": [
+      0.0,
+      1.0
+     ],
+     "pass": true
+    }
+   ]
+  },
+  "pass": true
+ },
+ "wall_s": 500.0
+}

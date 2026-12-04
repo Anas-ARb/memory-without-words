@@ -1,0 +1,41 @@
+19:17:09 [dg43] begin: expected 180 min, hard limit 360 min (until 01:17)
+19:17:09 [dg43] smoke and identity check run on the server from the same clean export (a0/i43a_cloud.sh)
+created neura-1 138.201.189.55
+19:18:09 watchdog installed: active; token present
+19:18:11 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+19:20:21 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+19:20:21 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+19:20:25 [dg43] server up; deadline written on the server
+7854229e42e4c844197c54680fc6d9a0d9ab69cc
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+L1_119
+L1_125
+L1_126
+L1_127
+L1_128
+L1w_116
+L1w_117
+L1w_119
+L1w_120
+1
+19:22:12 [dg43] dg43 running (commit 7854229e42e4c844197c54680fc6d9a0d9ab69cc)
+19:22:12 [dg43] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 03:16 (2.0 EUR)
+DONE: Item 43a finished
+20:41:41 [dg43] pulled dg43 home into /d/PP/cell-place-memory-a0/results/dg43_cloud/results (try 1)
+20:41:41 [dg43] dg43 done
+20:41:41 [dg43] exit code 0 after 84 min: bringing results home and the server down
+20:41:41 [dg43] results already home; duplicate copies skipped
+20:41:44 bringing results, audits and run copies home
+20:42:16 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+20:42:16 refreshing the snapshot
+snapshot 454986429 (1 older removed)
+deleted neura-1
+20:43:30 deleted; billing stopped (snapshot kept for the next 'up')
+20:43:30 [dg43] server gone; billing stopped
+20:43:30 [dg43] job time 1.40 h, about 0.34 EUR at 0.2452 EUR/h

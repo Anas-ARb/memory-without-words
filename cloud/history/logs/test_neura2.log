@@ -1,0 +1,14 @@
+HTTP 403: {
+ "error": {
+  "code": "resource_limit_exceeded",
+  "message": "shared core limit exceeded",
+  "details": {
+   "limits": [
+    {
+     "name": "server_shared_cores_limit"
+    }
+   ]
+  }
+ }
+}
+

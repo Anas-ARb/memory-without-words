@@ -1,0 +1,37 @@
+16:20:10 [mmcx] begin: expected 100 min, hard limit 200 min (until 19:40)
+preflight: smoke 1 passed in 96 s (10.2 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d34 --noise-seed 1 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: smoke 2 passed in 92 s (10 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d34 --noise-seed 2 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of 43ac8e64a2a35b8739483195a60c87ba58baa951
+16:23:27 [mmcx] preflight smokes passed from a clean export of 43ac8e64a2a35b8739483195a60c87ba58baa951
+created neura-1 138.201.189.55
+16:24:17 watchdog installed: active; token present
+16:24:18 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+16:26:23 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+16:26:23 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+16:26:27 [mmcx] server up; deadline written on the server
+43ac8e64a2a35b8739483195a60c87ba58baa951
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+3
+16:28:13 [mmcx] MMCX running (commit 43ac8e64a2a35b8739483195a60c87ba58baa951)
+16:28:13 [mmcx] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 00:19 (2.0 EUR)
+16:34:51 [mmcx] projection after first units: finish about 17:05, about 0.23 EUR (cap 00:19; slowest unit 6.1 min)
+DONE: MMCX finished
+17:10:27 [mmcx] MMCX home in /d/PP/cell-place-memory-a0/results/mmcx12_cloud
+17:10:27 [mmcx] MMCX done
+17:10:27 [mmcx] exit code 0 after 50 min: bringing results home and the server down
+17:12:27 [mmcx] MMCX home in /d/PP/cell-place-memory-a0/results/mmcx12_cloud
+17:14:23 [mmcx] full results tree home in /d/PP/cell-place-memory-a0/results/mmcx12_cloud/full
+17:14:25 bringing results, audits and run copies home
+Read from remote host 138.201.189.55: Software caused connection abort
+client_loop: send disconnect: Broken pipe
+tar: Unexpected EOF in archive
+tar: Unexpected EOF in archive
+tar: Error is not recoverable: exiting now
+17:14:47 [mmcx] DOWN FAILED: the PC watchdog takes it down after 10 idle min
+17:14:48 [mmcx] server gone; billing stopped
+17:14:48 [mmcx] job time 0.83 h, about 0.20 EUR at 0.2452 EUR/h

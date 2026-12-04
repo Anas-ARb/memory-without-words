@@ -1,0 +1,4 @@
+# Paper copies and text extracts stay local (licensing); INDEX.md stays tracked.
+*.pdf
+*.txt
+!INDEX.md

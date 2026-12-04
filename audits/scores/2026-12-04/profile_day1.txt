@@ -1,0 +1,100 @@
+Fri Dec  4 17:01:06 2026    /srv/PP/cell-place-memory/results/speed1/profile_day1.prof
+
+         11375119 function calls (11304745 primitive calls) in 941.592 seconds
+
+   Ordered by: internal time
+   List reduced from 4906 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    11225  811.868    0.072  811.868    0.072 /srv/PP/cell-place-memory/a0/kernel_lean.py:8(kernel_lean)
+      435   35.642    0.082   35.642    0.082 {method 'at' of 'numpy.ufunc' objects}
+      435   12.118    0.028   47.774    0.110 /srv/PP/cell-place-memory/cpm/circuit.py:177(_plastic_sums)
+    35852   10.498    0.000   10.498    0.000 {method 'copy' of 'numpy.ndarray' objects}
+        4   10.015    2.504   10.454    2.614 <lean _update>:1(_update)
+    11225    9.881    0.001  895.935    0.080 /srv/PP/cell-place-memory/a0/tc.py:77(run)
+      430    9.163    0.021    9.163    0.021 /srv/PP/cell-place-memory/cpm/circuit.py:282(_scale)
+      479    8.119    0.017  584.470    1.220 /srv/PP/cell-place-memory/a0/d36.py:267(_run)
+      958    6.571    0.007    6.571    0.007 /srv/PP/cell-place-memory/a0/lean.py:70(__getitem__)
+      450    2.333    0.005    2.333    0.005 {method 'update' of '_hashlib.HASH' objects}
+      549    2.270    0.004    2.270    0.004 {method 'compress' of 'zlib.Compress' objects}
+      725    1.914    0.003    1.914    0.003 {method 'tobytes' of 'numpy.ndarray' objects}
+        1    1.846    1.846    2.869    2.869 /srv/PP/cell-place-memory/a0/q6b.py:48(attach)
+       80    1.707    0.021    1.707    0.021 {method 'argsort' of 'numpy.ndarray' objects}
+    11225    1.437    0.000  870.797    0.078 /srv/PP/cell-place-memory/a0/lean.py:100(run)
+      229    1.136    0.005    1.136    0.005 /srv/PP/cell-place-memory/cpm/circuit.py:205(restore)
+      132    1.113    0.008    1.137    0.009 /srv/PP/cell-place-memory/build/venv-s10c/lib/python3.11/site-packages/numpy/lib/_arraysetops_impl.py:806(_isin)
+       72    0.921    0.013    0.933    0.013 /srv/PP/cell-place-memory/a0/cue30.py:87(f4)
+      112    0.874    0.008  151.172    1.350 /srv/PP/cell-place-memory/a0/pc1.py:36(probe)
+       13    0.781    0.060    0.781    0.060 /srv/PP/cell-place-memory/cpm/circuit.py:208(decay)
+       50    0.721    0.014    4.677    0.094 /srv/PP/cell-place-memory/a0/runner.py:114(state_hash)
+       60    0.708    0.012   96.112    1.602 /srv/PP/cell-place-memory/a0/bs0.py:33(probe)
+    27055    0.680    0.000    0.680    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    12257    0.605    0.000    0.605    0.000 {method 'nonzero' of 'numpy.ndarray' objects}
+  4639992    0.593    0.000    0.593    0.000 {method 'setdefault' of 'dict' objects}
+        1    0.538    0.538    0.856    0.856 /srv/PP/cell-place-memory/a0/iltd.py:21(attach)
+        1    0.489    0.489  287.505  287.505 /srv/PP/cell-place-memory/a0/cue30.py:44(guard)
+    30127    0.422    0.000    0.422    0.000 {built-in method numpy.asarray}
+       13    0.362    0.028    0.663    0.051 /srv/PP/cell-place-memory/cpm/circuit_s10c.py:46(_connect)
+  4678534    0.342    0.000    0.342    0.000 {method 'append' of 'list' objects}
+    11225    0.314    0.000  881.684    0.079 /srv/PP/cell-place-memory/a0/q6b.py:66(run)
+        1    0.254    0.254    2.329    2.329 /srv/PP/cell-place-memory/cpm/circuit_route.py:30(__init__)
+        1    0.249    0.249    4.027    4.027 /srv/PP/cell-place-memory/cpm/circuit_d36.py:200(__init__)
+      481    0.218    0.000    0.240    0.000 /srv/PP/cell-place-memory/build/venv-s10c/lib/python3.11/site-packages/numpy/_core/numeric.py:2535(array_equal)
+        3    0.214    0.071    1.533    0.511 /srv/PP/cell-place-memory/cpm/circuit.py:122(_build)
+       24    0.192    0.008   32.349    1.348 /srv/PP/cell-place-memory/a0/xd.py:18(probe)
+        1    0.175    0.175    0.216    0.216 /srv/PP/cell-place-memory/cpm/circuit_d36.py:303(_add_ev_dg)
+   125725    0.174    0.000    0.174    0.000 {built-in method numpy.zeros}
+        1    0.172    0.172    2.909    2.909 /srv/PP/cell-place-memory/cpm/circuit_d16.py:17(__init__)
+        2    0.155    0.078    0.162    0.081 /srv/PP/cell-place-memory/a0/s10c.py:128(filters)
+
+
+Fri Dec  4 17:01:06 2026    /srv/PP/cell-place-memory/results/speed1/profile_day1.prof
+
+         11375119 function calls (11304745 primitive calls) in 941.592 seconds
+
+   Ordered by: cumulative time
+   List reduced from 4906 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    544/1    0.007    0.000  941.592  941.592 {built-in method builtins.exec}
+        1    0.000    0.000  941.592  941.592 <string>:1(<module>)
+        1    0.000    0.000  941.592  941.592 <frozen runpy>:201(run_module)
+        1    0.000    0.000  941.591  941.591 <frozen runpy>:65(_run_code)
+        1    0.000    0.000  941.591  941.591 /srv/PP/cell-place-memory/a0/d47.py:1(<module>)
+        1    0.000    0.000  941.224  941.224 /srv/PP/cell-place-memory/a0/d47.py:350(main)
+        1    0.000    0.000  941.218  941.218 /srv/PP/cell-place-memory/a0/d47.py:212(job)
+        1    0.000    0.000  941.218  941.218 /srv/PP/cell-place-memory/a0/d45.py:222(run_job)
+        1    0.008    0.008  941.217  941.217 /srv/PP/cell-place-memory/a0/d45.py:321(_run_job)
+        1    0.001    0.001  930.109  930.109 /srv/PP/cell-place-memory/a0/d13.py:197(run_lived)
+    11225    0.068    0.000  896.024    0.080 /srv/PP/cell-place-memory/a0/d45.py:248(run)
+    11225    9.881    0.001  895.935    0.080 /srv/PP/cell-place-memory/a0/tc.py:77(run)
+    11225    0.108    0.000  881.836    0.079 /srv/PP/cell-place-memory/a0/iltd.py:45(run)
+    11225    0.314    0.000  881.684    0.079 /srv/PP/cell-place-memory/a0/q6b.py:66(run)
+    11225    1.437    0.000  870.797    0.078 /srv/PP/cell-place-memory/a0/lean.py:100(run)
+    11225  811.868    0.072  811.868    0.072 /srv/PP/cell-place-memory/a0/kernel_lean.py:8(kernel_lean)
+        1    0.000    0.000  609.875  609.875 /srv/PP/cell-place-memory/a0/d45.py:275(live_day)
+        1    0.045    0.045  609.875  609.875 /srv/PP/cell-place-memory/a0/d45.py:392(spy)
+        1    0.001    0.001  609.786  609.786 /srv/PP/cell-place-memory/a0/pkg.py:498(_live_day)
+        1    0.000    0.000  609.784  609.784 /srv/PP/cell-place-memory/a0/route.py:121(_live_day)
+        1    0.000    0.000  609.784  609.784 /srv/PP/cell-place-memory/a0/d13.py:111(_live_day)
+        1    0.000    0.000  609.784  609.784 /srv/PP/cell-place-memory/a0/runner.py:219(_live_day)
+      479    8.119    0.017  584.470    1.220 /srv/PP/cell-place-memory/a0/d36.py:267(_run)
+       12    0.001    0.000  551.031   45.919 /srv/PP/cell-place-memory/a0/keep.py:40(visit)
+       12    0.000    0.000  551.030   45.919 /srv/PP/cell-place-memory/a0/d36.py:174(_visit)
+       12    0.000    0.000  551.030   45.919 /srv/PP/cell-place-memory/a0/pkg.py:422(_visit)
+       12    0.012    0.001  551.030   45.919 /srv/PP/cell-place-memory/a0/d21.py:185(_visit)
+       12    0.045    0.004  551.017   45.918 /srv/PP/cell-place-memory/a0/d20.py:105(_visit)
+       12    0.002    0.000  550.209   45.851 /srv/PP/cell-place-memory/a0/d18.py:129(_visit)
+       12    0.000    0.000  549.912   45.826 /srv/PP/cell-place-memory/a0/route.py:100(_visit)
+       12    0.002    0.000  549.912   45.826 /srv/PP/cell-place-memory/cpm/run.py:98(_visit)
+      479    0.005    0.000  436.270    0.911 /srv/PP/cell-place-memory/a0/pkg.py:380(_run)
+      479    0.012    0.000  436.263    0.911 /srv/PP/cell-place-memory/a0/d27r.py:105(_run)
+      479    0.004    0.000  436.250    0.911 /srv/PP/cell-place-memory/a0/route.py:85(_run)
+      479    0.015    0.000  436.246    0.911 /srv/PP/cell-place-memory/a0/d13.py:85(_run)
+      479    0.003    0.000  436.229    0.911 /srv/PP/cell-place-memory/cpm/run.py:91(_run)
+        1    0.076    0.076  319.989  319.989 /srv/PP/cell-place-memory/a0/xd.py:103(guard)
+        1    0.489    0.489  287.505  287.505 /srv/PP/cell-place-memory/a0/cue30.py:44(guard)
+        1    0.122    0.122  155.638  155.638 /srv/PP/cell-place-memory/a0/pc1.py:130(guard)
+      112    0.874    0.008  151.172    1.350 /srv/PP/cell-place-memory/a0/pc1.py:36(probe)
+
+

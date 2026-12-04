@@ -1,0 +1,35 @@
+22:16:06 [i67e] begin: expected 100 min, hard limit 200 min (until 01:36)
+created neura-1 159.69.125.19
+22:17:28 watchdog installed: active; token present
+22:17:30 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+22:19:41 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+22:19:41 neura-1 ready at 159.69.125.19 (about 0.25 EUR an hour until 'down')
+22:19:45 [i67e] server up; deadline written on the server
+a63b07f63d4f6866cb418069fc3e5ca5d4c6d1f2
+manifest.json
+w1001.pkl
+w1170.pkl
+16
+1
+22:21:08 [i67e] i67e running (commit a63b07f63d4f6866cb418069fc3e5ca5d4c6d1f2)
+22:21:08 [i67e] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 23:43 (0.40 EUR)
+22:35:44 [i67e] projection after first units: finish about 23:39, about 0.38 EUR (cap 23:43; slowest unit 12.7 min)
+22:59:25 takeover: run_i67e.sh SIGKILLed (no teardown); run_i67e_t.sh attaches with cap 0.44 EUR (Item 67 remaining)
+22:59:35 [i67e] begin: expected 100 min, hard limit 200 min (until 02:19)
+22:59:37 [i67e] takeover: attached to neura-1, money from 22:16:06, cap 0.44 EUR, server deadline 01:36
+22:59:38 [i67e] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 23:53 (0.44 EUR)
+22:59:45 [i67e] projection after first units: finish about 23:52, about 0.44 EUR (cap 23:53; slowest unit 14.2 min)
+DONE: Item 67e finished (5 jobs)
+23:50:29 [i67e] pulled i67e home into /d/PP/cell-place-memory-a0/results/i67e_cloud/results (try 1)
+23:50:29 [i67e] i67e done
+23:50:29 [i67e] exit code 0 after 94 min: bringing results home and the server down
+23:50:29 [i67e] results already home; duplicate copies skipped
+23:50:31 bringing results, audits and run copies home
+23:50:51 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+23:50:51 refreshing the snapshot
+snapshot 458419715 (1 older removed)
+deleted neura-1
+23:52:37 deleted; billing stopped (snapshot kept for the next 'up')
+23:52:37 [i67e] server gone; billing stopped
+23:52:38 [i67e] job time 1.57 h, about 0.38 EUR at 0.2452 EUR/h

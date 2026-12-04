@@ -1,0 +1,115 @@
+20:21:23 up
+created neura-1 2.31.43.212
+20:21:58 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+20:23:58 PC manifest dfeea683927224e9 / server manifest dfeea683927224e9
+20:23:58 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+20:23:58 sending cell-place-memory
+20:24:01 d5 started
+22:58:16 resume: repo resent with LF, starting d5
+22:58:17 d5 started
+2026-10-30T20:33:11Z arm C process failed (see /srv/PP/cell-place-memory/results/d5/arm_C.log)
+{
+ "verdict": "arm A not finished",
+ "decided_by": "arm A",
+ "invalid": [],
+ "arm_verdicts": {
+  "A": null,
+  "B": null,
+  "C": null
+ },
+ "arm_reasons": {
+  "A": null,
+  "B": null,
+  "C": null
+ },
+ "chosen_w_pp_nS": 0.1,
+ "pilot_worst_arm_h": 1.1426208125211639,
+ "note": "no recall score: the check has no event cells"
+}
+2026-10-30T20:33:11Z done; results in /srv/PP/cell-place-memory/results/d5
+23:33:52 results home in /d/PP/cell-place-memory/results/d5_cloud
+23:33:52 bringing results, audits and run copies home
+2026-10-30T20:33:11Z arm C process failed (see /srv/PP/cell-place-memory/results/d5/arm_C.log)
+{
+ "verdict": "arm A not finished",
+ "decided_by": "arm A",
+ "invalid": [],
+ "arm_verdicts": {
+  "A": null,
+  "B": null,
+  "C": null
+ },
+ "arm_reasons": {
+  "A": null,
+  "B": null,
+  "C": null
+ },
+ "chosen_w_pp_nS": 0.1,
+ "pilot_worst_arm_h": 1.1426208125211639,
+ "note": "no recall score: the check has no event cells"
+}
+2026-10-30T20:33:11Z done; results in /srv/PP/cell-place-memory/results/d5
+23:34:11 results home in /d/PP/cell-place-memory/results/d5_cloud
+23:34:11 bringing results, audits and run copies home
+23:34:24 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+23:34:24 refreshing the snapshot
+snapshot 450099951 (1 older removed)
+ults, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+23:34:28 refreshing the snapshot
+HTTP 423: {
+ "error": {
+  "code": "locked",
+  "message": "cannot perform operation because resource is locked",
+  "details": {}
+ }
+}
+
+23:34:31 d5 night done
+deleted neura-1
+23:35:05 deleted; billing stopped (snapshot kept for the next 'up')
+23:35:06 d5 night done
+23:43:01 arms rerun: sending the fixed d5_check.py
+1
+23:44:27 d5d: watching the arms (no down)
+{
+ "verdict": "RUNAWAY",
+ "decided_by": "arm A",
+ "invalid": [],
+ "arm_verdicts": {
+  "A": "RUNAWAY",
+  "B": "RUNAWAY",
+  "C": "RUNAWAY"
+ },
+ "arm_reasons": {
+  "A": {
+   "SPARSEN": [],
+   "RUNAWAY": [
+    "day 2: BC 232.906 Hz > 60.0"
+   ],
+   "DRIFT": [],
+   "UNCLASSIFIED": []
+  },
+  "B": {
+   "SPARSEN": [],
+   "RUNAWAY": [
+    "day 2: BC 282.923 Hz > 60.0"
+   ],
+   "DRIFT": [],
+   "UNCLASSIFIED": []
+  },
+  "C": {
+   "SPARSEN": [],
+   "RUNAWAY": [
+    "day 1: BC 343.543 Hz > 60.0"
+   ],
+   "DRIFT": [],
+   "UNCLASSIFIED": []
+  }
+ },
+ "chosen_w_pp_nS": 0.1,
+ "pilot_worst_arm_h": 1.1426208125211639,
+ "note": "no recall score: the check has no event cells"
+}
+D5 ARMS DONE
+00:21:48 d5 arms results home in /d/PP/cell-place-memory/results/d5_cloud2

@@ -1,0 +1,58 @@
+{
+ "tag": "p1a",
+ "p1": [
+  0.05,
+  8.0
+ ],
+ "h": null,
+ "off_mv": 0.0,
+ "seed": 115,
+ "scale": 1.0,
+ "n_dg_ca3i_synapses": 80277,
+ "layer_mean_ca3_hz_templates": 0.4983445581896552,
+ "row_ca3_hz": 0.47022015887422186,
+ "row_ca3i_hz": 17.261314896264587,
+ "share_ge3hz_at_place": 0.04275,
+ "share_ge7hz_at_place": 0.00859375,
+ "share_active_300ms": 0.107328125,
+ "spikes_per_active_cell": 1.31367981753773,
+ "ca3_day2_log10_sd": 0.44547762901962085,
+ "ca3i_day2_log10_sd": 0.04695342889598987,
+ "T1_rule_median_hz": 5.482822122553884,
+ "T1_in_band_5_7": true,
+ "T1_counted": 419,
+ "filters_day2": {
+  "H1": [
+   [
+    2,
+    "ev",
+    0.025157977891740128
+   ]
+  ],
+  "H2": [],
+  "H3": [],
+  "H4": [],
+  "H5": [],
+  "pass": false
+ },
+ "rates_ok_day2": null,
+ "drive_table": {
+  "drive_before_mean_mV": 7.176161637931035,
+  "drive_own_after_mean_mV": 8.897403634942343,
+  "drive_own_after_p10_p90": [
+   7.130645189297522,
+   10.555491413299144
+  ],
+  "drive_other_after_mean_mV": 7.373685213015544,
+  "drive_other_after_p90": 10.532109862428111,
+  "own_gain_mV": 1.7212419970113082,
+  "own_minus_other_mV": 1.523718421926799,
+  "mean_rate_hz": 0.4983445581896552,
+  "share_cells_ge_3hz_at_a_place": 0.04275,
+  "share_cells_ge_7hz_at_a_place": 0.00859375
+ },
+ "own_places_ge15mV": 0.0,
+ "other_places_ge15mV": 0.0,
+ "wall_s": 499.47455799998716,
+ "wall_day1_s": 322.80165759986266
+}

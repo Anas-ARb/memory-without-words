@@ -1,0 +1,32 @@
+20:18:44 [i57] begin: expected 95 min, hard limit 190 min (until 23:28)
+created neura-x 159.69.125.19
+20:19:26 watchdog installed: active; token present
+/root/.local/bin/uv
+16
+               total        used        free      shared  buff/cache   available
+Mem:              61           0          60           0           0          60
+/dev/sda1       338G  1.2G  323G   1% /
+20:19:31 neura-x (ccx43) ready at 159.69.125.19 (0.5216 EUR an hour until 'down')
+20:19:35 [i57] server up; deadline written on the server
+fc3970b0a311bb32b50f0ded2e5a56e5929b2dce
+manifest.json
+w1001.pkl
+w1170.pkl
+16
+1
+20:21:08 [i57] i57 running (commit fc3970b0a311bb32b50f0ded2e5a56e5929b2dce)
+20:21:08 [i57] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 21:52 (0.90 EUR)
+20:35:50 [i57] projection after first units: finish about 21:42, about 0.81 EUR (cap 21:52; slowest unit 13.3 min)
+20:36:27 [i57] begin: expected 95 min, hard limit 190 min (until 23:46)
+20:36:29 [i57] takeover: attached to neura-x, money from 20:18:44, cap 1.20 EUR, server deadline 23:28
+20:36:31 [i57] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 22:26 (1.20 EUR)
+20:36:38 [i57] projection after first units: finish about 21:43, about 0.82 EUR (cap 22:26; slowest unit 13.3 min)
+FAILED: wave 15 jobs started, 1 failed; lowest available 40347 MB
+21:55:20 [i57] pulled i57 home into /d/PP/cell-place-memory-a0/results/i57_cloud/results (try 1)
+21:55:21 [i57] i57 done
+21:55:21 [i57] exit code 0 after 96 min: bringing results home and the server down
+21:55:21 [i57] results already home; duplicate copies skipped
+deleted neura-x
+21:55:35 deleted neura-x; billing stopped (no snapshot)
+21:55:36 [i57] server gone; billing stopped
+21:55:37 [i57] job time 1.60 h, about 0.83 EUR at 0.5216 EUR/h

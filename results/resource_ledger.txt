@@ -1,0 +1,79 @@
+synapses 10,735,163  cells 23,912  bytes per synapse: live 70 + research 8  per cell 271.0
+
+set           region         synapses       K        p pl   MB now   live research lean id lean f32
+ca3->ca3      CA3           3,645,721   455.7   0.0570 yes   271.2  243.4     27.8    62.6     48.7
+ec->ca3       CA3           1,541,076   192.6   0.1500 yes   114.6  102.9     11.8    26.5     20.6
+ca3->ca1r     CA1           1,468,899  1360.1   0.1700 no    109.3   98.1     11.2     7.0      7.0
+eli->ca3      CA3           1,260,081   157.5   0.0175 yes    93.7   84.1      9.6    21.6     16.8
+ca3i->ca3     CA3             959,307   119.9   0.1199 yes    71.4   64.0      7.3    16.5     12.8
+ec->dg        DG              409,907   256.2   0.1995 no     30.5   27.4      3.1     2.0      2.0
+ca3->ca3i     CA3             320,437   320.4   0.0401 no     23.8   21.4      2.4     1.5      1.5
+ca3->ca1      CA1             320,148   800.4   0.1001 no     23.8   21.4      2.4     1.5      1.5
+dg->ca3       CA3             159,875    20.0   0.0125 no     11.9   10.7      1.2     0.8      0.8
+ca1r->ec5     EC              129,600   120.0   0.1111 no      9.6    8.7      1.0     0.6      0.6
+ec->ca1r      CA1             111,258   103.0   0.0802 no      8.3    7.4      0.8     0.5      0.5
+ec->ec5       EC              110,771   102.6   0.0799 no      8.2    7.4      0.8     0.5      0.5
+ev->ca3       CA3              75,615     9.5   0.0525 yes     5.6    5.0      0.6     1.3      1.0
+ec->ca1       CA1              41,244   103.1   0.0803 no      3.1    2.8      0.3     0.2      0.2
+ec->eci       EC               40,659   257.3   0.2004 no      3.0    2.7      0.3     0.2      0.2
+dgi->dg       DG               38,076    23.8   0.2975 no      2.8    2.5      0.3     0.2      0.2
+ec5->ev       event input      21,600   120.0   0.1111 no      1.6    1.4      0.2     0.1      0.1
+ec->dgi       DG               20,429   255.4   0.1989 no      1.5    1.4      0.2     0.1      0.1
+ca1i->ca1r    CA1              16,153    15.0   0.2991 no      1.2    1.1      0.1     0.1      0.1
+dg->dgi       DG               12,733   159.2   0.0995 no      0.9    0.9      0.1     0.1      0.1
+eci->ec5      EC               11,604    10.7   0.0680 no      0.9    0.8      0.1     0.1      0.1
+ec5->eci      EC                7,676    48.6   0.0450 no      0.6    0.5      0.1     0.0      0.0
+ca1i->ca1     CA1               5,987    15.0   0.2994 no      0.4    0.4      0.0     0.0      0.0
+ca1->ca1i     CA1               3,979    79.6   0.1989 no      0.3    0.3      0.0     0.0      0.0
+ev->eci       EC                1,288     8.2   0.0453 no      0.1    0.1      0.0     0.0      0.0
+ca1r->ca1i    CA1               1,040    20.8   0.0193 no      0.1    0.1      0.0     0.0      0.0
+
+speed (measured):
+  TC wave, cpx62, 8 at a time: 563 s per lived day, 5.12 x slower than simulated time, 1 core, peak 4379 MB, EUR per lived day 0.0048, GPU None, VRAM None
+  memory wave control, cpx62, 4 at a time: 489 s per lived day, 4.45 x slower than simulated time, 1 core, peak 4373 MB, EUR per lived day 0.00833, GPU None, VRAM None
+  PC (game running part of the time), 1 job: 1445 s per lived day, 13.13 x slower than simulated time, 1 core, peak 4349 MB, EUR per lived day None, GPU None, VRAM None
+
+projection (MB per character):
+region                        status       cells    synapses      now    live  lean id lean f32
+CA3                           MEASURED     9,000   7,962,112      770     709      221      192
+CA1 (replaced)                MEASURED     1,530   1,968,708      190     175       31       31
+DG (replaced)                 MEASURED     1,680     481,145       47      43        8        8
+EC                            MEASURED     2,522     301,598       30      27        5        5
+event input                   MEASURED     9,180      21,600        4       4        3        3
+CA1 at function size          ESTIMATE    10,153   9,698,240      937     863      239      214
+DG at 10 x EC                 ESTIMATE    13,000   3,330,600      324     299       85       76
+CA2                           ESTIMATE       900     859,688       83      76       21       19
+Fear and threat (amygdala)    ROADMAP      7,300   1,210,000      118     109       31       28
+Hearing                       ROADMAP     32,684   5,700,000      558     514      148      132
+Touch, pain, body sense       ESTIMATE    20,000   6,000,000      583     538      152      136
+Vision                        ESTIMATE    20,000   6,000,000      583     538      152      136
+Basal ganglia                 ESTIMATE    20,000   6,000,000      583     538      152      136
+Motor and body                ESTIMATE    20,000   6,000,000      583     538      152      136
+Prefrontal, social, self      ESTIMATE    20,000   6,000,000      583     538      152      136
+Language                      ESTIMATE    20,000   6,000,000      583     538      152      136
+Drives, sleep, body state     ESTIMATE    20,000   6,000,000      583     538      152      136
+Smell and taste               ESTIMATE    20,000   6,000,000      583     538      152      136
+
+current                    built regions     1041 MB (22 live in 32 GB) | full brain     7492 MB: live 3 in 32 GB, 8 in 64 GB
+live_only_current_format   built regions      959 MB (24 live in 32 GB) | full brain     6904 MB: live 4 in 32 GB, 8 in 64 GB
+lean_identical             built regions      268 MB (54 live in 32 GB) | full brain     1965 MB: live 13 in 32 GB, 28 in 64 GB
+lean_f32                   built regions      240 MB (56 live in 32 GB) | full brain     1754 MB: live 14 in 32 GB, 30 in 64 GB
+sleeping: 223 MB on disk per character, 0 RAM while asleep. ESTIMATE rows are assumptions, not measurements.
+MEASURED, built circuit, x real time: recall exact 2.71, live noise 0.96; whole job, 16 at once, exact 3.99, live noise 2.06
+ESTIMATE, full brain (235,559 updated cells, 16.0 x today), one core: recall 43.3 x exact, 15.4 x live; whole job 63.8 x exact, 32.9 x live
+ESTIMATE, full brain on 16 cores, live noise, ideal parallel: recall 0.96 x, whole job 2.06 x. Transient window memory is not in these rows; job running peak on Linux is 1.64 GB.
+
+times real time, one job alone, PC (lean kernel unless named): GPU and VRAM empty until measured
+  a_learning_window    study   3.38   lean   3.17
+  b_recall_only        study   2.66   lean   2.87
+  c_idle               study   3.54   lean  11.77
+  long idle, 16 s:     1.56 to 1.84
+  recall without the normal draw (timing only, spikes differ): 0.599 (with it 2.669)
+
+job memory (MB):
+  control (server)       peak  4373  peak after build  4046  end  3442  wall 2454
+  trim (server)          peak  4350  peak after build  3978  end  3366  wall 2628
+  env (server)           peak  4208  peak after build  3870  end  3280  wall 2780
+  masks dropped (PC)     peak  2678  peak after build  1919  end  1054  wall 5502
+  lean2 (PC)             peak  1736  peak after build  1553  end  1069  wall 4819
+  lean3 (PC)             peak  1680  peak after build  1429  end  1017  wall 3908

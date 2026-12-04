@@ -1,0 +1,158 @@
+NOTE ON ACCESS: Only web search snippets were available in this session (no full-page fetching was performed, and no files were downloaded or created). Every source below is therefore marked SNIPPET. Where exact parameter values or figure/table numbers were not shown in the search snippet, this is stated explicitly.
+
+---
+PART 1: 2025-2026 SPIKING CA3 MODELS AND EXPERIMENTAL STUDIES (NEWEST FIRST)
+
+1.
+Title: Loss of Plasticity and Its Mitigation by Homeostatic Compression in a Spiking Model of Hippocampal CA3
+First author: Anonymous (double-blind submission)
+Year: 2026 (indexed around September 2026)
+Venue: OpenReview (conference submission; exact permanent OpenReview forum URL was obscured by a search redirect, so no URL is invented here)
+Access: SNIPPET
+Findings and mechanisms:
+- Models a spiking CA3 recurrent network that sequentially learns spatial memory traces and evaluates both spontaneous and cue-evoked replay.
+- Directly relevant to multi-day precision drop and new-content-at-known-place failure: sequential learning progressively saturates recurrent excitatory weights until spontaneous replay collapses. Before full collapse, older traces crowd newer traces out of replay ("loss of plasticity" rather than catastrophic overwriting).
+- Homeostatic compression (resetting weak synapses post-learning) keeps the count of potentiated synapses low and extends cue-evoked recall capacity for newly learned traces.
+- Anti-Hebbian plasticity applied during offline replay selectively weakens the strongest synapses, though in this model it left overall memory capacity and cue recall largely unchanged.
+- Exact numerical parameters and figure/table numbers were not visible in the search snippet.
+
+2.
+Title: A microcircuit model for initiation and reward-dependent termination of hippocampal replay
+First author: Hugo Musset (with Tomoki Fukai)
+Year: 2026 (posted January 19, 2026)
+Venue: bioRxiv
+DOI: https://doi.org/10.1101/2026.01.18.700234
+Access: SNIPPET
+Findings and mechanisms:
+- Spiking CA3 microcircuit model using adaptive exponential integrate-and-fire (AdExpIF) neurons scaled to a 400-um-thick CA3 slice: 8,000 pyramidal cells (PCs), 150 parvalbumin-expressing basket cells (PVBCs), 160 cholecystokinin-expressing basket cells (CCKBCs), and 50 theta-OFF, ripple-ON (TORO) inhibitory cells (exact figure/table number for cell counts not shown in snippet; synaptic parameters, connection probabilities, and optimized weights are in Table 3, and circuit schematics/parameter compensations are in Fig. 1-5).
+- Builds directly on Ecker et al. (2022, OLD) and Whissell et al. (2015).
+- Bounded initiation and termination mechanism: TORO cells inhibit CCKBCs, releasing PCs from tonic CCKBC inhibition (disinhibition) to initiate a sharp-wave ripple (SWR) and replay in the 140-200 Hz ripple band (gamma band tracked at 30-100 Hz). Short-term depression (STD) specifically at TORO-to-CCKBC inhibitory synapses builds up during the event, restoring CCKBC inhibition onto PCs and terminating the replay cleanly rather than letting it run away.
+- Predicts and matches experimental data showing that replays terminating at reward-associated locations are systematically shorter, producing goal overrepresentation without extra place-field accumulation.
+- Exact numerical STD recovery time constant (tau_D) and utilization (U) from Table 3 were not visible in the search snippet.
+
+3.
+Title: Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep
+First author: Heath L. Robinson (with Ralitsa Todorova, Gergely A. Nagy, Anna Gruzdeva, Praveen Paudel, Albert Oliva, Adrian Fernandez-Ruiz)
+Year: 2026 (Vol. 114, Issue 2, pp. 226-236.e6, January 2026; Epub November 2025)
+Venue: Neuron
+DOI: https://doi.org/10.1016/j.neuron.2025.10.003
+Access: SNIPPET
+Findings and quantitative metrics:
+- Investigates which SWRs drive hippocampo-cortical reactivation and consolidation in mice comparing 5-minute vs 15-minute object exploration sessions.
+- Overall SWR rate in pre-sleep vs post-sleep after 5-minute exploration: 0.43 Hz vs 0.47 Hz (no significant overall change).
+- After 15-minute exploration: overall SWR rate increased from 0.46 Hz (pre-sleep) to 0.52 Hz (post-sleep, p = 6.2 x 10^-4; roughly 1,656 to 1,872 SWRs per hour of NREM sleep if sustained), driven specifically by an increase in large-amplitude SWRs.
+- Temporal window: after 15-minute learning, large SWR rate rose sharply at the start of post-learning NREM sleep and decayed back over roughly 1 hour of NREM sleep.
+- Causal link to consolidation: only a subset of large SWRs coordinated hippocampal-prefrontal ensemble reactivation; closed-loop optogenetic boosting of large SWRs during sleep enhanced ensemble reactivation and improved memory retrieval.
+- Exact figure numbers for the 0.43/0.46/0.52 Hz rates and the exact fraction of ripples classified as "large" were not shown in the search snippet.
+
+4.
+Title: Regulation of sharp wave-ripples by cholecystokinin-expressing interneurons and parvalbumin-expressing basket cells in the hippocampal CA3 region
+First author: Yuchen Yang (with Xiaojuan Sun)
+Year: 2025 (published May 26, 2025)
+Venue: Frontiers in Computational Neuroscience
+DOI: https://doi.org/10.3389/fncom.2025.1591003
+Access: SNIPPET
+Findings and mechanisms:
+- Spiking CA3 network model with 8,000 pyramidal cells split into two physiological subtypes: 1,200 athorny PCs (15%) and 6,800 thorny PCs (85%), plus parvalbumin-expressing basket cells (BCs) and cholecystokinin-expressing interneurons (CCKs).
+- Anti-phase inhibitory control of bounded SWRs: during SWRs (ripple band 150-200 Hz nested inside 30-100 ms sharp waves), PCs fire synchronously and PV BCs fire at high rates to pace the ripple oscillation, while CCK interneurons stay largely quiescent; CCK interneurons suppress and gate transition states into SWRs.
+- Synaptic parameters are summarized in Table 2 (adapted from Geiger et al., Bartos et al., Guzman et al.). Snippet-visible values for CCK-to-BC synapses: maximal conductance g_hat = 5.0 nS, rise time tau_r = 0.25 ms, decay time tau_d = 1.2 ms, synaptic delay t_d = 0.6 ms (snippet also mentions 0.12 ms for another delay).
+- Exact BC/CCK neuron counts, external drive currents, and figure numbers were not visible in the search snippet.
+
+5.
+Title: The time course and organization of hippocampal replay
+First author: Caitlin S. Mallory (with John Widloski, David J. Foster)
+Year: 2025 (Vol. 387, Issue 6733, pp. 541-548, January 2025)
+Venue: Science
+DOI: https://doi.org/10.1126/science.ads4760
+Access: SNIPPET
+Findings and mechanisms:
+- Large-ensemble place-cell recordings in freely behaving rats plus a continuous attractor network model.
+- Demonstrates strong self-avoidance in awake replay: after stopping movement, hippocampal replay avoids the animal's just-traversed path for approximately 3 seconds, and individual replay chains avoid repeating the same sequence on a shorter timescale.
+- Several seconds into a pause, replay shifts to favoring past experiences; this late shift requires external cortical input from medial entorhinal cortex (mEC).
+- In their attractor model, neuronal fatigue (adaptation/depression) produces self-avoidance and bounded trajectories, while external mEC drive biases which stored experience is replayed.
+- Exact replay counts per hour and figure numbers were not visible in the search snippet.
+
+6.
+Title: Sleep microstructure organizes memory replay
+First author: Hongyu Chang (with Wenbo Tang, Annabella M. Wulf, Thokozile Nyasulu, Madison E. Wolf, Antonio Fernandez-Ruiz, Azahara Oliva)
+Year: 2025 (Vol. 637, pp. 1161-1169, January 2025)
+Venue: Nature
+DOI: https://doi.org/10.1038/s41586-024-08340-w
+Access: SNIPPET
+Findings and mechanisms:
+- Simultaneous large-scale hippocampal recordings and pupillometry in naturally sleeping mice reveal slow oscillatory NREM sleep substates tracked by pupil size.
+- Temporal segregation of new vs old memories: contracted-pupil NREM substates are dominated by SWRs replaying recent/new experiences and exhibit stronger extrinsic excitatory input; closed-loop SWR disruption specifically during contracted-pupil substates impaired recall of recent memories. Dilated-pupil NREM substates preferentially replay older/previous memories and exhibit stronger local inhibition recruitment.
+- Directly relevant to preventing interference between old places and newly added content at known places.
+- Exact SWR rates per substate and figure numbers were not visible in the search snippet.
+
+---
+PART 2: ESSENTIAL OLDER CLASSICS (MARKED OLD)
+
+7. [OLD]
+Title: Selection of experience for memory by hippocampal sharp wave ripples
+First author: Wannan Yang (with Chen Sun, Roman Huszar, Thomas Hainmueller, Kirill Kiselev, Gyorgy Buzsaki)
+Year: 2024 (Vol. 383, No. 6690, pp. 1478-1483, March 29, 2024)
+Venue: Science
+DOI: https://doi.org/10.1126/science.adk8261
+Access: SNIPPET
+Findings and quantitative metrics:
+- Large-scale recordings in mice running a figure-8 maze (Fig. 1-2: drifting assemblies/manifold; Fig. 3: awake SPW-Rs during reward consumption decoding trial blocks; Fig. 4: awake-to-sleep replay link).
+- How replay count relates to consolidation: the cumulative frequency of awake SPW-R replay of specific trial blocks during reward pauses strongly predicts which experiences are preferentially replayed during post-experience NREM sleep SPW-Rs (Fig. 4: R = 0.86, P < 10^-36). Thus awake replay count acts as a tag selecting which assemblies get consolidated offline.
+- Exact absolute replay counts per memory per hour were not visible in the search snippet.
+
+8. [OLD]
+Title: Hippocampal sharp wave-ripples and the associated sequence replay emerge from structured synaptic interactions in a network model of area CA3
+First author: Andras Ecker (with Bence Bagi, Eszter Vertes, Orsolya Steinbach-Nemeth, Maria R. Karlocai, Orsolya I. Papp, Istvan Miklos, Norbert Hajos, Tamas F. Freund, Attila I. Gulyas, Szabolcs Kali)
+Year: 2022 (Vol. 11, e71850)
+Venue: eLife
+DOI: https://doi.org/10.7554/eLife.71850
+Access: SNIPPET
+Findings and concrete parameters:
+- Data-driven spiking CA3 model (600-um mouse slice) with 8,000 PCs and 150 PVBCs using AdExpIF neurons (single-cell parameters in Table 2; synaptic parameters and mossy fiber GC-to-PC connections in Table 3).
+- Bounded SWRs (150-200 Hz ripples) and spontaneous bidirectional sequence replay emerge from the combination of temporally symmetric STDP and cellular spike-frequency adaptation, without needing strong recurrent PC-PC short-term depression (the authors note physiological CA3 recurrent synapses at body temperature are near-linear rather than strongly depressing).
+- Exact snippet-visible parameter values:
+  - Adaptation time constant tau_w: 206.84 ms for PCs and 178.58 ms for PVBCs (reported from Table 3 in snippet; note Table 2 also lists single-cell AdExpIF parameters).
+  - External mossy fiber (GC-to-PC) Poisson background drive rate: 15 Hz.
+  - Exploration place-field parameters: peak firing rate lambda_hat = 20 Hz, non-place background rate = 0.1 Hz.
+- Exact numerical values for adaptation increment b (pA), subthreshold adaptation a (nS), and synaptic weights g_hat (nS) were not visible in the search snippet.
+
+9. [OLD]
+Title: Hippocampal Reactivation Extends for Several Hours Following Novel Experience
+First author: Bapun Giri (with Hiroyuki Miyawaki, Kenji Mizuseki, Sen Cheng, Kamran Diba)
+Year: 2019 (Vol. 39, Issue 5, pp. 866-875)
+Venue: The Journal of Neuroscience
+DOI: https://doi.org/10.1523/JNEUROSCI.1950-18.2018
+Access: SNIPPET
+Findings and quantitative metrics:
+- Long-duration (~12-hour) recordings in rats after novel spatial experience.
+- Rather than ending in 10-30 minutes, hippocampal cell assembly reactivation persists for several hours into post-experience sleep, decaying with a half-maximum timescale of roughly 6 hours.
+- (Note: a follow-up by Giri et al., "Sleep loss diminishes hippocampal reactivation and replay", Nature 2024, DOI 10.1038/s41586-024-07538-2, SNIPPET, confirms across ~12-hour recordings that sleep deprivation blunts replay and prevents full recovery even during subsequent rebound sleep.)
+- Exact figure numbers and per-memory event counts per hour were not visible in the search snippet.
+
+---
+PART 3: SUMMARY ON RODENT REPLAY COUNTS PER MEMORY PER HOUR OR DAY
+
+- Across 2025-2026 and classic rodent literature, baseline NREM SWR rates are typically 0.43-0.52 Hz in mice (Robinson et al. 2026: 0.43-0.47 Hz baseline/short task, 0.52 Hz after 15-min learning, which corresponds to roughly 1,550-1,870 total SWRs per hour of NREM sleep) and roughly 0.5-2.0 Hz across rodents depending on state and novelty.
+- Standardized "replays per specific memory per day" are rarely reported as a single universal number because detection depends on recorded ensemble size and decoding threshold. Instead, studies measure:
+  1. Large/high-coherence SWR subset rate, which stays elevated for roughly 1 hour after a 15-min learning bout (Robinson et al. 2026).
+  2. Experience-specific reactivation decay over ~6 hours half-maximum after novel experience (Giri et al. 2019, OLD).
+  3. Proportional allocation: the number of awake SPW-Rs tagging an experience predicts its share of sleep replay (R = 0.86, P < 10^-36; Yang et al. 2024, OLD).
+
+---
+WHAT A SPIKING CA3 MODEL COULD TAKE FROM THIS
+
+1. Stop all-or-none runaway bursts with two concrete bounding mechanisms:
+   - Add cellular spike-frequency adaptation (AdExpIF) to your 8,000 CA3 pyramidal cells and PV basket cells, using Ecker et al. (2022, OLD) timescales as a starting anchor: tau_w around 207 ms (PC) and 179 ms (PVBC), paired with low-rate unstructured external Poisson drive (order of 15 Hz mossy-fiber-like input in Ecker et al. 2022) rather than strong tonic depolarization.
+   - Split your CA3 interneurons into at least two functional classes instead of one homogeneous pool: fast-spiking PV basket cells (~150 cells per 8,000 PCs) to pace 140-200 Hz ripple oscillations and bound peak firing, plus a tonic-gating CCK basket cell population (~160 cells per 8,000 PCs; CCK-to-BC conductance around 5.0 nS, tau_r = 0.25 ms, tau_d = 1.2 ms in Yang & Sun 2025) and optionally a small disinhibitory TORO trigger population (~50 cells) with short-term depression on TORO-to-CCK synapses (Musset & Fukai 2026) so each ripple self-terminates cleanly in 30-100 ms.
+
+2. Prevent the same assembly from monopolizing replay (self-avoidance):
+   - Use slow neuronal fatigue / adaptation or synaptic depression on the order of seconds so an assembly that just fired is suppressed from immediately re-igniting (matching the ~3 s past-path avoidance window and short-timescale self-avoidance in Mallory et al. 2025).
+
+3. Fix the 10-day precision drop (0.88-0.93 down to 0.74-0.89) and weak recall of new content at known places:
+   - Your multi-day precision drop and failure to recall new content at known places closely match the recurrent weight saturation ("loss of plasticity") reported in the 2026 OpenReview CA3 spiking model. Add post-learning homeostatic synaptic compression (pruning/resetting weak potentiated recurrent weights rather than only applying anti-Hebbian weakening to strong weights) to keep recurrent density sparse across days.
+   - Separate replay of recent/new assemblies from older assemblies by alternating two offline neuromodulatory/input regimes modeled on Chang et al. (2025): a "new-memory" substate with slightly higher extrinsic excitatory drive (EC/DG cueing) and lower local inhibition, alternating with an "old-memory" substate with stronger local inhibition and spontaneous recurrent retrieval.
+
+4. Measurable targets for rest/sleep replay in your 8,000-cell CA3 model:
+   - SWR event duration: 30-100 ms with internal fast oscillation in the 140-200 Hz band, not runaway sustained bursts.
+   - Total SWR rate during simulated NREM rest: ~0.43-0.52 Hz baseline-to-post-learning (roughly 1,500-1,900 events per simulated hour of NREM), with a transient ~10-15% bump in large/high-coherence SWRs during the first ~1 simulated hour after salient learning (Robinson et al. 2026).
+   - Assembly specificity and decay: replay fraction allocated to a newly learned memory should correlate strongly with its awake tagging/replay frequency (target positive correlation as in Yang et al. 2024, R = 0.86) and persist across multiple simulated hours of rest (half-max ~6 hours for novel experiences, Giri et al. 2019, OLD), while maintaining core recall precision near your day-1 baseline (~0.88-0.93) over 10+ simulated days via homeostatic compression.

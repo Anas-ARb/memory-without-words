@@ -1,0 +1,29 @@
+12:13:29 [ii48_s1] begin: expected 85 min, hard limit 170 min (until 15:03)
+created neura-1 138.201.189.55
+12:14:50 watchdog installed: active; token present
+12:14:52 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+12:17:42 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+12:17:43 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+12:17:46 [ii48_s1] server up; deadline written on the server
+d2929d49afab111fc35615716654361c72ec3d39
+manifest.json
+w1001.pkl
+w1170.pkl
+1
+12:20:11 [ii48_s1] ii48_s1 running (commit d2929d49afab111fc35615716654361c72ec3d39)
+12:20:11 [ii48_s1] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 13:41 (0.40 EUR)
+12:31:21 [ii48_s1] projection after first units: finish about 13:20, about 0.31 EUR (cap 13:41; slowest unit 9.8 min)
+FAILED: tripwire, wave stopped: TRIPPED: danger G2 > 1.4 on w1170 s117 (reviewer Item 48 (2)): stopping the wave
+13:23:04 [ii48_s1] pulled ii48_s1 home into /d/PP/cell-place-memory-a0/results/ii48_s1_cloud/results (try 1)
+13:23:04 [ii48_s1] ii48_s1 done
+13:23:04 [ii48_s1] exit code 0 after 69 min: bringing results home and the server down
+13:23:04 [ii48_s1] results already home; duplicate copies skipped
+13:23:06 bringing results, audits and run copies home
+13:23:22 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+13:23:22 refreshing the snapshot
+snapshot 455709727 (1 older removed)
+deleted neura-1
+13:28:54 deleted; billing stopped (snapshot kept for the next 'up')
+13:28:55 [ii48_s1] server gone; billing stopped
+13:28:55 [ii48_s1] job time 1.15 h, about 0.28 EUR at 0.2452 EUR/h

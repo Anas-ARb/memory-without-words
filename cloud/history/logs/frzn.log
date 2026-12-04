@@ -1,0 +1,63 @@
+09:26:30 [frzn] begin: expected 40 min, hard limit 80 min (until 10:46)
+created neura-1 138.201.189.55
+09:27:21 watchdog installed: active; token present
+09:27:23 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+09:29:18 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+09:29:18 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+09:29:22 [frzn] server up; deadline written on the server
+82dda94bb8f05263be8abe5aa654ed243622774c
+manifest.json
+w1.pkl
+w9003.pkl
+1
+09:31:06 [frzn] arm N running (commit 82dda94bb8f05263be8abe5aa654ed243622774c)
+09:31:06 [frzn] progress-aware limit on: units 4 per job, stall floor 10 min, money cap 17:25 (2.0 EUR)
+09:40:55 [frzn] projection after first units: finish about 10:17, about 0.25 EUR (cap 17:25; slowest unit 9.8 min)
+10:11:12 [frzn] deadline extended to 10:51 (jobs progressing; projected finish 10:36)
+10:26:32 [frzn] begin: expected 40 min, hard limit 80 min (until 11:46)
+10:26:33 neura-1 is already up at 138.201.189.55
+10:26:38 watchdog installed: active; token present
+10:26:40 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+10:28:38 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+10:28:38 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+10:28:42 [frzn] server up; deadline written on the server
+10:28:45 [frzn] command failed at line 22 (rc 1)
+cat: COMMIT: No such file or directory
+10:28:51 [frzn] command failed at line 24 (rc 1)
+0
+10:30:24 [frzn] script did not start
+10:30:25 [frzn] command failed at line 27 (rc 1)
+10:30:25 [frzn] exit code 4 after 3 min: bringing results home and the server down
+tar: results/frzn: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+10:30:27 [frzn] arm N home in /d/PP/cell-place-memory-a0/results/frzn_cloud
+10:30:30 bringing results, audits and run copies home
+DONE: arm N finished
+10:30:42 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+10:30:42 refreshing the snapshot
+10:30:43 [frzn] arm N home in /d/PP/cell-place-memory-a0/results/frzn_cloud
+10:30:43 [frzn] arm N done
+10:30:43 [frzn] exit code 0 after 64 min: bringing results home and the server down
+snapshot 451533712 (1 older removed)
+ll-place-memory-a0/results/frzn_cloud
+10:31:01 [frzn] full results tree home in /d/PP/cell-place-memory-a0/results/frzn_cloud/full
+10:31:04 bringing results, audits and run copies home
+10:31:24 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+10:31:24 refreshing the snapshot
+HTTP 423: {
+ "error": {
+  "code": "locked",
+  "message": "cannot perform operation because resource is locked",
+  "details": {}
+ }
+}
+
+10:31:28 [frzn] DOWN FAILED: the PC watchdog takes it down after 10 idle min
+10:31:29 [frzn] WARNING: neura-1 still exists
+10:31:29 [frzn] job time 1.07 h, about 0.26 EUR at 0.2452 EUR/h
+deleted neura-1
+10:32:33 deleted; billing stopped (snapshot kept for the next 'up')
+10:32:34 [frzn] server gone; billing stopped
+10:32:34 [frzn] job time 0.05 h, about 0.01 EUR at 0.2452 EUR/h

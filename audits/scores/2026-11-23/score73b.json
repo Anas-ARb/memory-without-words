@@ -1,0 +1,271 @@
+{
+ "window": {
+  "w1170": {
+   "all": {
+    "in": 13,
+    "n": 39,
+    "share": 0.3333
+   },
+   "not_same_visit": {
+    "in": 8,
+    "n": 39,
+    "share": 0.2051
+   },
+   "by_kind": {
+    "meal": {
+     "in": 1,
+     "n": 10,
+     "share": 0.1
+    },
+    "sale": {
+     "in": 3,
+     "n": 3,
+     "share": 1.0
+    },
+    "sleep": {
+     "in": 0,
+     "n": 9,
+     "share": 0.0
+    },
+    "talk": {
+     "in": 9,
+     "n": 17,
+     "share": 0.5294
+    }
+   },
+   "salient_events": 12
+  },
+  "w1001": {
+   "all": {
+    "in": 19,
+    "n": 38,
+    "share": 0.5
+   },
+   "not_same_visit": {
+    "in": 14,
+    "n": 38,
+    "share": 0.3684
+   },
+   "by_kind": {
+    "meal": {
+     "in": 5,
+     "n": 10,
+     "share": 0.5
+    },
+    "sale": {
+     "in": 4,
+     "n": 6,
+     "share": 0.6667
+    },
+    "sleep": {
+     "in": 2,
+     "n": 7,
+     "share": 0.2857
+    },
+    "talk": {
+     "in": 8,
+     "n": 15,
+     "share": 0.5333
+    }
+   },
+   "salient_events": 13
+  }
+ },
+ "formed": {
+  "w1170_s117": {
+   "by_kind": {
+    "meal": {
+     "experienced": 4,
+     "core_ge1": 4,
+     "core_ge4": 4,
+     "core_ge10": 4,
+     "core_ge20": 4
+    },
+    "sale": {
+     "experienced": 3,
+     "core_ge1": 3,
+     "core_ge4": 3,
+     "core_ge10": 3,
+     "core_ge20": 3
+    },
+    "sleep": {
+     "experienced": 5,
+     "core_ge1": 4,
+     "core_ge4": 4,
+     "core_ge10": 4,
+     "core_ge20": 2
+    },
+    "talk": {
+     "experienced": 12,
+     "core_ge1": 12,
+     "core_ge4": 12,
+     "core_ge10": 12,
+     "core_ge20": 8
+    }
+   },
+   "total": {
+    "experienced": 24,
+    "core_ge1": 23,
+    "core_ge4": 23,
+    "core_ge10": 23,
+    "core_ge20": 17
+   }
+  },
+  "w1170_s119": {
+   "by_kind": {
+    "meal": {
+     "experienced": 4,
+     "core_ge1": 4,
+     "core_ge4": 4,
+     "core_ge10": 4,
+     "core_ge20": 4
+    },
+    "sale": {
+     "experienced": 3,
+     "core_ge1": 3,
+     "core_ge4": 3,
+     "core_ge10": 3,
+     "core_ge20": 3
+    },
+    "sleep": {
+     "experienced": 5,
+     "core_ge1": 4,
+     "core_ge4": 4,
+     "core_ge10": 4,
+     "core_ge20": 2
+    },
+    "talk": {
+     "experienced": 12,
+     "core_ge1": 12,
+     "core_ge4": 12,
+     "core_ge10": 11,
+     "core_ge20": 6
+    }
+   },
+   "total": {
+    "experienced": 24,
+    "core_ge1": 23,
+    "core_ge4": 23,
+    "core_ge10": 22,
+    "core_ge20": 15
+   }
+  },
+  "w1001_s128": {
+   "by_kind": {
+    "meal": {
+     "experienced": 5,
+     "core_ge1": 5,
+     "core_ge4": 5,
+     "core_ge10": 5,
+     "core_ge20": 5
+    },
+    "sale": {
+     "experienced": 4,
+     "core_ge1": 4,
+     "core_ge4": 4,
+     "core_ge10": 4,
+     "core_ge20": 4
+    },
+    "sleep": {
+     "experienced": 3,
+     "core_ge1": 2,
+     "core_ge4": 2,
+     "core_ge10": 1,
+     "core_ge20": 1
+    },
+    "talk": {
+     "experienced": 13,
+     "core_ge1": 13,
+     "core_ge4": 13,
+     "core_ge10": 13,
+     "core_ge20": 7
+    }
+   },
+   "total": {
+    "experienced": 25,
+    "core_ge1": 24,
+    "core_ge4": 24,
+    "core_ge10": 23,
+    "core_ge20": 17
+   }
+  },
+  "w1001_s127": {
+   "by_kind": {
+    "meal": {
+     "experienced": 5,
+     "core_ge1": 5,
+     "core_ge4": 5,
+     "core_ge10": 5,
+     "core_ge20": 5
+    },
+    "sale": {
+     "experienced": 4,
+     "core_ge1": 4,
+     "core_ge4": 4,
+     "core_ge10": 4,
+     "core_ge20": 4
+    },
+    "sleep": {
+     "experienced": 3,
+     "core_ge1": 2,
+     "core_ge4": 2,
+     "core_ge10": 2,
+     "core_ge20": 2
+    },
+    "talk": {
+     "experienced": 13,
+     "core_ge1": 12,
+     "core_ge4": 12,
+     "core_ge10": 11,
+     "core_ge20": 7
+    }
+   },
+   "total": {
+    "experienced": 25,
+    "core_ge1": 23,
+    "core_ge4": 23,
+    "core_ge10": 22,
+    "core_ge20": 18
+   }
+  },
+  "w1170_s120": {
+   "by_kind": {
+    "meal": {
+     "experienced": 4,
+     "core_ge1": 4,
+     "core_ge4": 4,
+     "core_ge10": 4,
+     "core_ge20": 4
+    },
+    "sale": {
+     "experienced": 3,
+     "core_ge1": 3,
+     "core_ge4": 3,
+     "core_ge10": 3,
+     "core_ge20": 3
+    },
+    "sleep": {
+     "experienced": 5,
+     "core_ge1": 4,
+     "core_ge4": 4,
+     "core_ge10": 3,
+     "core_ge20": 2
+    },
+    "talk": {
+     "experienced": 12,
+     "core_ge1": 12,
+     "core_ge4": 12,
+     "core_ge10": 12,
+     "core_ge20": 7
+    }
+   },
+   "total": {
+    "experienced": 24,
+    "core_ge1": 23,
+    "core_ge4": 23,
+    "core_ge10": 22,
+    "core_ge20": 16
+   }
+  }
+ }
+}

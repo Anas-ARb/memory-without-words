@@ -1,0 +1,35 @@
+15:53:12 [cx] begin: expected 150 min, hard limit 300 min (until 20:53)
+preflight: smoke 1 passed in 138 s (8.9 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --world 1001 --days 5 --rp --iltd --cx --pc1
+preflight: smoke 2 passed in 128 s (9.6 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --s3norm-off --world 1001 --days 5 --rp --iltd --cx --pc1
+preflight: all 2 smoke(s) passed from a clean export of 1f6ec80772670477d40cd9865749c9df23393f15
+15:57:40 [cx] preflight smokes passed from a clean export of 1f6ec80772670477d40cd9865749c9df23393f15
+created neura-1 138.201.189.55
+15:58:29 watchdog installed: active; token present
+15:58:31 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+16:00:31 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+16:00:31 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+16:00:35 [cx] server up; deadline written on the server
+1f6ec80772670477d40cd9865749c9df23393f15
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+16:02:20 [cx] CX test running (commit 1f6ec80772670477d40cd9865749c9df23393f15)
+16:02:20 [cx] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 23:52 (2.0 EUR)
+16:15:26 [cx] projection after first units: finish about 16:51, about 0.28 EUR (cap 23:52; slowest unit 7.3 min)
+DONE: CX test finished
+17:30:31 [cx] CX test home in /d/PP/cell-place-memory-a0/results/cx_cloud
+17:30:32 [cx] CX test done
+17:30:32 [cx] exit code 0 after 97 min: bringing results home and the server down
+17:31:20 [cx] CX test home in /d/PP/cell-place-memory-a0/results/cx_cloud
+17:32:36 [cx] full results tree home in /d/PP/cell-place-memory-a0/results/cx_cloud/full
+17:32:39 bringing results, audits and run copies home
+17:32:53 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+17:32:53 refreshing the snapshot
+snapshot 452050336 (1 older removed)
+deleted neura-1
+17:34:18 deleted; billing stopped (snapshot kept for the next 'up')
+17:34:19 [cx] server gone; billing stopped
+17:34:19 [cx] job time 1.62 h, about 0.40 EUR at 0.2452 EUR/h

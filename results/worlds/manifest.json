@@ -1,0 +1,26 @@
+{
+ "1": {
+  "choices": "12ef12968267b3c578a4481656223d57645771f8f3317f3a72313322e44f79fd",
+  "sha256": "2f4ecdca0bf9cdc517d8d285e7120b835198f9df4cd81f95188e747988ccd3e1"
+ },
+ "1001": {
+  "choices": "e3cc193e4c833db99bbeb97707a687532702ba63bc2c17d402012fa590c80d8a",
+  "note": "CP repeat world: bite at place 4 and danger at place 1 on every visit of days 1 to 4",
+  "sha256": "6d6a4e15368d7b3a4155690237ae8bb7095ab8045bcdde5090c9d3d2b6cb1039",
+  "variant_of": 1
+ },
+ "1170": {
+  "choices": "fb5e4966f1d33b91afa68ae22d07a13e32609248d6d83716c45b6d2fbc910ffe",
+  "note": "Item 13 line 9 second repeat world: world 170 with bite at place 4 and danger at place 1 on every visit of days 1 to 4",
+  "sha256": "a167d18b24098130d80a4ac453e6484273a0c92e7359239191e704021ad55929",
+  "variant_of": 170
+ },
+ "170": {
+  "choices": "0d8a0c148c19f2615230fc3c0d96596c1fc6a381bee8b4b9d0b2b6727809df4e",
+  "sha256": "9bf5a10e0888e4cc9f4a0e4352466458c49a78babf9886cda44556e716bdcbcb"
+ },
+ "9003": {
+  "choices": "0721e8d878b62bc47f3262859c8537ba707f749691a0632cd20b61fe4c3215db",
+  "sha256": "197d501aa79498ae95f2aefb09660652b662c32bd61de53f0f9209e290b42511"
+ }
+}

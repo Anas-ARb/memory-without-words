@@ -1,0 +1,31 @@
+02:48:23 [a0b] begin: expected 70 min, hard limit 140 min (until 05:08)
+created neura-1 2.31.43.212
+02:49:06 watchdog installed: active; token MISSING
+02:49:08 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+02:51:07 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+02:51:07 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+02:51:11 [a0b] server up; deadline written on the server
+a0/cloud_wave.sh:0
+a0/runner.py:0
+499bbc4f8e4a5ec2ec0de2f5608ee85a685e2714
+1
+02:53:20 [a0b] A0 running (commit 499bbc4f8e4a5ec2ec0de2f5608ee85a685e2714)
+DONE: 2 pipeline runs and 60 A0 runs; report in /srv/PP/cell-place-memory/results/a0b/a0_report.md (neuro-auditor review before any claim)
+00:47:42 {"job": "w19_s103_plastoff", "exit": 0, "status": "complete", "wall_s": 394.3}
+{"jobs": "a0", "n": 60, "workers": 15, "wall_s": 2253.1, "n_failed_process": 0}
+2026-10-31T00:47:43Z scoring the D6h worlds
+2026-10-31T00:48:28Z done
+2026-10-31T00:48:28Z STATUS: DONE: 2 pipeline runs and 60 A0 runs; report in /srv/PP/cell-place-memory/results/a0b/a0_report.md (neuro-auditor review before any claim)
+03:49:40 [a0b] results/a0b home in /d/PP/cell-place-memory/results/a0b_cloud
+03:49:40 [a0b] A0 done
+03:49:40 [a0b] exit code 0 after 61 min: bringing results home and the server down
+03:50:15 [a0b] results/a0b home in /d/PP/cell-place-memory/results/a0b_cloud
+03:50:17 bringing results, audits and run copies home
+03:50:29 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+03:50:29 refreshing the snapshot
+snapshot 450169174 (1 older removed)
+deleted neura-1
+03:51:17 deleted; billing stopped (snapshot kept for the next 'up')
+03:51:17 [a0b] server gone; billing stopped
+03:51:17 [a0b] job time 1.02 h, about 0.25 EUR at 0.2452 EUR/h

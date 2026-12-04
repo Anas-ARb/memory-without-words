@@ -1,0 +1,37 @@
+{
+ "label": "D22 timing pilot, timing only, NOT A RESULT",
+ "cond": "on",
+ "sizes": {
+  "ec": 1284,
+  "dg": 1600,
+  "dgi": 80,
+  "ca3": 8000,
+  "ca3i": 1000,
+  "ca1": 400,
+  "ca1i": 50,
+  "ev": 180,
+  "ca1r": 1080,
+  "ec5": 1080,
+  "eci": 270
+ },
+ "n_synapses": 14589160,
+ "params_sha256_d21": "3041ebb3e7cf0e3b10d11589b4cad73549f400a1521eac77b871c598120521b8",
+ "t_one_d21_circuit_s": 3.8,
+ "t_runner_build_s": 7.1,
+ "sim_s_day1": 96.2,
+ "wall_s_day1": 386.0,
+ "wall_per_sim_s": 4.011,
+ "peak_rss_mb_after_one_circuit": 1578.0,
+ "peak_rss_mb_after_runner_build": 2168.25390625,
+ "peak_rss_mb_after_day1": 2168.25390625,
+ "day1_rates": {
+  "ca3": 0.529036710928056,
+  "ca3i": 10.169182134934431,
+  "ca1": 0.18719193037934792,
+  "dg": 0.09294653440151358,
+  "ev": 1.290895225319326,
+  "eci": 7.283515417770017,
+  "ca1r": 1.112739523032426,
+  "ec5": 0.6189315941089962
+ }
+}

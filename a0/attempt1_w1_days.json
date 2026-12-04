@@ -1,0 +1,71 @@
+{
+ "source": "results/a0_cloud/results/a0/w1_s101_main.log (A0 attempt 1, world 1, seed 101, main; the cloud run of commit 023856f)",
+ "source_sha256": "0d11bd9d02f54047667b01732a8ede4c4280d3581d0c3a09b0bc0b4d0672f24e",
+ "fields": [
+  "sim_s",
+  "ca3_cue_min",
+  "bg",
+  "theta_at_bound",
+  "ca3",
+  "ca3i"
+ ],
+ "note": "A0b item 7 determinism check: the A0b rerun's days 1 to 4 must equal these measured numbers exactly. Guard fields only; the pass flag is left out (attempt 1 used the old G1 rule).",
+ "days": {
+  "1": {
+   "sim_s": 108.7,
+   "ca3_cue_min": 0.06,
+   "bg": {
+    "mean_cue": 0.08880208333333334,
+    "nocue": 0.0,
+    "ratio": 0.0,
+    "cue_minus_nocue": 0.08880208333333334,
+    "pass": true
+   },
+   "theta_at_bound": 0.0,
+   "ca3": 0.483696051021851,
+   "ca3i": 8.945415539510233
+  },
+  "2": {
+   "sim_s": 211.7,
+   "ca3_cue_min": 0.0575,
+   "bg": {
+    "mean_cue": 0.07765625,
+    "nocue": 0.0,
+    "ratio": 0.0,
+    "cue_minus_nocue": 0.07765625,
+    "pass": true
+   },
+   "theta_at_bound": 0.0,
+   "ca3": 0.5152968806597022,
+   "ca3i": 10.531286747706673
+  },
+  "3": {
+   "sim_s": 318.0,
+   "ca3_cue_min": 0.0575,
+   "bg": {
+    "mean_cue": 0.07489583333333333,
+    "nocue": 0.0,
+    "ratio": 0.0,
+    "cue_minus_nocue": 0.07489583333333333,
+    "pass": true
+   },
+   "theta_at_bound": 0.0,
+   "ca3": 0.5632966196045367,
+   "ca3i": 12.306803394479267
+  },
+  "4": {
+   "sim_s": 418.9,
+   "ca3_cue_min": 0.06125,
+   "bg": {
+    "mean_cue": 0.07671875,
+    "nocue": 0.0,
+    "ratio": 0.0,
+    "cue_minus_nocue": 0.07671875,
+    "pass": true
+   },
+   "theta_at_bound": 0.015,
+   "ca3": 0.5739208595843913,
+   "ca3i": 13.056040537631937
+  }
+ }
+}

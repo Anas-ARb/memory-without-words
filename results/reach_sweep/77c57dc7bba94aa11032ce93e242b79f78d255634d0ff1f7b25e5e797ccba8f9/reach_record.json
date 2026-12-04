@@ -1,0 +1,7978 @@
+{
+ "banner": [
+  "Stage A0. Mechanism only, synthetic data. Not a Stage A result.",
+  "D15s (D15 at 1.8 and 1.9 x w0), report-only; licenses nothing (D11)"
+ ],
+ "status": "report-only; licenses nothing (D11)",
+ "version": "77c57dc7bba94aa11032ce93e242b79f78d255634d0ff1f7b25e5e797ccba8f9",
+ "dry_run": false,
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "per_seed": [
+  {
+   "seed": 101,
+   "status": "complete",
+   "levels": {
+    "1.8": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       false,
+       false,
+       true,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       true,
+       true,
+       true,
+       false,
+       true,
+       false,
+       false,
+       false,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       70.0,
+       100.0,
+       106.66666666666667,
+       133.33333333333334,
+       103.33333333333334,
+       80.0,
+       96.66666666666667,
+       103.33333333333334,
+       103.33333333333334,
+       93.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       106.66666666666667,
+       100.0,
+       123.33333333333334,
+       116.66666666666667,
+       103.33333333333334,
+       110.0,
+       90.0,
+       93.33333333333334,
+       86.66666666666667,
+       123.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       13.0,
+       31.0,
+       26.0,
+       52.0,
+       34.0,
+       24.0,
+       26.0,
+       28.0,
+       24.0,
+       21.0
+      ],
+      "ec5_G_spikes": [
+       4.0,
+       17.0,
+       12.0,
+       31.0,
+       21.0,
+       16.0,
+       9.0,
+       19.0,
+       9.0,
+       7.0
+      ],
+      "event_group_spikes": [
+       1.0,
+       1.0,
+       1.0,
+       3.0,
+       3.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eci_hz": [
+       2.1296296296296298,
+       7.314814814814816,
+       4.074074074074074,
+       11.018518518518519,
+       7.870370370370371,
+       4.444444444444445,
+       3.611111111111111,
+       6.481481481481482,
+       3.4259259259259256,
+       3.1481481481481484
+      ],
+      "p99_planted": 0.1683333333333342,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       266.6666666666667,
+       320.0,
+       330.0,
+       280.0,
+       246.66666666666669,
+       290.0,
+       226.66666666666669,
+       296.6666666666667,
+       256.6666666666667,
+       290.0
+      ],
+      "ens_spikes_per_s_cut": [
+       216.66666666666669,
+       226.66666666666669,
+       200.0,
+       213.33333333333334,
+       206.66666666666669,
+       160.0,
+       193.33333333333334,
+       190.0,
+       203.33333333333334,
+       220.0
+      ],
+      "ca1r_G_spikes": [
+       115.0,
+       148.0,
+       148.0,
+       120.0,
+       103.0,
+       125.0,
+       99.0,
+       128.0,
+       109.0,
+       128.0
+      ],
+      "ec5_G_spikes": [
+       63.0,
+       77.0,
+       76.0,
+       57.0,
+       57.0,
+       63.0,
+       61.0,
+       60.0,
+       66.0,
+       62.0
+      ],
+      "event_group_spikes": [
+       29.0,
+       77.0,
+       84.0,
+       55.00000000000001,
+       41.0,
+       61.0,
+       22.0,
+       74.0,
+       38.0,
+       65.0
+      ],
+      "eci_hz": [
+       21.75925925925926,
+       41.111111111111114,
+       41.851851851851855,
+       29.444444444444446,
+       21.75925925925926,
+       33.05555555555556,
+       17.314814814814817,
+       34.44444444444445,
+       23.425925925925927,
+       32.5
+      ],
+      "p99_planted": 0.1683333333333342,
+      "p99_L0": 0.33333333333333337
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 3,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       false,
+       false,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       false,
+       true,
+       false,
+       true,
+       true,
+       false,
+       false,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       93.33333333333334,
+       96.66666666666667,
+       93.33333333333334,
+       103.33333333333334,
+       103.33333333333334,
+       93.33333333333334,
+       120.0,
+       140.0,
+       96.66666666666667,
+       110.0
+      ],
+      "ens_spikes_per_s_cut": [
+       96.66666666666667,
+       83.33333333333334,
+       96.66666666666667,
+       120.0,
+       93.33333333333334,
+       103.33333333333334,
+       103.33333333333334,
+       110.0,
+       106.66666666666667,
+       96.66666666666667
+      ],
+      "ca1r_G_spikes": [
+       25.0,
+       23.0,
+       28.0,
+       40.0,
+       37.0,
+       20.0,
+       38.0,
+       56.0,
+       25.0,
+       39.0
+      ],
+      "ec5_G_spikes": [
+       14.0,
+       17.0,
+       21.0,
+       30.0,
+       26.0,
+       5.0,
+       22.0,
+       34.0,
+       11.0,
+       26.0
+      ],
+      "event_group_spikes": [
+       2.0,
+       0.0,
+       0.0,
+       2.0,
+       3.0,
+       0.0,
+       4.0,
+       24.0,
+       2.0,
+       3.0
+      ],
+      "eci_hz": [
+       3.3333333333333335,
+       4.166666666666667,
+       4.722222222222222,
+       7.314814814814816,
+       6.7592592592592595,
+       1.0185185185185186,
+       7.962962962962963,
+       16.481481481481485,
+       5.555555555555556,
+       8.055555555555555
+      ],
+      "p99_planted": 0.1683333333333342,
+      "p99_L0": 0.16666666666666669
+     }
+    ],
+    "1.9": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 4,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       120.0,
+       116.66666666666667,
+       156.66666666666669,
+       166.66666666666669,
+       206.66666666666669,
+       93.33333333333334,
+       150.0,
+       136.66666666666669,
+       126.66666666666667,
+       160.0
+      ],
+      "ens_spikes_per_s_cut": [
+       120.0,
+       146.66666666666669,
+       123.33333333333334,
+       93.33333333333334,
+       146.66666666666669,
+       123.33333333333334,
+       163.33333333333334,
+       100.0,
+       113.33333333333334,
+       136.66666666666669
+      ],
+      "ca1r_G_spikes": [
+       36.0,
+       42.0,
+       57.0,
+       63.0,
+       75.0,
+       31.0,
+       54.0,
+       45.0,
+       38.0,
+       52.0
+      ],
+      "ec5_G_spikes": [
+       22.0,
+       21.0,
+       33.0,
+       42.0,
+       45.0,
+       20.0,
+       36.0,
+       26.0,
+       24.0,
+       22.0
+      ],
+      "event_group_spikes": [
+       2.0,
+       2.0,
+       3.0,
+       21.0,
+       40.0,
+       0.0,
+       24.0,
+       21.0,
+       7.000000000000001,
+       21.0
+      ],
+      "eci_hz": [
+       5.833333333333334,
+       6.296296296296297,
+       8.981481481481483,
+       16.38888888888889,
+       22.40740740740741,
+       6.388888888888889,
+       14.537037037037036,
+       13.796296296296298,
+       8.703703703703704,
+       13.055555555555555
+      ],
+      "p99_planted": 0.17000000000000173,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       316.6666666666667,
+       310.0,
+       343.33333333333337,
+       346.6666666666667,
+       400.0,
+       346.6666666666667,
+       330.0,
+       286.6666666666667,
+       306.6666666666667,
+       340.0
+      ],
+      "ens_spikes_per_s_cut": [
+       213.33333333333334,
+       210.0,
+       226.66666666666669,
+       240.0,
+       230.0,
+       223.33333333333334,
+       213.33333333333334,
+       243.33333333333334,
+       250.0,
+       206.66666666666669
+      ],
+      "ca1r_G_spikes": [
+       146.0,
+       135.0,
+       157.0,
+       159.0,
+       194.0,
+       154.0,
+       146.0,
+       120.0,
+       129.0,
+       150.0
+      ],
+      "ec5_G_spikes": [
+       79.0,
+       69.0,
+       73.0,
+       80.0,
+       87.0,
+       80.0,
+       80.0,
+       64.0,
+       72.0,
+       82.0
+      ],
+      "event_group_spikes": [
+       65.0,
+       68.0,
+       78.0,
+       82.0,
+       107.0,
+       78.0,
+       84.0,
+       61.0,
+       60.0,
+       86.0
+      ],
+      "eci_hz": [
+       34.72222222222222,
+       35.64814814814815,
+       40.92592592592593,
+       40.18518518518518,
+       53.61111111111111,
+       41.48148148148148,
+       36.94444444444445,
+       33.7037037037037,
+       30.74074074074074,
+       41.574074074074076
+      ],
+      "p99_planted": 0.1683333333333342,
+      "p99_L0": 0.33333333333333337
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 4,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 3,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       false,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       116.66666666666667,
+       153.33333333333334,
+       116.66666666666667,
+       103.33333333333334,
+       113.33333333333334,
+       110.0,
+       130.0,
+       113.33333333333334,
+       140.0,
+       80.0
+      ],
+      "ens_spikes_per_s_cut": [
+       123.33333333333334,
+       133.33333333333334,
+       126.66666666666667,
+       103.33333333333334,
+       120.0,
+       123.33333333333334,
+       106.66666666666667,
+       130.0,
+       116.66666666666667,
+       123.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       38.0,
+       64.0,
+       47.0,
+       28.0,
+       33.0,
+       34.0,
+       45.0,
+       49.0,
+       55.0,
+       28.0
+      ],
+      "ec5_G_spikes": [
+       23.0,
+       37.0,
+       35.0,
+       16.0,
+       17.0,
+       23.0,
+       27.0,
+       39.0,
+       38.0,
+       20.0
+      ],
+      "event_group_spikes": [
+       1.0,
+       23.0,
+       3.0,
+       1.0,
+       3.0,
+       2.0,
+       13.0,
+       7.000000000000001,
+       2.0,
+       0.0
+      ],
+      "eci_hz": [
+       6.666666666666667,
+       16.11111111111111,
+       8.796296296296296,
+       2.8703703703703707,
+       4.074074074074074,
+       6.666666666666667,
+       12.962962962962964,
+       12.87037037037037,
+       12.407407407407408,
+       4.722222222222222
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.16666666666666669
+     }
+    ]
+   },
+   "plant": {
+    "r1_x1.8": {
+     "level": 1.8,
+     "n_planted": 106,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r1_x1.9": {
+     "level": 1.9,
+     "n_planted": 106,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.8": {
+     "level": 1.8,
+     "n_planted": 126,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.9": {
+     "level": 1.9,
+     "n_planted": 126,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.8": {
+     "level": 1.8,
+     "n_planted": 99,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.9": {
+     "level": 1.9,
+     "n_planted": 99,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    }
+   },
+   "no_valid_pair": false
+  },
+  {
+   "seed": 102,
+   "status": "complete",
+   "levels": {
+    "1.8": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 3,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       103.33333333333334,
+       163.33333333333334,
+       186.66666666666669,
+       163.33333333333334,
+       126.66666666666667,
+       186.66666666666669,
+       173.33333333333334,
+       123.33333333333334,
+       186.66666666666669,
+       170.0
+      ],
+      "ens_spikes_per_s_cut": [
+       126.66666666666667,
+       120.0,
+       113.33333333333334,
+       146.66666666666669,
+       133.33333333333334,
+       100.0,
+       116.66666666666667,
+       120.0,
+       123.33333333333334,
+       106.66666666666667
+      ],
+      "ca1r_G_spikes": [
+       39.0,
+       84.0,
+       94.0,
+       65.0,
+       51.0,
+       87.0,
+       78.0,
+       49.0,
+       86.0,
+       75.0
+      ],
+      "ec5_G_spikes": [
+       20.0,
+       40.0,
+       55.0,
+       42.0,
+       28.0,
+       48.0,
+       43.0,
+       28.0,
+       57.0,
+       39.0
+      ],
+      "event_group_spikes": [
+       1.0,
+       26.0,
+       53.0,
+       26.0,
+       3.0,
+       41.0,
+       24.0,
+       1.0,
+       25.0,
+       40.0
+      ],
+      "eci_hz": [
+       5.833333333333334,
+       20.833333333333336,
+       29.444444444444446,
+       18.24074074074074,
+       7.12962962962963,
+       23.981481481481485,
+       16.481481481481485,
+       5.462962962962963,
+       20.0,
+       20.27777777777778
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.1683333333333342
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 4,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       180.0,
+       186.66666666666669,
+       156.66666666666669,
+       160.0,
+       140.0,
+       130.0,
+       133.33333333333334,
+       183.33333333333334,
+       193.33333333333334,
+       196.66666666666669
+      ],
+      "ens_spikes_per_s_cut": [
+       150.0,
+       176.66666666666669,
+       173.33333333333334,
+       126.66666666666667,
+       150.0,
+       180.0,
+       163.33333333333334,
+       176.66666666666669,
+       150.0,
+       166.66666666666669
+      ],
+      "ca1r_G_spikes": [
+       68.0,
+       78.0,
+       61.0,
+       54.0,
+       52.0,
+       44.0,
+       54.0,
+       73.0,
+       79.0,
+       81.0
+      ],
+      "ec5_G_spikes": [
+       36.0,
+       49.0,
+       33.0,
+       31.0,
+       26.0,
+       19.0,
+       30.0,
+       41.0,
+       44.0,
+       52.0
+      ],
+      "event_group_spikes": [
+       2.0,
+       9.0,
+       1.0,
+       23.0,
+       4.0,
+       2.0,
+       4.0,
+       0.0,
+       22.0,
+       35.00000000000001
+      ],
+      "eci_hz": [
+       12.685185185185185,
+       15.462962962962965,
+       9.814814814814817,
+       15.740740740740742,
+       9.166666666666668,
+       5.648148148148148,
+       12.222222222222221,
+       14.074074074074074,
+       18.88888888888889,
+       24.166666666666668
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       110.0,
+       126.66666666666667,
+       176.66666666666669,
+       133.33333333333334,
+       160.0,
+       123.33333333333334,
+       170.0,
+       203.33333333333334,
+       133.33333333333334,
+       153.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       120.0,
+       146.66666666666669,
+       120.0,
+       156.66666666666669,
+       110.0,
+       123.33333333333334,
+       140.0,
+       120.0,
+       136.66666666666669,
+       130.0
+      ],
+      "ca1r_G_spikes": [
+       48.0,
+       54.0,
+       83.0,
+       54.0,
+       70.0,
+       57.0,
+       75.0,
+       98.0,
+       53.0,
+       67.0
+      ],
+      "ec5_G_spikes": [
+       25.0,
+       37.0,
+       51.0,
+       39.0,
+       46.0,
+       35.0,
+       47.0,
+       57.0,
+       24.0,
+       36.0
+      ],
+      "event_group_spikes": [
+       2.0,
+       4.0,
+       24.0,
+       8.0,
+       5.0,
+       1.0,
+       26.0,
+       42.0,
+       15.0,
+       37.0
+      ],
+      "eci_hz": [
+       6.9444444444444455,
+       8.240740740740742,
+       18.425925925925927,
+       11.574074074074074,
+       14.814814814814817,
+       7.870370370370371,
+       21.574074074074076,
+       28.055555555555554,
+       10.925925925925926,
+       18.14814814814815
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.16666666666666669
+     }
+    ],
+    "1.9": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       116.66666666666667,
+       186.66666666666669,
+       120.0,
+       153.33333333333334,
+       226.66666666666669,
+       170.0,
+       230.0,
+       226.66666666666669,
+       156.66666666666669,
+       186.66666666666669
+      ],
+      "ens_spikes_per_s_cut": [
+       150.0,
+       143.33333333333334,
+       120.0,
+       120.0,
+       140.0,
+       183.33333333333334,
+       140.0,
+       140.0,
+       146.66666666666669,
+       96.66666666666667
+      ],
+      "ca1r_G_spikes": [
+       42.0,
+       84.0,
+       55.0,
+       60.0,
+       106.0,
+       77.0,
+       116.0,
+       109.0,
+       71.0,
+       85.0
+      ],
+      "ec5_G_spikes": [
+       22.0,
+       40.0,
+       31.0,
+       39.0,
+       63.0,
+       36.0,
+       79.0,
+       53.0,
+       38.0,
+       51.0
+      ],
+      "event_group_spikes": [
+       1.0,
+       42.0,
+       2.0,
+       0.0,
+       68.0,
+       43.0,
+       61.0,
+       62.0,
+       19.0,
+       42.0
+      ],
+      "eci_hz": [
+       5.092592592592593,
+       23.51851851851852,
+       6.666666666666667,
+       7.592592592592593,
+       37.96296296296297,
+       20.555555555555557,
+       36.574074074074076,
+       29.907407407407405,
+       15.648148148148149,
+       25.185185185185187
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.1683333333333342
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 3,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       193.33333333333334,
+       210.0,
+       180.0,
+       246.66666666666669,
+       216.66666666666669,
+       230.0,
+       226.66666666666669,
+       200.0,
+       233.33333333333334,
+       213.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       183.33333333333334,
+       213.33333333333334,
+       193.33333333333334,
+       190.0,
+       183.33333333333334,
+       183.33333333333334,
+       203.33333333333334,
+       160.0,
+       186.66666666666669,
+       163.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       72.0,
+       92.0,
+       68.0,
+       109.0,
+       90.0,
+       98.0,
+       94.0,
+       85.0,
+       97.0,
+       88.0
+      ],
+      "ec5_G_spikes": [
+       36.0,
+       50.0,
+       39.0,
+       58.0,
+       56.0,
+       60.0,
+       50.0,
+       47.0,
+       52.0,
+       55.0
+      ],
+      "event_group_spikes": [
+       25.0,
+       15.0,
+       5.0,
+       44.0,
+       17.0,
+       57.0,
+       30.0,
+       23.0,
+       30.0,
+       19.0
+      ],
+      "eci_hz": [
+       18.51851851851852,
+       21.75925925925926,
+       11.574074074074074,
+       31.666666666666668,
+       20.833333333333336,
+       33.611111111111114,
+       25.462962962962965,
+       19.722222222222225,
+       24.90740740740741,
+       20.833333333333336
+      ],
+      "p99_planted": 0.17000000000000173,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       176.66666666666669,
+       236.66666666666669,
+       200.0,
+       130.0,
+       196.66666666666669,
+       163.33333333333334,
+       150.0,
+       130.0,
+       126.66666666666667,
+       200.0
+      ],
+      "ens_spikes_per_s_cut": [
+       150.0,
+       153.33333333333334,
+       170.0,
+       146.66666666666669,
+       173.33333333333334,
+       143.33333333333334,
+       150.0,
+       126.66666666666667,
+       143.33333333333334,
+       173.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       78.0,
+       109.0,
+       91.0,
+       48.0,
+       90.0,
+       78.0,
+       65.0,
+       60.0,
+       54.0,
+       97.0
+      ],
+      "ec5_G_spikes": [
+       59.0,
+       59.0,
+       52.0,
+       29.0,
+       53.0,
+       46.0,
+       43.0,
+       42.0,
+       40.0,
+       58.0
+      ],
+      "event_group_spikes": [
+       19.0,
+       63.0,
+       23.0,
+       7.000000000000001,
+       35.00000000000001,
+       21.0,
+       3.0,
+       3.0,
+       11.0,
+       41.0
+      ],
+      "eci_hz": [
+       20.27777777777778,
+       33.05555555555556,
+       18.981481481481485,
+       10.555555555555555,
+       24.629629629629633,
+       14.722222222222223,
+       11.38888888888889,
+       11.111111111111112,
+       10.185185185185185,
+       26.01851851851852
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.16666666666666669
+     }
+    ]
+   },
+   "plant": {
+    "r1_x1.8": {
+     "level": 1.8,
+     "n_planted": 106,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r1_x1.9": {
+     "level": 1.9,
+     "n_planted": 106,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.8": {
+     "level": 1.8,
+     "n_planted": 124,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.9": {
+     "level": 1.9,
+     "n_planted": 124,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.8": {
+     "level": 1.8,
+     "n_planted": 104,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.9": {
+     "level": 1.9,
+     "n_planted": 104,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    }
+   },
+   "no_valid_pair": false
+  },
+  {
+   "seed": 103,
+   "status": "complete",
+   "levels": {
+    "1.8": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 3,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       true,
+       true,
+       false,
+       true,
+       false,
+       true,
+       false,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       160.0,
+       196.66666666666669,
+       176.66666666666669,
+       186.66666666666669,
+       216.66666666666669,
+       140.0,
+       213.33333333333334,
+       180.0,
+       193.33333333333334,
+       230.0
+      ],
+      "ens_spikes_per_s_cut": [
+       163.33333333333334,
+       183.33333333333334,
+       176.66666666666669,
+       183.33333333333334,
+       190.0,
+       156.66666666666669,
+       176.66666666666669,
+       173.33333333333334,
+       193.33333333333334,
+       170.0
+      ],
+      "ca1r_G_spikes": [
+       46.0,
+       72.0,
+       61.0,
+       73.0,
+       84.0,
+       39.0,
+       79.0,
+       52.0,
+       68.0,
+       91.0
+      ],
+      "ec5_G_spikes": [
+       33.0,
+       44.0,
+       31.0,
+       42.0,
+       57.0,
+       14.0,
+       39.0,
+       30.0,
+       46.0,
+       55.0
+      ],
+      "event_group_spikes": [
+       0.0,
+       17.0,
+       21.0,
+       1.0,
+       45.0,
+       0.0,
+       17.0,
+       1.0,
+       17.0,
+       44.0
+      ],
+      "eci_hz": [
+       7.222222222222222,
+       19.074074074074076,
+       14.907407407407408,
+       13.425925925925926,
+       28.796296296296298,
+       3.9814814814814814,
+       17.129629629629633,
+       8.148148148148149,
+       15.37037037037037,
+       26.944444444444446
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 3,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       false,
+       false,
+       true,
+       false,
+       true,
+       true,
+       true,
+       false,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       false,
+       true,
+       false,
+       false,
+       true,
+       true,
+       true,
+       true,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       116.66666666666667,
+       100.0,
+       116.66666666666667,
+       136.66666666666669,
+       100.0,
+       130.0,
+       116.66666666666667,
+       90.0,
+       100.0,
+       106.66666666666667
+      ],
+      "ens_spikes_per_s_cut": [
+       93.33333333333334,
+       133.33333333333334,
+       130.0,
+       106.66666666666667,
+       90.0,
+       133.33333333333334,
+       120.0,
+       103.33333333333334,
+       123.33333333333334,
+       103.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       41.0,
+       37.0,
+       39.0,
+       49.0,
+       29.0,
+       45.0,
+       44.0,
+       33.0,
+       36.0,
+       33.0
+      ],
+      "ec5_G_spikes": [
+       24.0,
+       15.0,
+       20.0,
+       26.0,
+       15.0,
+       26.0,
+       21.0,
+       16.0,
+       22.0,
+       14.0
+      ],
+      "event_group_spikes": [
+       10.0,
+       0.0,
+       1.0,
+       3.0,
+       1.0,
+       20.0,
+       2.0,
+       3.0,
+       1.0,
+       2.0
+      ],
+      "eci_hz": [
+       9.166666666666668,
+       4.62962962962963,
+       5.925925925925926,
+       6.7592592592592595,
+       4.62962962962963,
+       10.462962962962964,
+       6.851851851851851,
+       3.1481481481481484,
+       5.555555555555556,
+       5.648148148148148
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.33333333333333337
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       63.333333333333336,
+       63.333333333333336,
+       70.0,
+       46.66666666666667,
+       56.66666666666667,
+       60.0,
+       76.66666666666667,
+       63.333333333333336,
+       73.33333333333334,
+       70.0
+      ],
+      "ens_spikes_per_s_cut": [
+       83.33333333333334,
+       66.66666666666667,
+       46.66666666666667,
+       76.66666666666667,
+       80.0,
+       73.33333333333334,
+       60.0,
+       73.33333333333334,
+       66.66666666666667,
+       63.333333333333336
+      ],
+      "ca1r_G_spikes": [
+       13.0,
+       14.0,
+       16.0,
+       1.0,
+       13.0,
+       15.0,
+       18.0,
+       11.0,
+       12.0,
+       17.0
+      ],
+      "ec5_G_spikes": [
+       1.0,
+       4.0,
+       9.0,
+       0.0,
+       7.0,
+       8.0,
+       10.0,
+       1.0,
+       3.0,
+       7.0
+      ],
+      "event_group_spikes": [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "eci_hz": [
+       2.5,
+       3.240740740740741,
+       4.722222222222222,
+       1.388888888888889,
+       2.4074074074074074,
+       4.074074074074074,
+       4.62962962962963,
+       1.5740740740740742,
+       2.5925925925925926,
+       2.777777777777778
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.3350000000000009
+     }
+    ],
+    "1.9": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 3,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       226.66666666666669,
+       276.6666666666667,
+       193.33333333333334,
+       193.33333333333334,
+       273.33333333333337,
+       236.66666666666669,
+       233.33333333333334,
+       206.66666666666669,
+       180.0,
+       223.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       180.0,
+       176.66666666666669,
+       206.66666666666669,
+       223.33333333333334,
+       210.0,
+       203.33333333333334,
+       180.0,
+       213.33333333333334,
+       200.0,
+       193.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       85.0,
+       105.0,
+       69.0,
+       68.0,
+       109.0,
+       96.0,
+       90.0,
+       69.0,
+       62.0,
+       84.0
+      ],
+      "ec5_G_spikes": [
+       45.0,
+       52.0,
+       45.0,
+       44.0,
+       61.0,
+       51.0,
+       49.0,
+       42.0,
+       37.0,
+       51.0
+      ],
+      "event_group_spikes": [
+       31.0,
+       58.0,
+       2.0,
+       4.0,
+       50.0,
+       40.0,
+       27.000000000000007,
+       31.0,
+       4.0,
+       25.0
+      ],
+      "eci_hz": [
+       21.944444444444443,
+       31.944444444444446,
+       11.944444444444445,
+       15.555555555555557,
+       31.38888888888889,
+       25.555555555555557,
+       22.59259259259259,
+       18.796296296296298,
+       8.518518518518519,
+       21.203703703703702
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       false,
+       false,
+       true,
+       false,
+       false,
+       true,
+       false,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       113.33333333333334,
+       133.33333333333334,
+       126.66666666666667,
+       143.33333333333334,
+       140.0,
+       143.33333333333334,
+       153.33333333333334,
+       116.66666666666667,
+       120.0,
+       146.66666666666669
+      ],
+      "ens_spikes_per_s_cut": [
+       153.33333333333334,
+       116.66666666666667,
+       110.0,
+       126.66666666666667,
+       153.33333333333334,
+       130.0,
+       133.33333333333334,
+       133.33333333333334,
+       120.0,
+       136.66666666666669
+      ],
+      "ca1r_G_spikes": [
+       41.0,
+       60.0,
+       50.0,
+       57.0,
+       53.0,
+       54.0,
+       68.0,
+       50.0,
+       41.0,
+       55.0
+      ],
+      "ec5_G_spikes": [
+       23.0,
+       37.0,
+       22.0,
+       27.0,
+       28.0,
+       31.0,
+       35.0,
+       31.0,
+       22.0,
+       34.0
+      ],
+      "event_group_spikes": [
+       3.0,
+       0.0,
+       3.0,
+       17.0,
+       6.0,
+       25.0,
+       3.0,
+       3.0,
+       1.0,
+       3.0
+      ],
+      "eci_hz": [
+       6.851851851851851,
+       10.740740740740742,
+       6.203703703703704,
+       11.481481481481483,
+       9.444444444444445,
+       14.814814814814817,
+       10.462962962962964,
+       8.518518518518519,
+       4.907407407407408,
+       8.518518518518519
+      ],
+      "p99_planted": 0.33333333333333337,
+      "p99_L0": 0.33333333333333337
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       true,
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       83.33333333333334,
+       66.66666666666667,
+       80.0,
+       90.0,
+       126.66666666666667,
+       86.66666666666667,
+       100.0,
+       110.0,
+       86.66666666666667,
+       93.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       63.333333333333336,
+       90.0,
+       76.66666666666667,
+       103.33333333333334,
+       73.33333333333334,
+       86.66666666666667,
+       76.66666666666667,
+       90.0,
+       83.33333333333334,
+       93.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       19.0,
+       15.0,
+       16.0,
+       29.0,
+       30.0,
+       13.0,
+       22.0,
+       25.0,
+       16.0,
+       21.0
+      ],
+      "ec5_G_spikes": [
+       8.0,
+       8.0,
+       8.0,
+       13.0,
+       12.0,
+       3.0,
+       6.0,
+       15.0,
+       10.0,
+       13.0
+      ],
+      "event_group_spikes": [
+       1.0,
+       2.0,
+       1.0,
+       1.0,
+       2.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      "eci_hz": [
+       3.0555555555555554,
+       3.7962962962962963,
+       2.2222222222222223,
+       3.703703703703704,
+       3.611111111111111,
+       2.4074074074074074,
+       2.5925925925925926,
+       5.185185185185185,
+       3.8888888888888893,
+       2.5925925925925926
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.3350000000000009
+     }
+    ]
+   },
+   "plant": {
+    "r1_x1.8": {
+     "level": 1.8,
+     "n_planted": 115,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r1_x1.9": {
+     "level": 1.9,
+     "n_planted": 115,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.8": {
+     "level": 1.8,
+     "n_planted": 105,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.9": {
+     "level": 1.9,
+     "n_planted": 105,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.8": {
+     "level": 1.8,
+     "n_planted": 96,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.9": {
+     "level": 1.9,
+     "n_planted": 96,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    }
+   },
+   "no_valid_pair": false
+  },
+  {
+   "seed": 104,
+   "status": "complete",
+   "levels": {
+    "1.8": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       false,
+       true,
+       true,
+       false,
+       false,
+       true,
+       false,
+       false,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       false,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       106.66666666666667,
+       96.66666666666667,
+       116.66666666666667,
+       196.66666666666669,
+       156.66666666666669,
+       100.0,
+       130.0,
+       103.33333333333334,
+       96.66666666666667,
+       136.66666666666669
+      ],
+      "ens_spikes_per_s_cut": [
+       130.0,
+       116.66666666666667,
+       133.33333333333334,
+       130.0,
+       93.33333333333334,
+       120.0,
+       133.33333333333334,
+       126.66666666666667,
+       140.0,
+       116.66666666666667
+      ],
+      "ca1r_G_spikes": [
+       25.0,
+       28.0,
+       36.0,
+       68.0,
+       49.0,
+       19.0,
+       38.0,
+       23.0,
+       15.0,
+       36.0
+      ],
+      "ec5_G_spikes": [
+       9.0,
+       14.0,
+       22.0,
+       35.0,
+       24.0,
+       3.0,
+       23.0,
+       11.0,
+       2.0,
+       20.0
+      ],
+      "event_group_spikes": [
+       1.0,
+       0.0,
+       3.0,
+       36.0,
+       1.0,
+       0.0,
+       3.0,
+       1.0,
+       0.0,
+       4.0
+      ],
+      "eci_hz": [
+       3.5185185185185186,
+       3.8888888888888893,
+       5.0,
+       21.11111111111111,
+       6.296296296296297,
+       1.6666666666666667,
+       7.870370370370371,
+       3.703703703703704,
+       0.8333333333333334,
+       4.62962962962963
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 4,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       false,
+       true,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       140.0,
+       126.66666666666667,
+       96.66666666666667,
+       120.0,
+       176.66666666666669,
+       120.0,
+       106.66666666666667,
+       106.66666666666667,
+       133.33333333333334,
+       120.0
+      ],
+      "ens_spikes_per_s_cut": [
+       140.0,
+       106.66666666666667,
+       93.33333333333334,
+       80.0,
+       126.66666666666667,
+       93.33333333333334,
+       120.0,
+       100.0,
+       113.33333333333334,
+       130.0
+      ],
+      "ca1r_G_spikes": [
+       52.0,
+       48.0,
+       41.0,
+       42.0,
+       70.0,
+       52.0,
+       47.0,
+       44.0,
+       62.0,
+       49.0
+      ],
+      "ec5_G_spikes": [
+       39.0,
+       35.0,
+       30.0,
+       21.0,
+       45.0,
+       33.0,
+       39.0,
+       30.0,
+       43.0,
+       39.0
+      ],
+      "event_group_spikes": [
+       26.0,
+       24.0,
+       2.0,
+       5.0,
+       37.0,
+       11.0,
+       3.0,
+       0.0,
+       23.0,
+       1.0
+      ],
+      "eci_hz": [
+       20.09259259259259,
+       16.85185185185185,
+       9.722222222222221,
+       7.314814814814816,
+       22.037037037037038,
+       11.851851851851851,
+       11.944444444444445,
+       11.481481481481483,
+       19.629629629629633,
+       10.925925925925926
+      ],
+      "p99_planted": 0.17000000000000173,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       true,
+       false,
+       false,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       143.33333333333334,
+       133.33333333333334,
+       113.33333333333334,
+       120.0,
+       123.33333333333334,
+       180.0,
+       160.0,
+       160.0,
+       96.66666666666667,
+       143.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       100.0,
+       153.33333333333334,
+       116.66666666666667,
+       90.0,
+       103.33333333333334,
+       116.66666666666667,
+       140.0,
+       113.33333333333334,
+       110.0,
+       136.66666666666669
+      ],
+      "ca1r_G_spikes": [
+       39.0,
+       42.0,
+       38.0,
+       47.0,
+       34.0,
+       60.0,
+       63.0,
+       60.0,
+       27.0,
+       43.0
+      ],
+      "ec5_G_spikes": [
+       25.0,
+       28.0,
+       29.0,
+       30.0,
+       13.0,
+       36.0,
+       48.0,
+       46.0,
+       17.0,
+       26.0
+      ],
+      "event_group_spikes": [
+       8.0,
+       3.0,
+       4.0,
+       0.0,
+       3.0,
+       22.0,
+       24.0,
+       22.0,
+       1.0,
+       21.0
+      ],
+      "eci_hz": [
+       7.592592592592593,
+       6.9444444444444455,
+       7.12962962962963,
+       7.037037037037037,
+       5.277777777777778,
+       16.481481481481485,
+       16.203703703703702,
+       17.129629629629633,
+       3.9814814814814814,
+       12.12962962962963
+      ],
+      "p99_planted": 0.17000000000000173,
+      "p99_L0": 0.16666666666666669
+     }
+    ],
+    "1.9": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       false,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       206.66666666666669,
+       156.66666666666669,
+       183.33333333333334,
+       166.66666666666669,
+       233.33333333333334,
+       180.0,
+       150.0,
+       170.0,
+       213.33333333333334,
+       143.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       166.66666666666669,
+       143.33333333333334,
+       180.0,
+       126.66666666666667,
+       170.0,
+       163.33333333333334,
+       166.66666666666669,
+       143.33333333333334,
+       130.0,
+       170.0
+      ],
+      "ca1r_G_spikes": [
+       73.0,
+       48.0,
+       69.0,
+       58.0,
+       84.0,
+       69.0,
+       46.0,
+       50.0,
+       84.0,
+       46.0
+      ],
+      "ec5_G_spikes": [
+       44.0,
+       32.0,
+       41.0,
+       44.0,
+       50.0,
+       43.0,
+       26.0,
+       26.0,
+       48.0,
+       32.0
+      ],
+      "event_group_spikes": [
+       27.000000000000007,
+       3.0,
+       16.0,
+       2.0,
+       33.0,
+       22.0,
+       1.0,
+       1.0,
+       32.0,
+       4.0
+      ],
+      "eci_hz": [
+       20.462962962962965,
+       8.055555555555555,
+       13.981481481481483,
+       10.740740740740742,
+       19.074074074074076,
+       15.37037037037037,
+       6.388888888888889,
+       7.777777777777779,
+       19.90740740740741,
+       11.203703703703704
+      ],
+      "p99_planted": 0.1683333333333342,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 3,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       106.66666666666667,
+       130.0,
+       236.66666666666669,
+       200.0,
+       220.0,
+       230.0,
+       193.33333333333334,
+       190.0,
+       173.33333333333334,
+       133.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       126.66666666666667,
+       136.66666666666669,
+       126.66666666666667,
+       126.66666666666667,
+       140.0,
+       133.33333333333334,
+       140.0,
+       136.66666666666669,
+       116.66666666666667,
+       156.66666666666669
+      ],
+      "ca1r_G_spikes": [
+       38.0,
+       55.0,
+       104.0,
+       91.0,
+       103.0,
+       106.0,
+       87.0,
+       79.0,
+       72.0,
+       55.0
+      ],
+      "ec5_G_spikes": [
+       19.0,
+       31.0,
+       69.0,
+       62.0,
+       58.0,
+       60.0,
+       50.0,
+       45.0,
+       49.0,
+       36.0
+      ],
+      "event_group_spikes": [
+       3.0,
+       16.0,
+       59.0,
+       26.0,
+       44.0,
+       65.0,
+       34.0,
+       28.000000000000004,
+       20.0,
+       3.0
+      ],
+      "eci_hz": [
+       5.740740740740741,
+       15.925925925925926,
+       39.72222222222222,
+       25.833333333333336,
+       32.68518518518518,
+       38.7962962962963,
+       25.833333333333336,
+       19.444444444444443,
+       18.88888888888889,
+       11.574074074074074
+      ],
+      "p99_planted": 0.33333333333333337,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       true,
+       false,
+       false,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       143.33333333333334,
+       173.33333333333334,
+       103.33333333333334,
+       126.66666666666667,
+       133.33333333333334,
+       140.0,
+       136.66666666666669,
+       116.66666666666667,
+       146.66666666666669,
+       153.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       150.0,
+       160.0,
+       123.33333333333334,
+       116.66666666666667,
+       153.33333333333334,
+       130.0,
+       146.66666666666669,
+       150.0,
+       106.66666666666667,
+       133.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       50.0,
+       56.0,
+       30.0,
+       47.0,
+       50.0,
+       43.0,
+       48.0,
+       33.0,
+       50.0,
+       48.0
+      ],
+      "ec5_G_spikes": [
+       35.0,
+       35.0,
+       13.0,
+       28.0,
+       38.0,
+       31.0,
+       34.0,
+       21.0,
+       36.0,
+       35.0
+      ],
+      "event_group_spikes": [
+       1.0,
+       21.0,
+       0.0,
+       0.0,
+       0.0,
+       3.0,
+       2.0,
+       2.0,
+       4.0,
+       5.0
+      ],
+      "eci_hz": [
+       9.722222222222221,
+       13.518518518518519,
+       2.5,
+       6.388888888888889,
+       8.055555555555555,
+       8.611111111111112,
+       7.592592592592593,
+       5.092592592592593,
+       8.88888888888889,
+       10.37037037037037
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.16666666666666669
+     }
+    ]
+   },
+   "plant": {
+    "r1_x1.8": {
+     "level": 1.8,
+     "n_planted": 115,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r1_x1.9": {
+     "level": 1.9,
+     "n_planted": 115,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.8": {
+     "level": 1.8,
+     "n_planted": 110,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.9": {
+     "level": 1.9,
+     "n_planted": 110,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.8": {
+     "level": 1.8,
+     "n_planted": 106,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.9": {
+     "level": 1.9,
+     "n_planted": 106,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    }
+   },
+   "no_valid_pair": false
+  },
+  {
+   "seed": 105,
+   "status": "complete",
+   "levels": {
+    "1.8": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 3,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       73.33333333333334,
+       50.0,
+       46.66666666666667,
+       53.333333333333336,
+       66.66666666666667,
+       50.0,
+       36.66666666666667,
+       50.0,
+       43.333333333333336,
+       60.0
+      ],
+      "ens_spikes_per_s_cut": [
+       66.66666666666667,
+       56.66666666666667,
+       36.66666666666667,
+       46.66666666666667,
+       60.0,
+       43.333333333333336,
+       53.333333333333336,
+       56.66666666666667,
+       63.333333333333336,
+       63.333333333333336
+      ],
+      "ca1r_G_spikes": [
+       23.0,
+       19.0,
+       10.0,
+       16.0,
+       20.0,
+       12.0,
+       9.0,
+       16.0,
+       16.0,
+       21.0
+      ],
+      "ec5_G_spikes": [
+       9.0,
+       3.0,
+       0.0,
+       2.0,
+       5.0,
+       1.0,
+       0.0,
+       0.0,
+       5.0,
+       2.0
+      ],
+      "event_group_spikes": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "eci_hz": [
+       3.240740740740741,
+       2.5,
+       0.925925925925926,
+       1.5740740740740742,
+       2.2222222222222223,
+       2.6851851851851856,
+       1.5740740740740742,
+       1.388888888888889,
+       2.777777777777778,
+       1.5740740740740742
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       93.33333333333334,
+       66.66666666666667,
+       120.0,
+       96.66666666666667,
+       90.0,
+       70.0,
+       100.0,
+       123.33333333333334,
+       110.0,
+       80.0
+      ],
+      "ens_spikes_per_s_cut": [
+       66.66666666666667,
+       86.66666666666667,
+       123.33333333333334,
+       80.0,
+       110.0,
+       83.33333333333334,
+       60.0,
+       80.0,
+       86.66666666666667,
+       93.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       32.0,
+       30.0,
+       53.0,
+       39.0,
+       36.0,
+       17.0,
+       47.0,
+       59.0,
+       48.0,
+       30.0
+      ],
+      "ec5_G_spikes": [
+       7.0,
+       9.0,
+       19.0,
+       14.0,
+       19.0,
+       1.0,
+       25.0,
+       26.0,
+       26.0,
+       9.0
+      ],
+      "event_group_spikes": [
+       1.0,
+       2.0,
+       19.0,
+       3.0,
+       4.0,
+       0.0,
+       4.0,
+       17.0,
+       21.0,
+       0.0
+      ],
+      "eci_hz": [
+       1.388888888888889,
+       3.703703703703704,
+       12.87037037037037,
+       4.537037037037037,
+       6.388888888888889,
+       0.2777777777777778,
+       7.777777777777779,
+       12.222222222222221,
+       14.351851851851851,
+       2.1296296296296298
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.3350000000000009
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 4,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       146.66666666666669,
+       230.0,
+       173.33333333333334,
+       200.0,
+       136.66666666666669,
+       173.33333333333334,
+       203.33333333333334,
+       170.0,
+       210.0,
+       193.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       150.0,
+       150.0,
+       170.0,
+       180.0,
+       160.0,
+       153.33333333333334,
+       176.66666666666669,
+       163.33333333333334,
+       163.33333333333334,
+       166.66666666666669
+      ],
+      "ca1r_G_spikes": [
+       57.0,
+       102.0,
+       71.0,
+       83.0,
+       58.0,
+       68.0,
+       94.0,
+       74.0,
+       90.0,
+       74.0
+      ],
+      "ec5_G_spikes": [
+       29.0,
+       59.0,
+       43.0,
+       44.0,
+       36.0,
+       42.0,
+       52.0,
+       53.0,
+       48.0,
+       39.0
+      ],
+      "event_group_spikes": [
+       4.0,
+       28.000000000000004,
+       10.0,
+       22.0,
+       3.0,
+       4.0,
+       15.0,
+       6.0,
+       30.0,
+       17.0
+      ],
+      "eci_hz": [
+       8.240740740740742,
+       22.77777777777778,
+       13.518518518518519,
+       17.59259259259259,
+       8.333333333333334,
+       10.277777777777779,
+       17.87037037037037,
+       14.25925925925926,
+       21.574074074074076,
+       13.518518518518519
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.1683333333333342
+     }
+    ],
+    "1.9": [
+     {
+      "round": 1,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 4,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 0,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       false,
+       false,
+       true,
+       false,
+       false,
+       true,
+       false,
+       true,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_spikes_per_s_intact": [
+       63.333333333333336,
+       56.66666666666667,
+       83.33333333333334,
+       80.0,
+       40.0,
+       63.333333333333336,
+       66.66666666666667,
+       76.66666666666667,
+       56.66666666666667,
+       73.33333333333334
+      ],
+      "ens_spikes_per_s_cut": [
+       56.66666666666667,
+       73.33333333333334,
+       66.66666666666667,
+       66.66666666666667,
+       63.333333333333336,
+       66.66666666666667,
+       63.333333333333336,
+       60.0,
+       66.66666666666667,
+       63.333333333333336
+      ],
+      "ca1r_G_spikes": [
+       15.0,
+       20.0,
+       26.0,
+       30.0,
+       15.0,
+       20.0,
+       19.0,
+       25.0,
+       24.0,
+       21.0
+      ],
+      "ec5_G_spikes": [
+       3.0,
+       8.0,
+       11.0,
+       4.0,
+       2.0,
+       8.0,
+       8.0,
+       9.0,
+       4.0,
+       4.0
+      ],
+      "event_group_spikes": [
+       0.0,
+       0.0,
+       4.0,
+       1.0,
+       1.0,
+       2.0,
+       0.0,
+       2.0,
+       0.0,
+       0.0
+      ],
+      "eci_hz": [
+       1.5740740740740742,
+       2.962962962962963,
+       4.074074074074074,
+       2.4074074074074074,
+       2.5,
+       2.5925925925925926,
+       2.314814814814815,
+       3.0555555555555554,
+       2.5,
+       1.6666666666666667
+      ],
+      "p99_planted": 0.1683333333333342,
+      "p99_L0": 0.16666666666666669
+     },
+     {
+      "round": 2,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 1,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       false,
+       true,
+       false,
+       true,
+       true,
+       true,
+       false,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       true,
+       true,
+       false,
+       true,
+       true,
+       false,
+       false,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       96.66666666666667,
+       130.0,
+       83.33333333333334,
+       96.66666666666667,
+       96.66666666666667,
+       133.33333333333334,
+       96.66666666666667,
+       103.33333333333334,
+       100.0,
+       116.66666666666667
+      ],
+      "ens_spikes_per_s_cut": [
+       86.66666666666667,
+       100.0,
+       100.0,
+       110.0,
+       96.66666666666667,
+       103.33333333333334,
+       93.33333333333334,
+       106.66666666666667,
+       103.33333333333334,
+       103.33333333333334
+      ],
+      "ca1r_G_spikes": [
+       34.0,
+       64.0,
+       32.0,
+       51.0,
+       37.0,
+       64.0,
+       27.0,
+       41.0,
+       37.0,
+       54.0
+      ],
+      "ec5_G_spikes": [
+       12.0,
+       29.0,
+       7.0,
+       24.0,
+       12.0,
+       31.0,
+       6.0,
+       26.0,
+       13.0,
+       29.0
+      ],
+      "event_group_spikes": [
+       3.0,
+       22.0,
+       0.0,
+       20.0,
+       0.0,
+       18.0,
+       2.0,
+       24.0,
+       1.0,
+       3.0
+      ],
+      "eci_hz": [
+       5.833333333333334,
+       16.75925925925926,
+       4.2592592592592595,
+       13.518518518518519,
+       1.2037037037037037,
+       15.740740740740742,
+       0.462962962962963,
+       15.740740740740742,
+       3.8888888888888893,
+       8.611111111111112
+      ],
+      "p99_planted": 0.16666666666666669,
+      "p99_L0": 0.3350000000000009
+     },
+     {
+      "round": 3,
+      "counts": true,
+      "g2": {
+       "planted": true,
+       "L0": true,
+       "planted_violations": [],
+       "planted_gt100_max": 0.0
+      },
+      "liveness": {
+       "planted": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       },
+       "L0": {
+        "event_group": {
+         "alive": false,
+         "n_above": 2,
+         "n_readings": 215
+        },
+        "ca1_decoder": {
+         "alive": null,
+         "n_event_cues": 0,
+         "n_answers": 0
+        },
+        "ca3_half": {
+         "alive": null,
+         "n_half": 0
+        }
+       }
+      },
+      "planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false
+      ],
+      "L0_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_spikes_per_s_intact": [
+       233.33333333333334,
+       213.33333333333334,
+       270.0,
+       310.0,
+       306.6666666666667,
+       333.33333333333337,
+       180.0,
+       286.6666666666667,
+       193.33333333333334,
+       250.0
+      ],
+      "ens_spikes_per_s_cut": [
+       166.66666666666669,
+       170.0,
+       210.0,
+       186.66666666666669,
+       203.33333333333334,
+       190.0,
+       206.66666666666669,
+       210.0,
+       163.33333333333334,
+       196.66666666666669
+      ],
+      "ca1r_G_spikes": [
+       98.0,
+       88.0,
+       111.0,
+       136.0,
+       140.0,
+       149.0,
+       66.0,
+       120.0,
+       75.0,
+       108.0
+      ],
+      "ec5_G_spikes": [
+       49.0,
+       45.0,
+       52.0,
+       69.0,
+       65.0,
+       70.0,
+       35.0,
+       56.0,
+       45.0,
+       50.0
+      ],
+      "event_group_spikes": [
+       42.0,
+       29.0,
+       40.0,
+       60.0,
+       64.0,
+       81.0,
+       5.0,
+       58.0,
+       3.0,
+       47.0
+      ],
+      "eci_hz": [
+       24.722222222222225,
+       20.27777777777778,
+       26.574074074074076,
+       35.18518518518518,
+       38.24074074074074,
+       40.92592592592593,
+       8.796296296296296,
+       30.74074074074074,
+       10.555555555555555,
+       25.64814814814815
+      ],
+      "p99_planted": 0.1683333333333342,
+      "p99_L0": 0.1683333333333342
+     }
+    ]
+   },
+   "plant": {
+    "r1_x1.8": {
+     "level": 1.8,
+     "n_planted": 88,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r1_x1.9": {
+     "level": 1.9,
+     "n_planted": 88,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.8": {
+     "level": 1.8,
+     "n_planted": 94,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r2_x1.9": {
+     "level": 1.9,
+     "n_planted": 94,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.8": {
+     "level": 1.8,
+     "n_planted": 111,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    },
+    "r3_x1.9": {
+     "level": 1.9,
+     "n_planted": 111,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_over_target": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_level": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "n_above_w_max_declared_exception": 0,
+     "frac_plastic_at_or_above_w_max": 0.0,
+     "plant_checks_pass": true
+    }
+   },
+   "no_valid_pair": false
+  }
+ ],
+ "evaluation": {
+  "levels": {
+   "1.8": {
+    "planted_hit_per_seed": [
+     0.6333333333333333,
+     0.8333333333333334,
+     0.4,
+     0.6666666666666666,
+     0.5666666666666667
+    ],
+    "planted_hit_pooled": [
+     93,
+     150,
+     [
+      0.5372368879452849,
+      0.6979228157457078
+     ]
+    ],
+    "control_false_per_seed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cross_P_read_Gc": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03333333333333333
+    ],
+    "cross_Pc_read_G": [
+     0.0,
+     0.0,
+     0.03333333333333333,
+     0.0,
+     0.0
+    ],
+    "L0_hit_per_seed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "open_loop_hit_per_seed": [
+     0.6666666666666666,
+     0.9666666666666667,
+     0.5666666666666667,
+     0.6,
+     0.4
+    ],
+    "ens_spikes_per_s_intact": [
+     161.44444444444443,
+     157.77777777777777,
+     121.66666666666667,
+     128.66666666666669,
+     110.55555555555557
+    ],
+    "ens_spikes_per_s_cut": [
+     136.44444444444446,
+     137.44444444444446,
+     119.7777777777778,
+     117.44444444444447,
+     101.66666666666669
+    ],
+    "d10_style_rule": {
+     "label": "D10-style rule, report-only, not a D10 verdict",
+     "items": {
+      "A1_planted_hit": {
+       "per_seed": [
+        0.6333333333333333,
+        0.8333333333333334,
+        0.4,
+        0.6666666666666666,
+        0.5666666666666667
+       ],
+       "mean": 0.6199999999999999,
+       "n_seeds_ok": 1,
+       "pass": false
+      },
+      "A2_control_false": {
+       "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "mean": 0.0,
+       "n_seeds_ok": 5,
+       "pass": true
+      },
+      "A2_cross_P_read_Gc": {
+       "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.03333333333333333
+       ],
+       "mean": 0.006666666666666666,
+       "n_seeds_ok": 5,
+       "pass": true
+      },
+      "A2_cross_Pc_read_G": {
+       "per_seed": [
+        0.0,
+        0.0,
+        0.03333333333333333,
+        0.0,
+        0.0
+       ],
+       "mean": 0.006666666666666666,
+       "n_seeds_ok": 5,
+       "pass": true
+      },
+      "A3_L0_hit": {
+       "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "mean": 0.0,
+       "n_seeds_ok": 5,
+       "pass": true
+      },
+      "A3_drop": {
+       "per_seed": [
+        0.6333333333333333,
+        0.8333333333333334,
+        0.4,
+        0.6666666666666666,
+        0.5666666666666667
+       ],
+       "mean": 0.6199999999999999,
+       "n_seeds_ok": 1,
+       "pass": false
+      },
+      "A3_mcnemar": {
+       "p": 2.0194839173657902e-28,
+       "n_pairs": 150,
+       "pass": true
+      }
+     },
+     "all_hold": false
+    }
+   },
+   "1.9": {
+    "planted_hit_per_seed": [
+     0.8666666666666667,
+     0.9333333333333333,
+     0.6666666666666666,
+     0.8,
+     0.6666666666666666
+    ],
+    "planted_hit_pooled": [
+     118,
+     150,
+     [
+      0.7123933773893352,
+      0.8492697634871662
+     ]
+    ],
+    "control_false_per_seed": [
+     0.0,
+     0.0,
+     0.0,
+     0.03333333333333333,
+     0.0
+    ],
+    "cross_P_read_Gc": [
+     0.0,
+     0.0,
+     0.0,
+     0.03333333333333333,
+     0.0
+    ],
+    "cross_Pc_read_G": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.03333333333333333
+    ],
+    "L0_hit_per_seed": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "open_loop_hit_per_seed": [
+     0.8666666666666667,
+     0.9,
+     0.5333333333333333,
+     0.9666666666666667,
+     0.5
+    ],
+    "ens_spikes_per_s_intact": [
+     197.88888888888886,
+     187.7777777777778,
+     150.11111111111111,
+     166.33333333333337,
+     143.0
+    ],
+    "ens_spikes_per_s_cut": [
+     157.66666666666666,
+     159.0,
+     137.88888888888889,
+     142.33333333333334,
+     118.44444444444444
+    ],
+    "d10_style_rule": {
+     "label": "D10-style rule, report-only, not a D10 verdict",
+     "items": {
+      "A1_planted_hit": {
+       "per_seed": [
+        0.8666666666666667,
+        0.9333333333333333,
+        0.6666666666666666,
+        0.8,
+        0.6666666666666666
+       ],
+       "mean": 0.7866666666666666,
+       "n_seeds_ok": 3,
+       "pass": false
+      },
+      "A2_control_false": {
+       "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.03333333333333333,
+        0.0
+       ],
+       "mean": 0.006666666666666666,
+       "n_seeds_ok": 5,
+       "pass": true
+      },
+      "A2_cross_P_read_Gc": {
+       "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.03333333333333333,
+        0.0
+       ],
+       "mean": 0.006666666666666666,
+       "n_seeds_ok": 5,
+       "pass": true
+      },
+      "A2_cross_Pc_read_G": {
+       "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.03333333333333333
+       ],
+       "mean": 0.006666666666666666,
+       "n_seeds_ok": 5,
+       "pass": true
+      },
+      "A3_L0_hit": {
+       "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "mean": 0.0,
+       "n_seeds_ok": 5,
+       "pass": true
+      },
+      "A3_drop": {
+       "per_seed": [
+        0.8666666666666667,
+        0.9333333333333333,
+        0.6666666666666666,
+        0.8,
+        0.6666666666666666
+       ],
+       "mean": 0.7866666666666666,
+       "n_seeds_ok": 3,
+       "pass": false
+      },
+      "A3_mcnemar": {
+       "p": 6.018531076210112e-36,
+       "n_pairs": 150,
+       "pass": true
+      }
+     },
+     "all_hold": false
+    }
+   }
+  },
+  "hit_vs_open_loop_rate": [
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 106.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 100.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 110.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 90.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 86.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 216.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 226.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 200.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 213.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 206.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 160.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 193.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 190.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 203.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 220.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 96.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 83.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 96.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 110.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 106.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 96.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 146.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 146.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 163.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 100.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 113.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 136.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 213.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 210.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 226.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 240.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 230.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 223.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 213.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 243.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 250.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 206.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 106.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 130.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 113.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 146.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 100.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 106.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 176.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 173.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 180.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 163.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 176.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 166.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 146.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 156.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 110.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 140.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 136.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 130.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 143.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 140.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 183.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 140.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 140.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 146.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 96.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 183.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 213.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 193.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 190.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 183.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 183.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 203.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 160.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 186.66666666666669,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 163.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 153.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 170.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 146.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 173.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 143.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 143.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 173.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 163.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 183.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 176.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 183.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 190.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 156.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 176.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 173.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 193.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 170.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 130.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 106.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 90.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 83.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 66.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 46.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 76.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 80.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 73.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 60.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 73.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 66.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 63.333333333333336,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 180.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 176.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 206.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 223.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 210.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 203.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 180.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 213.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 200.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 193.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 153.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 110.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 153.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 130.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 136.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 63.333333333333336,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 90.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 76.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 73.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 86.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 76.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 90.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 83.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 130.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 130.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 140.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 140.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 106.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 80.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 120.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 100.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 113.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 130.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 100.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 153.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 90.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 140.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 113.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 110.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 136.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 166.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 143.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 180.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 170.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 163.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 166.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 143.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 130.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 170.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 136.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 126.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 140.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 140.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 136.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 156.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 160.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 116.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 153.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 130.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 146.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 106.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 133.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 66.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 56.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 36.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 46.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 60.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 43.333333333333336,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 53.333333333333336,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 56.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 63.333333333333336,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 63.333333333333336,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 66.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 86.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 123.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 80.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 110.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 83.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 60.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 80.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 86.66666666666667,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 150.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 170.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 180.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 160.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 153.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 176.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 163.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 163.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.8,
+    "open_loop_ens_spikes_per_s": 166.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 56.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 73.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 66.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 66.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 63.333333333333336,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 66.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 63.333333333333336,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 60.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 66.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 63.333333333333336,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 86.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 100.0,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 100.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 110.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 96.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 93.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 106.66666666666667,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": false
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 103.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 166.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 170.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 210.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 186.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 203.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 190.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 206.66666666666669,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 210.0,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 163.33333333333334,
+    "open_loop_hit": true
+   },
+   {
+    "level": 1.9,
+    "open_loop_ens_spikes_per_s": 196.66666666666669,
+    "open_loop_hit": true
+   }
+  ]
+ },
+ "wording": "a planted pattern is 'detected' or 'not detected'; never recall"
+}

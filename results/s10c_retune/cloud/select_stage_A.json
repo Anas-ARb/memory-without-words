@@ -1,0 +1,372 @@
+{
+ "stage": "A",
+ "table": [
+  {
+   "cand": "A01",
+   "n_seeds": 2,
+   "pass_both": false,
+   "score": null,
+   "means": {},
+   "fails": {
+    "101": {
+     "H2": [
+      [
+       "stopped",
+       {
+        "layer": "ca1r",
+        "max1s_hz": 51.31018518518518,
+        "day": 1,
+        "sim_s": 8.912889336229963
+       }
+      ]
+     ]
+    },
+    "102": {
+     "H2": [
+      [
+       "stopped",
+       {
+        "layer": "ca1",
+        "max1s_hz": 51.2775,
+        "day": 1,
+        "sim_s": 8.912889336229963
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "cand": "A02",
+   "n_seeds": 2,
+   "pass_both": true,
+   "score": 7.0108010858836645,
+   "means": {
+    "ca3": 0.47859532110552855,
+    "ca3i": 16.53322688818071,
+    "cue_mean_pct": 11.483463541666666
+   },
+   "fails": {
+    "101": {},
+    "102": {}
+   }
+  },
+  {
+   "cand": "A03",
+   "n_seeds": 2,
+   "pass_both": true,
+   "score": 3.9622621865865684,
+   "means": {
+    "ca3": 0.37286304929244646,
+    "ca3i": 11.621111907110913,
+    "cue_mean_pct": 9.342447916666668
+   },
+   "fails": {
+    "101": {},
+    "102": {}
+   }
+  },
+  {
+   "cand": "A04",
+   "n_seeds": 2,
+   "pass_both": true,
+   "score": 4.315049878175202,
+   "means": {
+    "ca3": 0.34691516071892525,
+    "ca3i": 15.24012610924447,
+    "cue_mean_pct": 7.011848958333333
+   },
+   "fails": {
+    "101": {},
+    "102": {}
+   }
+  },
+  {
+   "cand": "A05",
+   "n_seeds": 2,
+   "pass_both": false,
+   "score": 4.18411160773535,
+   "means": {
+    "ca3": 0.2731818341408321,
+    "ca3i": 10.437936852025842,
+    "cue_mean_pct": 5.959244791666666
+   },
+   "fails": {
+    "101": {
+     "H3": [
+      [
+       2,
+       "cues_below_5pct",
+       7
+      ]
+     ]
+    },
+    "102": {
+     "H3": [
+      [
+       2,
+       "cues_below_5pct",
+       12
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "cand": "A06",
+   "n_seeds": 2,
+   "pass_both": false,
+   "score": 5.937319018246647,
+   "means": {
+    "ca3": 0.222236534005958,
+    "ca3i": 7.55391410423443,
+    "cue_mean_pct": 5.11875
+   },
+   "fails": {
+    "101": {
+     "H3": [
+      [
+       1,
+       "cues_below_5pct",
+       8
+      ],
+      [
+       2,
+       "cue_mean_below_5pct",
+       0.049942708333333335
+      ],
+      [
+       2,
+       "cues_below_5pct",
+       15
+      ]
+     ]
+    },
+    "102": {
+     "H3": [
+      [
+       1,
+       "cues_below_5pct",
+       9
+      ],
+      [
+       2,
+       "cue_mean_below_5pct",
+       0.045859375
+      ],
+      [
+       2,
+       "cues_below_5pct",
+       16
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "cand": "A07",
+   "n_seeds": 2,
+   "pass_both": false,
+   "score": null,
+   "means": {},
+   "fails": {
+    "101": {
+     "H2": [
+      [
+       "stopped",
+       {
+        "layer": "ca1r",
+        "max1s_hz": 53.75833333333333,
+        "day": 1,
+        "sim_s": 8.912889336229963
+       }
+      ]
+     ]
+    },
+    "102": {
+     "H2": [
+      [
+       "stopped",
+       {
+        "layer": "ca1",
+        "max1s_hz": 56.775,
+        "day": 1,
+        "sim_s": 8.912889336229963
+       }
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "cand": "A08",
+   "n_seeds": 2,
+   "pass_both": true,
+   "score": 2.74886655806506,
+   "means": {
+    "ca3": 0.405532675499038,
+    "ca3i": 10.8415379701386,
+    "cue_mean_pct": 8.767578125
+   },
+   "fails": {
+    "101": {},
+    "102": {}
+   }
+  },
+  {
+   "cand": "A09",
+   "n_seeds": 2,
+   "pass_both": true,
+   "score": 3.377359058410959,
+   "means": {
+    "ca3": 0.31362714485244747,
+    "ca3i": 6.656027899328084,
+    "cue_mean_pct": 7.1239583333333325
+   },
+   "fails": {
+    "101": {},
+    "102": {}
+   }
+  },
+  {
+   "cand": "A10",
+   "n_seeds": 2,
+   "pass_both": false,
+   "score": 3.969448198102131,
+   "means": {
+    "ca3": 0.3231634197857663,
+    "ca3i": 12.021586198232816,
+    "cue_mean_pct": 6.3075520833333325
+   },
+   "fails": {
+    "101": {
+     "H3": [
+      [
+       2,
+       "cues_below_5pct",
+       6
+      ]
+     ]
+    },
+    "102": {}
+   }
+  },
+  {
+   "cand": "A11",
+   "n_seeds": 2,
+   "pass_both": false,
+   "score": 5.780954769502115,
+   "means": {
+    "ca3": 0.2509811688846105,
+    "ca3i": 7.208630729129451,
+    "cue_mean_pct": 5.125781249999999
+   },
+   "fails": {
+    "101": {
+     "H3": [
+      [
+       1,
+       "cues_below_5pct",
+       10
+      ],
+      [
+       2,
+       "cue_mean_below_5pct",
+       0.046057291666666667
+      ],
+      [
+       2,
+       "cues_below_5pct",
+       19
+      ]
+     ]
+    },
+    "102": {
+     "H3": [
+      [
+       2,
+       "cue_mean_below_5pct",
+       0.0474375
+      ],
+      [
+       2,
+       "cues_below_5pct",
+       17
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "cand": "A12",
+   "n_seeds": 2,
+   "pass_both": false,
+   "score": 8.204549996361926,
+   "means": {
+    "ca3": 0.20152850084614954,
+    "ca3i": 4.546441133774776,
+    "cue_mean_pct": 4.261588541666667
+   },
+   "fails": {
+    "101": {
+     "H3": [
+      [
+       1,
+       "cue_mean_below_5pct",
+       0.043250000000000004
+      ],
+      [
+       1,
+       "cues_below_5pct",
+       23
+      ],
+      [
+       2,
+       "cue_mean_below_5pct",
+       0.040567708333333334
+      ],
+      [
+       2,
+       "cues_below_5pct",
+       20
+      ]
+     ]
+    },
+    "102": {
+     "H3": [
+      [
+       1,
+       "cue_mean_below_5pct",
+       0.04502604166666666
+      ],
+      [
+       1,
+       "cues_below_5pct",
+       18
+      ],
+      [
+       2,
+       "cue_mean_below_5pct",
+       0.04161979166666667
+      ],
+      [
+       2,
+       "cues_below_5pct",
+       21
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "winner": "A08",
+ "tie_within_0.10": null,
+ "ranked": [
+  "A08",
+  "A09",
+  "A03",
+  "A04",
+  "A02"
+ ],
+ "rule": "lowest score among candidates passing H1 to H6 on both seeds; A1 and recall numbers never used"
+}

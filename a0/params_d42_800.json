@@ -1,0 +1,9 @@
+{
+ "pkg_g_ref_i": 4.35561903190234,
+ "pkg_g_ref_s": 13.68341708084248,
+ "pkg_gain_meta": {
+  "from": "D42 R7, 800 cells, D37 base, seeds 101 and 102, R 8",
+  "version": "1a182cb0315530c58e82609a8b57cc9e7c0616a947d00801b521c531d9e383c7"
+ },
+ "pkg_r_i_ref": 9.746101718258444
+}

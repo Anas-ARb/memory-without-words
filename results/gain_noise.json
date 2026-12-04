@@ -1,0 +1,142 @@
+{
+ "q6": {
+  "101": {
+   "step": 0.05,
+   "mean_cell_gain": 1.5138675619420567,
+   "boot95_over_cells": [
+    1.4791439364731112,
+    1.5503998562192831
+   ],
+   "median_cell_gain": 1.1250438049134326,
+   "pop_total_gain": 0.8921353497349216,
+   "share_cells_at_floor": 0.004125,
+   "share_cells_count_lt5": 0.001,
+   "low_count_cells_share_of_mean": 0.005302965304423137,
+   "mean_gain_cells_count_ge5": 1.5073469217072937,
+   "mean_count_per_cell_plus": 269.3015,
+   "mean_count_per_cell_minus": 294.431125,
+   "sd_cell_gain": 1.6247190400142046
+  },
+  "102": {
+   "step": 0.05,
+   "mean_cell_gain": 2.337068906076476,
+   "boot95_over_cells": [
+    2.290100054888315,
+    2.385520702211205
+   ],
+   "median_cell_gain": 1.7289413719633728,
+   "pop_total_gain": 1.3104600085331874,
+   "share_cells_at_floor": 0.002625,
+   "share_cells_count_lt5": 0.001,
+   "low_count_cells_share_of_mean": 0.005744351782812292,
+   "mean_gain_cells_count_ge5": 2.3259699300693697,
+   "mean_count_per_cell_plus": 265.428625,
+   "mean_count_per_cell_minus": 302.594,
+   "sd_cell_gain": 2.186328195681225
+  },
+  "103": {
+   "step": 0.05,
+   "mean_cell_gain": 1.892880223805254,
+   "boot95_over_cells": [
+    1.855344653760267,
+    1.9318901807979212
+   ],
+   "median_cell_gain": 1.4371914009513054,
+   "pop_total_gain": 1.1558604225236024,
+   "share_cells_at_floor": 0.001,
+   "share_cells_count_lt5": 0.0,
+   "low_count_cells_share_of_mean": 0.0,
+   "mean_gain_cells_count_ge5": 1.892880223805254,
+   "mean_count_per_cell_plus": 273.381625,
+   "mean_count_per_cell_minus": 306.879375,
+   "sd_cell_gain": 1.7331131278534258
+  },
+  "104": {
+   "step": 0.05,
+   "mean_cell_gain": 1.5297541245721686,
+   "boot95_over_cells": [
+    1.4928553202586812,
+    1.5665686090366018
+   ],
+   "median_cell_gain": 1.1506932978478712,
+   "pop_total_gain": 0.9152225644056067,
+   "share_cells_at_floor": 0.0035,
+   "share_cells_count_lt5": 0.000875,
+   "low_count_cells_share_of_mean": 0.00467837753834088,
+   "mean_gain_cells_count_ge5": 1.5239307966836841,
+   "mean_count_per_cell_plus": 270.836125,
+   "mean_count_per_cell_minus": 296.793375,
+   "sd_cell_gain": 1.6276130319466382
+  },
+  "105": {
+   "step": 0.05,
+   "mean_cell_gain": 3.773172892878513,
+   "boot95_over_cells": [
+    3.7107035621688453,
+    3.835633822733895
+   ],
+   "median_cell_gain": 2.936522394382841,
+   "pop_total_gain": 2.2324702610610814,
+   "share_cells_at_floor": 0.001125,
+   "share_cells_count_lt5": 0.00025,
+   "low_count_cells_share_of_mean": 0.0012573258538327628,
+   "mean_gain_cells_count_ge5": 3.7693711278312745,
+   "mean_count_per_cell_plus": 274.690375,
+   "mean_count_per_cell_minus": 343.3985,
+   "sd_cell_gain": 2.9277704539748646
+  }
+ },
+ "q5": {
+  "101": {
+   "step": 0.05,
+   "mean_cell_gain": 2.9486765969778337,
+   "boot95_over_cells": [
+    2.889012326743347,
+    3.0072648347252606
+   ],
+   "median_cell_gain": 2.1539145804622706,
+   "pop_total_gain": 1.6337740398609313,
+   "share_cells_at_floor": 0.003625,
+   "share_cells_count_lt5": 0.0015,
+   "low_count_cells_share_of_mean": 0.008672281392259179,
+   "mean_gain_cells_count_ge5": 2.9274960879259617,
+   "mean_count_per_cell_plus": 273.682125,
+   "mean_count_per_cell_minus": 322.2555,
+   "sd_cell_gain": 2.6646094914049923
+  },
+  "102": {
+   "step": 0.05,
+   "mean_cell_gain": 3.559060439075147,
+   "boot95_over_cells": [
+    3.5028074274164207,
+    3.6203165867336935
+   ],
+   "median_cell_gain": 2.768477302860708,
+   "pop_total_gain": 2.1686488596196973,
+   "share_cells_at_floor": 0.0005,
+   "share_cells_count_lt5": 0.0,
+   "low_count_cells_share_of_mean": 0.0,
+   "mean_gain_cells_count_ge5": 3.559060439075147,
+   "mean_count_per_cell_plus": 283.8155,
+   "mean_count_per_cell_minus": 352.548875,
+   "sd_cell_gain": 2.7239053728738885
+  },
+  "103": {
+   "step": 0.05,
+   "mean_cell_gain": 2.2948572930509497,
+   "boot95_over_cells": [
+    2.2502326064444307,
+    2.341900699161351
+   ],
+   "median_cell_gain": 1.7040139569909485,
+   "pop_total_gain": 1.3371812210850642,
+   "share_cells_at_floor": 0.002875,
+   "share_cells_count_lt5": 0.00125,
+   "low_count_cells_share_of_mean": 0.006837874402211123,
+   "mean_gain_cells_count_ge5": 2.282017869446878,
+   "mean_count_per_cell_plus": 273.096875,
+   "mean_count_per_cell_minus": 312.169,
+   "sd_cell_gain": 2.096642311414212
+  }
+ }
+}

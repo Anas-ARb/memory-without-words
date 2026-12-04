@@ -1,0 +1,18 @@
+vendor/ca3net: code and parameters taken from KaliLab/ca3net
+
+Source: https://github.com/KaliLab/ca3net, commit dc0cf27b863f6b00e93be6a4f932e334dd508e29 (2026-04-13).
+Paper: Ecker A, Bagi B, Vértes E, Steinbach-Németh O, Karlócai MR, Papp OI, Miklós I, Hájos N, Freund TF, Gulyás AI,
+Káli S (2022). Hippocampal sharp wave-ripples and the associated sequence replay emerge from structured synaptic
+interactions in a network model of area CA3. eLife 11:e71850. doi 10.7554/eLife.71850, PMID 35040779.
+
+Licence: MIT. LICENSE in this folder is the repository's LICENSE file at that commit, kept verbatim.
+
+The copyright line as found in that file reads:
+    Copyright (c) 2015 yaringal
+It names neither the paper's authors nor KaliLab. It is reproduced as found and not changed. The script headers of
+the repository name the authors (András Ecker, Eszter Vértes, Bence Bagi, Szabolcs Káli).
+
+The authors were not contacted (owner's decision, 2026-10-30; asking them is the owner's call).
+
+Every file in this folder taken or ported from the repository carries a header naming the source file, the commit and
+what was changed. Changes for this study are listed in DEVIATIONS.md D5 and audits/2026-10-30_d5_plan.md.

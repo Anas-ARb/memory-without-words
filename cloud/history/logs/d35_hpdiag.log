@@ -1,0 +1,25 @@
+15:08:34 [d35_hpdiag] begin: expected 15 min, hard limit 30 min (until 15:38)
+created neura-1 2.31.43.212
+15:09:06 watchdog installed: active; token MISSING
+15:09:08 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+15:11:12 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+15:11:12 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+15:11:16 [d35_hpdiag] server up; deadline written on the server
+8db82e4fd2b0323634e1778f4bc3a994c43ce554
+results/pkg/checks/hp.json
+1
+15:12:28 [d35_hpdiag] D35 (h') diagnostic running (commit 8db82e4fd2b0323634e1778f4bc3a994c43ce554)
+DONE: (h') diagnostic finished
+15:13:04 [d35_hpdiag] diagnostic home in /d/PP/cell-place-memory-a0/results/d35_hpdiag_cloud
+15:13:04 [d35_hpdiag] D35 (h') diagnostic done
+15:13:04 [d35_hpdiag] exit code 0 after 4 min: bringing results home and the server down
+15:13:06 [d35_hpdiag] diagnostic home in /d/PP/cell-place-memory-a0/results/d35_hpdiag_cloud
+15:13:08 bringing results, audits and run copies home
+15:13:32 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+15:13:32 refreshing the snapshot
+snapshot 450782841 (1 older removed)
+deleted neura-1
+15:14:09 deleted; billing stopped (snapshot kept for the next 'up')
+15:14:10 [d35_hpdiag] server gone; billing stopped
+15:14:10 [d35_hpdiag] job time 0.07 h, about 0.02 EUR at 0.2452 EUR/h

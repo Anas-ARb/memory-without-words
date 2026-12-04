@@ -1,0 +1,304 @@
+{
+ "seeds": {
+  "w1170_s117": {
+   "L1_recruited": 0.504,
+   "L1_strict": 0.96,
+   "MAIN": {
+    "recruited": 0.762,
+    "strict": 0.623,
+    "removed": 58.5,
+    "added": 201.75,
+    "removed_outside_core": 0.702,
+    "added_inside_core": 0.208,
+    "k": {
+     "bite": 506,
+     "danger": 277
+    },
+    "passes": false
+   },
+   "SECONDARY": {
+    "recruited": 0.756,
+    "strict": 0.622,
+    "removed": 15.5,
+    "added": 226.0,
+    "removed_outside_core": 0.411,
+    "added_inside_core": 0.296,
+    "k": {
+     "bite": 506,
+     "danger": 277
+    },
+    "passes": false
+   },
+   "SHUFFLED": {
+    "recruited": 0.023,
+    "strict": 0.278,
+    "removed": 140.75,
+    "added": 384.5,
+    "removed_outside_core": 0.351,
+    "added_inside_core": 0.001,
+    "k": {
+     "bite": 506,
+     "danger": 277
+    },
+    "passes": false
+   },
+   "RANDOM": {
+    "recruited": 0.04,
+    "strict": 0.284,
+    "removed": 138.75,
+    "added": 381.5,
+    "removed_outside_core": 0.352,
+    "added_inside_core": 0.003,
+    "k": {
+     "bite": 506,
+     "danger": 277
+    },
+    "passes": false
+   }
+  },
+  "w1170_s119": {
+   "L1_recruited": 0.538,
+   "L1_strict": 0.951,
+   "MAIN": {
+    "recruited": 0.737,
+    "strict": 0.555,
+    "removed": 53.75,
+    "added": 199.0,
+    "removed_outside_core": 0.69,
+    "added_inside_core": 0.073,
+    "k": {
+     "bite": 453,
+     "danger": 345
+    },
+    "passes": false
+   },
+   "SECONDARY": {
+    "recruited": 0.739,
+    "strict": 0.558,
+    "removed": 16.5,
+    "added": 225.5,
+    "removed_outside_core": 0.471,
+    "added_inside_core": 0.167,
+    "k": {
+     "bite": 453,
+     "danger": 345
+    },
+    "passes": false
+   },
+   "SHUFFLED": {
+    "recruited": 0.06,
+    "strict": 0.273,
+    "removed": 140.75,
+    "added": 383.5,
+    "removed_outside_core": 0.316,
+    "added_inside_core": 0.007,
+    "k": {
+     "bite": 453,
+     "danger": 345
+    },
+    "passes": false
+   },
+   "RANDOM": {
+    "recruited": 0.046,
+    "strict": 0.27,
+    "removed": 140.75,
+    "added": 386.5,
+    "removed_outside_core": 0.315,
+    "added_inside_core": 0.004,
+    "k": {
+     "bite": 453,
+     "danger": 345
+    },
+    "passes": false
+   }
+  },
+  "w1001_s128": {
+   "L1_recruited": 0.658,
+   "L1_strict": 0.925,
+   "MAIN": {
+    "recruited": 0.742,
+    "strict": 0.538,
+    "removed": 60.25,
+    "added": 192.0,
+    "removed_outside_core": 0.626,
+    "added_inside_core": 0.039,
+    "k": {
+     "bite": 431,
+     "danger": 358
+    },
+    "passes": false
+   },
+   "SECONDARY": {
+    "recruited": 0.75,
+    "strict": 0.542,
+    "removed": 21.0,
+    "added": 217.5,
+    "removed_outside_core": 0.514,
+    "added_inside_core": 0.13,
+    "k": {
+     "bite": 431,
+     "danger": 358
+    },
+    "passes": false
+   },
+   "SHUFFLED": {
+    "recruited": 0.056,
+    "strict": 0.264,
+    "removed": 158.25,
+    "added": 380.5,
+    "removed_outside_core": 0.331,
+    "added_inside_core": 0.003,
+    "k": {
+     "bite": 431,
+     "danger": 358
+    },
+    "passes": false
+   },
+   "RANDOM": {
+    "recruited": 0.025,
+    "strict": 0.254,
+    "removed": 163.25,
+    "added": 390.0,
+    "removed_outside_core": 0.33,
+    "added_inside_core": 0.001,
+    "k": {
+     "bite": 431,
+     "danger": 358
+    },
+    "passes": false
+   }
+  },
+  "w1001_s127": {
+   "L1_recruited": 0.523,
+   "L1_strict": 0.925,
+   "MAIN": {
+    "recruited": 0.79,
+    "strict": 0.496,
+    "removed": 41.25,
+    "added": 227.25,
+    "removed_outside_core": 0.72,
+    "added_inside_core": 0.067,
+    "k": {
+     "bite": 462,
+     "danger": 393
+    },
+    "passes": false
+   },
+   "SECONDARY": {
+    "recruited": 0.788,
+    "strict": 0.496,
+    "removed": 12.5,
+    "added": 260.5,
+    "removed_outside_core": 0.289,
+    "added_inside_core": 0.155,
+    "k": {
+     "bite": 462,
+     "danger": 393
+    },
+    "passes": false
+   },
+   "SHUFFLED": {
+    "recruited": 0.042,
+    "strict": 0.236,
+    "removed": 137.0,
+    "added": 418.25,
+    "removed_outside_core": 0.348,
+    "added_inside_core": 0.004,
+    "k": {
+     "bite": 462,
+     "danger": 393
+    },
+    "passes": false
+   },
+   "RANDOM": {
+    "recruited": 0.022,
+    "strict": 0.232,
+    "removed": 139.5,
+    "added": 419.5,
+    "removed_outside_core": 0.348,
+    "added_inside_core": 0.001,
+    "k": {
+     "bite": 462,
+     "danger": 393
+    },
+    "passes": false
+   }
+  },
+  "w1170_s120": {
+   "L1_recruited": 0.486,
+   "L1_strict": 0.956,
+   "MAIN": {
+    "recruited": 0.78,
+    "strict": 0.617,
+    "removed": 38.75,
+    "added": 170.25,
+    "removed_outside_core": 0.715,
+    "added_inside_core": 0.132,
+    "k": {
+     "bite": 439,
+     "danger": 285
+    },
+    "passes": false
+   },
+   "SECONDARY": {
+    "recruited": 0.782,
+    "strict": 0.619,
+    "removed": 11.0,
+    "added": 199.75,
+    "removed_outside_core": 0.525,
+    "added_inside_core": 0.261,
+    "k": {
+     "bite": 439,
+     "danger": 285
+    },
+    "passes": false
+   },
+   "SHUFFLED": {
+    "recruited": 0.043,
+    "strict": 0.285,
+    "removed": 125.25,
+    "added": 352.0,
+    "removed_outside_core": 0.283,
+    "added_inside_core": 0.006,
+    "k": {
+     "bite": 439,
+     "danger": 285
+    },
+    "passes": false
+   },
+   "RANDOM": {
+    "recruited": 0.033,
+    "strict": 0.282,
+    "removed": 126.25,
+    "added": 355.75,
+    "removed_outside_core": 0.288,
+    "added_inside_core": 0.002,
+    "k": {
+     "bite": 439,
+     "danger": 285
+    },
+    "passes": false
+   }
+  }
+ },
+ "lines": {
+  "MAIN": {
+   "seeds": 0,
+   "pass": false
+  },
+  "SECONDARY": {
+   "seeds": 0,
+   "pass": false
+  },
+  "CONTROLS": {
+   "shuffled_seeds": 0,
+   "random_seeds": 0,
+   "clean": true
+  }
+ },
+ "predictions": {
+  "P1_MAIN": false,
+  "P2_SECONDARY": false,
+  "P3_control_passes_main_on_ge_2": false
+ }
+}

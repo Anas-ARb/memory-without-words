@@ -1,0 +1,364 @@
+{
+ "label": "D30 turn-on co-measure at S10c, report-only, not a result",
+ "seed": 101,
+ "frozen_hash_equal_d27r_T": true,
+ "turn_on": {
+  "label": "D14 build check, not a result. Stage A0. Mechanism only, synthetic data. Not a Stage A result.",
+  "places": {
+   "0": [
+    0,
+    22
+   ],
+   "1": [
+    6,
+    19
+   ],
+   "2": [
+    19,
+    22
+   ],
+   "3": [
+    1,
+    6
+   ],
+   "4": [
+    1,
+    4
+   ],
+   "5": [
+    20,
+    3
+   ],
+   "6": [
+    22,
+    6
+   ],
+   "7": [
+    4,
+    3
+   ],
+   "8": [
+    0,
+    6
+   ]
+  },
+  "baseline_p99": [
+   0.16666666666666669,
+   0.1683333333333342,
+   0.16666666666666669,
+   0.16666666666666669,
+   0.16666666666666669,
+   0.16666666666666669,
+   0.1683333333333342,
+   0.1683333333333342,
+   0.33333333333333337
+  ],
+  "rows": [
+   {
+    "level_hz": 0.0,
+    "loop_cut": true,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 56.851851851851855,
+    "n": 18,
+    "per_cell_hz": 0.4737654320987655
+   },
+   {
+    "level_hz": 0.0,
+    "loop_cut": false,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 59.25925925925925,
+    "n": 18,
+    "per_cell_hz": 0.4938271604938271
+   },
+   {
+    "level_hz": 3.0,
+    "loop_cut": true,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 170.00000000000003,
+    "n": 18,
+    "per_cell_hz": 1.416666666666667
+   },
+   {
+    "level_hz": 3.0,
+    "loop_cut": false,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 167.77777777777777,
+    "n": 18,
+    "per_cell_hz": 1.3981481481481481
+   },
+   {
+    "level_hz": 5.0,
+    "loop_cut": true,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 261.6666666666667,
+    "n": 18,
+    "per_cell_hz": 2.180555555555556
+   },
+   {
+    "level_hz": 5.0,
+    "loop_cut": false,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 245.18518518518522,
+    "n": 18,
+    "per_cell_hz": 2.04320987654321
+   },
+   {
+    "level_hz": 7.5,
+    "loop_cut": true,
+    "hit": 0.05555555555555555,
+    "ensemble_spikes_per_s": 348.33333333333337,
+    "n": 18,
+    "per_cell_hz": 2.902777777777778
+   },
+   {
+    "level_hz": 7.5,
+    "loop_cut": false,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 368.14814814814815,
+    "n": 18,
+    "per_cell_hz": 3.067901234567901
+   },
+   {
+    "level_hz": 9.0,
+    "loop_cut": true,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 425.0,
+    "n": 18,
+    "per_cell_hz": 3.5416666666666665
+   },
+   {
+    "level_hz": 9.0,
+    "loop_cut": false,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 464.44444444444446,
+    "n": 18,
+    "per_cell_hz": 3.8703703703703707
+   },
+   {
+    "level_hz": 11.0,
+    "loop_cut": true,
+    "hit": 0.0,
+    "ensemble_spikes_per_s": 552.5925925925926,
+    "n": 18,
+    "per_cell_hz": 4.604938271604938
+   },
+   {
+    "level_hz": 11.0,
+    "loop_cut": false,
+    "hit": 0.05555555555555555,
+    "ensemble_spikes_per_s": 545.1851851851852,
+    "n": 18,
+    "per_cell_hz": 4.5432098765432105
+   },
+   {
+    "level_hz": 15.0,
+    "loop_cut": true,
+    "hit": 0.5,
+    "ensemble_spikes_per_s": 803.3333333333334,
+    "n": 18,
+    "per_cell_hz": 6.694444444444445
+   },
+   {
+    "level_hz": 15.0,
+    "loop_cut": false,
+    "hit": 0.2222222222222222,
+    "ensemble_spikes_per_s": 832.7777777777778,
+    "n": 18,
+    "per_cell_hz": 6.939814814814815
+   }
+  ],
+  "event_cues_hit": 0.0,
+  "turn_on_spikes_per_s": null,
+  "c1_pass": true,
+  "c2_pass": false,
+  "c3_pass": true,
+  "loop": {
+   "L1_max_ca3_cells_over_100hz_in_a_read": 0,
+   "L1_pass": true,
+   "L2_amplification": [
+    {
+     "level_hz": 0.0,
+     "intact_over_cut": 1.042345276872964,
+     "pass": true
+    },
+    {
+     "level_hz": 3.0,
+     "intact_over_cut": 0.9869281045751632,
+     "pass": true
+    },
+    {
+     "level_hz": 5.0,
+     "intact_over_cut": 0.9370134465675868,
+     "pass": true
+    },
+    {
+     "level_hz": 7.5,
+     "intact_over_cut": 1.056884635832004,
+     "pass": true
+    },
+    {
+     "level_hz": 9.0,
+     "intact_over_cut": 1.09281045751634,
+     "pass": true
+    },
+    {
+     "level_hz": 11.0,
+     "intact_over_cut": 0.9865951742627346,
+     "pass": true
+    },
+    {
+     "level_hz": 15.0,
+     "intact_over_cut": 1.0366528354080222,
+     "pass": true
+    }
+   ],
+   "L2_pass": true,
+   "L3_max_layer_mean_hz": {
+    "dg": 0.18124999999999997,
+    "ca3": 0.920625,
+    "ca1": 3.7624999999999997,
+    "ev": 0.13888888888888887,
+    "ca1r": 5.018518518518518,
+    "ec5": 1.8101851851851851
+   },
+   "L3_pass": true,
+   "L3_reading": "per-segment means (0.2, 0.3, 0.3, 0.7 s windows; shorter than 1 s, so stricter)"
+  },
+  "after_discharge": {
+   "n": 126,
+   "n_fail": 0,
+   "pass": true,
+   "worst": [
+    {
+     "group": 5,
+     "place": 3,
+     "level_hz": 0.0,
+     "ens": [
+      0.0,
+      1.0
+     ],
+     "ev": [
+      0.07142857142857144,
+      1.0
+     ],
+     "ca1r": [
+      0.0,
+      1.0
+     ],
+     "ec5": [
+      0.0,
+      1.0
+     ],
+     "pass": true
+    },
+    {
+     "group": 0,
+     "place": 22,
+     "level_hz": 3.0,
+     "ens": [
+      0.0,
+      1.0
+     ],
+     "ev": [
+      0.07142857142857144,
+      1.0
+     ],
+     "ca1r": [
+      0.0,
+      1.0
+     ],
+     "ec5": [
+      0.0,
+      1.0
+     ],
+     "pass": true
+    },
+    {
+     "group": 1,
+     "place": 6,
+     "level_hz": 3.0,
+     "ens": [
+      0.0,
+      1.0
+     ],
+     "ev": [
+      0.07142857142857144,
+      1.0
+     ],
+     "ca1r": [
+      0.0,
+      1.0
+     ],
+     "ec5": [
+      0.0,
+      1.0
+     ],
+     "pass": true
+    }
+   ]
+  },
+  "pass": false
+ },
+ "switch_point_total_spikes_per_s": null,
+ "switch_point_per_cell_hz": null,
+ "lived_read_drive_d27r_B_s101": [
+  {
+   "round": 1,
+   "P": 6,
+   "G": 7,
+   "read_level": 1.8840354381083673,
+   "ens_spikes_per_s_total": 751.0000000000001,
+   "per_cell_hz": 6.258333333333335,
+   "n_cells": 120
+  },
+  {
+   "round": 2,
+   "P": 19,
+   "G": 2,
+   "read_level": 1.8612045847692316,
+   "ens_spikes_per_s_total": 774.0000000000001,
+   "per_cell_hz": 6.450000000000001,
+   "n_cells": 120
+  },
+  {
+   "round": 3,
+   "P": 8,
+   "G": 5,
+   "read_level": 1.8172844170399922,
+   "ens_spikes_per_s_total": 741.6666666666667,
+   "per_cell_hz": 6.180555555555556,
+   "n_cells": 120
+  }
+ ],
+ "lived_read_drive_d21_B_s101_12cells": [
+  {
+   "round": 1,
+   "P": 6,
+   "G": 7,
+   "read_level": 1.9076186860722935,
+   "ens_spikes_per_s_total": 215.66666666666669,
+   "per_cell_hz": 17.972222222222225,
+   "n_cells": 12
+  },
+  {
+   "round": 2,
+   "P": 19,
+   "G": 2,
+   "read_level": 1.8479595924828445,
+   "ens_spikes_per_s_total": 323.66666666666663,
+   "per_cell_hz": 26.972222222222218,
+   "n_cells": 12
+  },
+  {
+   "round": 3,
+   "P": 8,
+   "G": 5,
+   "read_level": 1.834297852293397,
+   "ens_spikes_per_s_total": 100.0,
+   "per_cell_hz": 8.333333333333334,
+   "n_cells": 12
+  }
+ ],
+ "wall_s_day1": 283.1700351999607,
+ "wall_s_turn_on": 961.1374417000916
+}

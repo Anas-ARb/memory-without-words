@@ -1,0 +1,9 @@
+PROOF RULES (owner 2026-12-04; put these in every research prompt, Gemini or any other agent)
+1. Open and read every source page yourself. Search snippets are not evidence.
+2. For every number, parameter or claim, quote the exact sentence from the page (word for word) and give the URL you actually read, plus where on the page it is (abstract, methods, table N, figure N legend).
+3. If a page will not open, try other legal open routes: PubMed Central (PMC), Europe PMC, bioRxiv or arXiv full text, the publisher's HTML page, the authors' lab page, or the preprint version. Say which route worked.
+4. If no route works, mark the source NOT READ and give no numbers from it. Never estimate or fill in a number.
+5. Mark each source OPENED (read in full or in part; say which part) or NOT READ.
+6. Never invent a citation. If you cannot find a paper by its exact title, say NOT FOUND and list the searches you tried.
+7. Legal routes only: no paywall bypass, no CAPTCHA bypass, no accounts or logins, no downloads to disk, no forms, no emails, and never send any personal information or email address to any service.
+8. End with a table: claim | number | exact quote | URL | OPENED / NOT READ.

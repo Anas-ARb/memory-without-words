@@ -1,0 +1,60 @@
+12:59:03 [i25_2] begin: expected 80 min, hard limit 160 min (until 15:39)
+preflight: smoke 1 passed in 151 s (9.2 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.7 --w-ca3i-ca3 4.5 --seed 120 --cf g1 --ref-arm g66d50 --dg-gate hard:p5:g5
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of d27666b20ffbb0167cdc4d6385fdbabaa0fd7b5e
+13:01:45 [i25_2] preflight smoke passed from a clean export of d27666b20ffbb0167cdc4d6385fdbabaa0fd7b5e
+HTTP 403: {
+ "error": {
+  "code": "resource_limit_exceeded",
+  "message": "shared core limit exceeded",
+  "details": {
+   "limits": [
+    {
+     "name": "server_shared_cores_limit"
+    }
+   ]
+  }
+ }
+}
+
+13:01:47 [i25_2] up failed
+13:01:47 [i25_2] exit code 2 after 2 min: bringing results home and the server down
+13:01:50 [i25_2] server gone; billing stopped
+13:01:50 [i25_2] job time 0.03 h, about 0.01 EUR at 0.2452 EUR/h
+13:09:25 [chain] half 1 done (rc 2 end 1794218933 start 1794218323); list: ''; starting half 2 on neura-1
+13:09:26 [i25_2] begin: expected 80 min, hard limit 160 min (until 15:49)
+preflight: smoke 1 passed in 85 s (17.4 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.7 --w-ca3i-ca3 4.5 --seed 120 --cf g1 --ref-arm g66d50 --dg-gate hard:p5:g5
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of c2fa657df3163b249974d4027ade85f95ea130b5
+13:10:59 [i25_2] preflight smoke passed from a clean export of c2fa657df3163b249974d4027ade85f95ea130b5
+created neura-1 138.201.189.55
+13:12:03 watchdog installed: active; token present
+13:12:05 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+13:13:55 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+13:13:55 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+13:13:59 [i25_2] server up; deadline written on the server
+c2fa657df3163b249974d4027ade85f95ea130b5
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+1
+13:15:44 [i25_2] i25_2 running (commit c2fa657df3163b249974d4027ade85f95ea130b5)
+13:15:44 [i25_2] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 21:08 (2.0 EUR)
+13:37:20 [i25_2] projection after first units: finish about 14:20, about 0.33 EUR (cap 21:08; slowest unit 8.6 min)
+DONE: Item 25 half 2 finished
+14:26:57 [i25_2] pulled i25_2 home into /d/PP/cell-place-memory-a0/results/i25_cloud/results (try 1)
+14:26:57 [i25_2] i25_2 done
+14:26:57 [i25_2] exit code 0 after 77 min: bringing results home and the server down
+14:26:57 [i25_2] results already home; duplicate copies skipped
+14:27:00 bringing results, audits and run copies home
+14:27:17 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+14:27:17 refreshing the snapshot
+snapshot 454079812 (1 older removed)
+deleted neura-1
+14:30:00 deleted; billing stopped (snapshot kept for the next 'up')
+14:30:01 [i25_2] server gone; billing stopped
+14:30:01 [i25_2] job time 1.28 h, about 0.31 EUR at 0.2452 EUR/h

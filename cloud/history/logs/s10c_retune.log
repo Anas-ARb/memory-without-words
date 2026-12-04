@@ -1,0 +1,17 @@
+03:47:36 [s10c_retune] begin: expected 140 min, hard limit 280 min (until 08:27)
+created neura-1 2.31.43.212
+03:48:15 watchdog installed: active; token MISSING
+03:48:17 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+03:50:21 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+03:50:21 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+03:50:25 [s10c_retune] server up; deadline written on the server
+03:50:31 [s10c_retune] sent the PC's A01 seed-101 run
+a0/s10c_cloud.sh:0
+a0/s10c.py:0
+2171abc9c5b3e790306950139b544d4a0fb12b64
+16
+               total        used        free      shared  buff/cache   available
+Mem:              30           0          29           0           0          29
+1
+03:52:35 [s10c_retune] S10c re-tune running (commit 2171abc9c5b3e790306950139b544d4a0fb12b64)

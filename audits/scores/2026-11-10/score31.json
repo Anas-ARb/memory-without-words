@@ -1,0 +1,198 @@
+{
+ "arms": {
+  "K6": {
+   "seeds": {
+    "1001_127": {
+     "recruited": 0.511,
+     "strict": 0.905,
+     "false_strict": 18.0,
+     "stem": "r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g6_ii4.5_s127",
+     "g1": {
+      "bite": 0.472,
+      "danger": 0.423
+     },
+     "g2": {
+      "bite": 1.139,
+      "danger": 0.959
+     },
+     "line7": {
+      "first": 0.57,
+      "later": 0.425,
+      "gap": 0.145
+     }
+    },
+    "1001_128": {
+     "recruited": 0.675,
+     "strict": 0.915,
+     "false_strict": 18.75,
+     "stem": "r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g6_ii4.5_s128",
+     "g1": {
+      "bite": 0.724,
+      "danger": 0.522
+     },
+     "g2": {
+      "bite": 1.017,
+      "danger": 0.914
+     },
+     "line7": {
+      "first": 0.741,
+      "later": 0.6,
+      "gap": 0.141
+     }
+    },
+    "1170_119": {
+     "recruited": 0.579,
+     "strict": 0.92,
+     "false_strict": 17.5,
+     "stem": "r6a_q10_q5_q6_a36_cfg66d50_w1170_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g6_ii4.5_s119",
+     "g1": {
+      "bite": 0.485,
+      "danger": 0.336
+     },
+     "g2": {
+      "bite": 0.954,
+      "danger": 1.041
+     },
+     "line7": {
+      "first": 0.676,
+      "later": 0.48,
+      "gap": 0.196
+     }
+    },
+    "1170_120": {
+     "recruited": 0.502,
+     "strict": 0.963,
+     "false_strict": 7.75,
+     "stem": "r6a_q10_q5_q6_a36_cfg66d50_w1170_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g6_ii4.5_s120",
+     "g1": {
+      "bite": 0.554,
+      "danger": 0.422
+     },
+     "g2": {
+      "bite": 0.949,
+      "danger": 1.133
+     },
+     "line7": {
+      "first": 0.632,
+      "later": 0.386,
+      "gap": 0.246
+     }
+    }
+   },
+   "summary": {
+    "recruited": 0.567,
+    "strict": 0.926,
+    "strict_min": 0.905,
+    "recruited_per_seed": {
+     "1001_127": 0.511,
+     "1001_128": 0.675,
+     "1170_119": 0.579,
+     "1170_120": 0.502
+    },
+    "g2_in": "8 of 8",
+    "g2_max": 1.14,
+    "g1_in": "8 of 8",
+    "gap": 0.182
+   }
+  },
+  "L1": {
+   "seeds": {
+    "1001_127": {
+     "recruited": 0.523,
+     "strict": 0.925,
+     "false_strict": 15.0,
+     "stem": "r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g6_ii6_s127",
+     "g1": {
+      "bite": 0.444,
+      "danger": 0.365
+     },
+     "g2": {
+      "bite": 0.815,
+      "danger": 0.871
+     },
+     "line7": {
+      "first": 0.536,
+      "later": 0.507,
+      "gap": 0.029
+     }
+    },
+    "1001_128": {
+     "recruited": 0.658,
+     "strict": 0.925,
+     "false_strict": 17.0,
+     "stem": "r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g6_ii6_s128",
+     "g1": {
+      "bite": 0.69,
+      "danger": 0.435
+     },
+     "g2": {
+      "bite": 0.67,
+      "danger": 0.976
+     },
+     "line7": {
+      "first": 0.774,
+      "later": 0.55,
+      "gap": 0.225
+     }
+    },
+    "1170_119": {
+     "recruited": 0.538,
+     "strict": 0.951,
+     "false_strict": 11.5,
+     "stem": "r6a_q10_q5_q6_a36_cfg66d50_w1170_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g6_ii6_s119",
+     "g1": {
+      "bite": 0.474,
+      "danger": 0.284
+     },
+     "g2": {
+      "bite": 0.891,
+      "danger": 0.81
+     },
+     "line7": {
+      "first": 0.647,
+      "later": 0.433,
+      "gap": 0.213
+     }
+    },
+    "1170_120": {
+     "recruited": 0.486,
+     "strict": 0.956,
+     "false_strict": 9.0,
+     "stem": "r6a_q10_q5_q6_a36_cfg66d50_w1170_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g6_ii6_s120",
+     "g1": {
+      "bite": 0.416,
+      "danger": 0.274
+     },
+     "g2": {
+      "bite": 0.836,
+      "danger": 0.909
+     },
+     "line7": {
+      "first": 0.55,
+      "later": 0.418,
+      "gap": 0.132
+     }
+    }
+   },
+   "summary": {
+    "recruited": 0.551,
+    "strict": 0.939,
+    "strict_min": 0.925,
+    "recruited_per_seed": {
+     "1001_127": 0.523,
+     "1001_128": 0.658,
+     "1170_119": 0.538,
+     "1170_120": 0.486
+    },
+    "g2_in": "8 of 8",
+    "g2_max": 0.98,
+    "g1_in": "8 of 8",
+    "gap": 0.15,
+    "recall_cost_vs_k6": -0.016,
+    "w1170_both_under_05": false,
+    "pass": true
+   }
+  }
+ },
+ "note": "no g1 in this wave; L1 g1 from 30b (s119: recruited 0.050, false strict 2.0, quiet)"
+}

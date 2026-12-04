@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+results/*
+build/
+.env*
+results_*.log
+data/
+cloud/state/
+
+# public repo: the world files are part of the repo (results/worlds is not ignored)
+!results/worlds/

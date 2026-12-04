@@ -1,0 +1,166 @@
+Note on access: Only web search snippets were available in this environment (no page-opening browser tool was used), so every source below is marked SNIPPET. Where exact numerical values or figure/table labels were not exposed in search snippets, that is stated explicitly rather than estimated.
+
+1. 2025-2026 STUDIES (NEWEST FIRST)
+
+[1] Hippocampal transformations occur along dimensions of memory interference
+First author: Soroush Mirjalili
+Year: 2026 (November 2026; bioRxiv preprint October 2025)
+Venue: Nature Communications (preprint on bioRxiv)
+DOI: https://doi.org/10.1038/s41467-026-79331-w (preprint: https://doi.org/10.1101/2025.10.13.682242)
+Status: SNIPPET
+Findings: Maps how hippocampal representations transform along dimensions of visual and contextual similarity to separate overlapping memories vs integrate them, showing that CA3/DG input-output dynamics determine whether overlapping experiences produce interference or structured differentiation. Exact numerical metrics and figure numbers were not visible in the search snippet.
+
+[2] Theoretical frameworks for credit assignment via behavioral timescale synaptic plasticity
+First author: Ian Cone
+Year: 2026 (November 2026; bioRxiv preprint June 2025)
+Venue: Nature Communications (preprint on bioRxiv)
+DOI: https://doi.org/10.1038/s41467-026-79000-y (preprint: https://doi.org/10.1101/2025.06.12.659336)
+Status: SNIPPET
+Findings: Introduces a generalized behavioral timescale synaptic plasticity (gBTSP) framework for feedforward and recurrent networks. Shows how dendritic plateau potentials operating on seconds-scale eligibility windows allow one-shot formation and updating of place fields and attractor states, gated by local feedback inhibition and instructive inputs so that only targeted synapses update rather than destabilizing old memories. Exact parameter values and figure numbers were not visible in the search snippet.
+
+[3] Plateau-gated one-shot plasticity supports continual recognition memory
+First author: Guanchun Li
+Year: 2026 (September 2026)
+Venue: bioRxiv
+DOI: https://doi.org/10.64898/2026.09.04.749460
+Status: SNIPPET
+Findings: Models plateau-triggered one-shot plasticity (the plateau-gated component of BTSP) for continual memory without catastrophic interference. Plastic weights (proximal drive) and a stable instructive pathway (distal drive) jointly determine whether a dendritic plateau fires, closing a feedback loop between existing memory state and new writes. Compared to standard Hebbian networks that reuse plastic weights for both storage and credit assignment, the plateau-gated network sustains accuracy over longer repeat lags, with an advantage that scales with network size. Intermediate proximal and distal coupling are optimal: stronger proximal plastic drive slows synaptic turnover at the cost of limiting new encoding, while excessive distal instructive drive causes false familiarity for novel items. Figure overview from snippet: Figs. 1-2 compare plateau-gated vs Hebbian controls on unstructured patterns; Fig. 3 examines correlated bimodal Curie-Weiss structured inputs. Exact lag-capacity numbers and coupling constants were not visible in the search snippet.
+
+[4] A hippocampal 'sharp-wave sleep' state that is dissociable from cortical sleep
+First author: G. Findlay
+Year: 2026 (February 2026)
+Venue: Nature Neuroscience, 29(2), 399-410
+DOI: https://doi.org/10.1038/s41593-025-02141-8
+Status: SNIPPET
+Findings: Identifies a hippocampal sharp-wave sleep state dissociable from cortical sleep, relevant to how offline hippocampal reactivation and homeostatic renormalization can be gated independently of global cortical state. Exact ripple rates, durations, and figure numbers were not visible in the search snippet.
+
+[5] Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep
+First author: H. L. Robinson
+Year: 2026 (January/February 2026)
+Venue: Neuron, 114(2), 226-236.e6
+DOI: https://doi.org/10.1016/j.neuron.2025.10.003
+Status: SNIPPET
+Findings: Shows that large-amplitude sharp-wave ripples specifically drive hippocampo-cortical memory reactivation and consolidation during sleep, supporting selective consolidation of strongly reactivated traces alongside sleep-dependent network regulation. Exact ripple amplitude thresholds and figure numbers were not visible in the search snippet.
+
+[6] Conditions for replay of neuronal assemblies
+First author: Gaspar Cano
+Year: 2026 (January 2026)
+Venue: PLOS Computational Biology
+DOI: https://doi.org/10.1371/journal.pcbi.1013844
+Status: SNIPPET
+Findings: Analytical and spiking-network analysis of sequential replay across assemblies of size M with intra-assembly recurrent weight R = M * p_r * w_EE and inter-assembly feedforward weight F = M * p_f * w_EE (where p_r and p_f are recurrent and feedforward connection probabilities and w_EE is unitary excitatory weight).
+Exact numbers from snippet:
+- Neuronal membrane time constant: tau_m = 20 ms.
+- Synaptic delays examined: tau_l = 0.1 to 4.0 ms.
+- Asynchronous-irregular (AI) steady-state membrane potential distribution: Gaussian with mean mu approx -51 mV and standard deviation sigma approx 0.5 mV.
+- Model 3 (Fig. 1-A3) shows feedback inhibition is not strictly required to amplify weak sequences, because intra-assembly recurrence R amplifies weak feedforward pulses F.
+- Failure modes: successful replay requires neurons to fire roughly once per replay event; outside the analytical boundary, too-low R/F or too-fast leak causes pulse fade-out, whereas too-high R/F causes bursting and runaway explosion.
+
+[7] Early changes in the properties of CA3 engram cells explored with a novel viral tool in mice
+First author: Dario Cupolillo
+Year: 2025 (Version of Record December 2025; Reviewed Preprint February 2025)
+Venue: eLife
+DOI: https://doi.org/10.7554/eLife.105452
+Status: SNIPPET
+Findings: Tracks c-Fos-activated CA3 pyramidal engram cells after one-trial contextual fear conditioning using a fast-labeling tool (FLEN, destabilized ZsGreen1) at 3-6 hours post-learning vs the Robust Activity Marker (RAM) at 24 hours.
+Exact numbers and figures from snippet:
+- At 3-6 hours post-learning: FLEN+ CA3 engram cells show increased excitatory synaptic inputs (mEPSCs), with no significant difference in intrinsic excitability vs FLEN- cells.
+- At 24 hours post-learning: RAM+ CA3 engram cells show significantly increased intrinsic excitability vs RAM- cells.
+- Electrophysiology details (Figs. 2, 3, and 5): whole-cell recordings held at -70 mV; mEPSC amplitude cutoff > 40 pA used to separate giant mossy fiber inputs. Exact fold-changes in mEPSC frequency and rheobase were not visible in the search snippet.
+
+[8] Hippocampal indexing alters the stability landscape of synaptic weight space allowing life-long learning
+First author: Oscar C. Gonzalez (Maxim Bazhenov lab)
+Year: 2025 (November 2025)
+Venue: bioRxiv
+DOI: https://doi.org/10.1101/2025.11.10.687549
+Status: SNIPPET
+Findings: Uses biophysically realistic thalamocortical spiking networks with unsupervised STDP and slow-wave sleep (SWS) dynamics to show that coordinated hippocampal sharp-wave ripples and cortical slow oscillations reshape the synaptic-weight stability landscape. Hippocampal indexing moves synaptic configurations into basins of attraction that jointly support old and new memories without catastrophic forgetting, reconciling offline replay with homeostatic weight regulation. Exact STDP parameters, weight-decay rates, and figure numbers were not visible in the search snippet.
+
+[9] The dentate gyrus controls hippocampal representational drift
+First author: Douglas GoodSmith (Mark E. J. Sheffield lab)
+Year: 2025 (September 2025)
+Venue: bioRxiv
+DOI: https://doi.org/10.1101/2025.09.05.674488
+Status: SNIPPET
+Findings: Chemogenetically (DREADD) inhibits dentate gyrus granule cells (GCs) in mice navigating familiar virtual reality environments while imaging downstream CA1. Shows that representational drift is not purely intrinsic noise: inhibiting DG GCs markedly reduces across-episode population drift in familiar environments while leaving within-episode stability and novel-environment encoding largely intact. Also shows that drift is concentrated at episode transitions rather than accumulating continuously during stable running. Exact population vector correlation deltas and panel values across Figs. 1-4 were not visible in the search snippet.
+
+[10] Hippocampal representations drift in stable multisensory environments
+First author: Jason R. Climer (Daniel A. Dombeck lab)
+Year: 2025 (July 2025)
+Venue: Nature, 645, 457-465
+DOI: https://doi.org/10.1038/s41586-025-09245-y
+Status: SNIPPET
+Findings: Tracks dorsal CA1 place cells in tightly controlled multisensory virtual reality across 5 training days followed by 5 imaging days (behavioral speed correlations computed across laps 11-30 per day; within-day odd vs even lap tuning-curve correlation threshold of 0.4 used to separate place cells from random pairs). Holding sensory cues and behavior strictly reproducible does not detectably change the drift rate. Single-cell excitability is the strongest predictor of multi-day stability: more excitable cells drift less, whereas weakly excitable cells drift more. Exact drift rates in cm/day or correlation/day and exact figure panel numbers (Extended Data Figs. 1-3 mentioned) were not visible in the search snippet.
+
+[11] Selective inhibition in CA3: A mechanism for stable pattern completion through heterosynaptic plasticity
+First author: Gyeongtae Kim
+Year: 2025 (July 2025)
+Venue: PLOS Computational Biology
+DOI: https://doi.org/10.1371/journal.pcbi.1013267
+Status: SNIPPET
+Findings: Spiking neural network model of DG-CA3-CA1 directly addressing engram overlap, recall stability, and precision erosion as more memories are stored. Replaces uniform global inhibition with assembly-specific (selective) inhibition formed via heterosynaptic plasticity at excitatory-to-inhibitory (E-to-I) synapses.
+Exact numbers and figures from snippet:
+- Stored memories tested: 500 arbitrary engrams in CA3.
+- Sparsity: 85% of CA3 excitatory neurons participate in only 1 or 2 engrams, whereas inhibitory neurons span a broader set of engrams.
+- Overlap analysis (Fig. 2 / Fig. 2D): engram overlap ratio divided into 25 intervals of 4% width each to measure inhibitory power between competing engrams as a function of shared excitatory cells.
+- Retrieval scaling: as the number of competing engrams increases, mean retrieval success under selective inhibition declines gradually from about 80% down to about 60% (averaged over 15 samples x 50 repetitions; partial-cue tests averaged over 5 random cues x 20 repeats), consistently outperforming global inhibition. Exact neuron counts and E-to-I learning rate parameters were not visible in the search snippet.
+
+[12] The synaptic tag as an emergent biophysical state depending on the synaptic actin dynamics and the postsynaptic density
+First author: Francesco Negri (Christian Tetzlaff / Michael Fauth group)
+Year: 2025 (February 2025)
+Venue: bioRxiv
+DOI: https://doi.org/10.1101/2025.02.18.638822
+Status: SNIPPET
+Findings: Models the synaptic tag not as a single binary variable, but as an emergent biophysical state governed by spine actin dynamics and postsynaptic density organization, explaining how early weight changes selectively capture plasticity-related proteins (PRPs) to stabilize specific engram synapses over hours to days. Exact kinetic rates and figure numbers were not visible in the search snippet.
+
+[13] Coordinated representational drift supports stable place coding in hippocampal CA1
+First author: Ole Christian Sylte (Jonas-Frederic Sauer / Marlene Bartos group)
+Year: 2025 (February 2025)
+Venue: bioRxiv
+DOI: https://doi.org/10.1101/2025.02.04.636428
+Status: SNIPPET
+Findings: Multi-day 2-photon calcium imaging of CA1 pyramidal cells on a familiar virtual linear track over 20 days.
+Exact numbers and figures from snippet:
+- Tracking duration: 20 days.
+- Single-cell stability: fewer than 3% of CA1 neurons maintain stable spatial tuning across days using a criterion of Pearson r >= 0.7 (Fig. 1C).
+- Population vector (PV) correlation to Day 1 drops significantly across days: F = 60.3, p = 10^-38 (1-way repeated-measures ANOVA, Fig. 1D).
+- Despite individual-cell drift, internal population geometry (edge angles, subspace angles, persistent homology; Fig. 1G-I) stays stable, and drift takes the form of gradual rotation and translation in population state space (Fig. 4) that can be corrected by subspace alignment (dPCA, Fig. 3).
+
+2. ESSENTIAL OLDER CLASSIC (MARKED OLD)
+
+[14] OLD: Memory consolidation and improvement by synaptic tagging and capture in recurrent neural networks
+First author: Jannik Luboeinski (Christian Tetzlaff lab)
+Year: 2021
+Venue: Communications Biology
+DOI: https://doi.org/10.1038/s42003-021-01778-y
+Status: SNIPPET
+Findings: Classic spiking recurrent-network implementation coupling calcium-based early plasticity with synaptic tagging and capture (STC) so that weak or transient assembly connections decay unless tagged and consolidated by plasticity-related proteins, improving cell-assembly recall and protecting consolidated cores against ongoing noise and new learning. Exact parameter values and figure numbers were not visible in the search snippet.
+
+3. SYNTHESIS FOR YOUR QUESTION
+
+Why precision erodes across days and what stops it:
+- Global inhibition fails as overlap grows: When a CA3 network relies only on uniform global feedback inhibition, adding overlapping assemblies lets partially cued competing assemblies bleed into recall (precision drops from 0.88-0.93 to 0.74-0.89). Kim & Kim (2025, [11]) show that heterosynaptic E-to-I plasticity creates assembly-specific selective inhibition, keeping 85% of CA3 excitatory cells participating in only 1-2 items while inhibitory cells suppress competing partially overlapping assemblies (tested up to 500 engrams).
+- Drift is active and excitability-gated: Climer et al. (2025, [10]) show drift persists even in identical sensory environments and that higher single-cell excitability predicts lower drift; Cupolillo et al. (2025, [7]) show CA3 engram cells gain excitatory inputs first (3-6 h) and elevated intrinsic excitability later (24 h). GoodSmith et al. (2025, [9]) show DG granule cells actively drive drift at episode transitions rather than drift being pure noise.
+- Why new content at a known place is rarely recalled: In standard Hebbian CA3 networks, an already-potentiated place core dominates recurrent drive and suppresses novel co-active cells (the proximal plastic drive slows turnover at the cost of blocking new writes, Li et al. 2026 [3]). Plateau-gated plasticity (gBTSP / plateau-gated one-shot writes, Cone et al. 2026 [2], Li et al. 2026 [3]) decouples the instructive novelty signal (distal/EC or DG) from the recurrent plastic weights, allowing a new event at a familiar place to write onto a subset of neurons without erasing the place core.
+- Why rest replay produces all-or-none runaway bursts: Cano & Kempter (2026, [6]) show that replay in recurrent assemblies sits in a narrow parameter band of effective recurrent gain R = M * p_r * w_EE and feedforward gain F = M * p_f * w_EE relative to membrane leak (tau_m = 20 ms) and AI baseline noise (sigma approx 0.5 mV). If R exceeds the upper stability boundary without per-assembly termination (short-term synaptic depression, spike-frequency adaptation, or fast PV+ perisomatic inhibition), spontaneous reactivation explodes into an all-or-none burst instead of firing roughly one spike per neuron per replay event.
+
+4. WHAT A SPIKING CA3 MODEL COULD TAKE FROM THIS
+
+Concrete mechanisms:
+1. Replace or augment uniform global inhibition with assembly-specific selective inhibition via heterosynaptic E-to-I plasticity (Kim & Kim 2025 [11]). Let inhibitory interneurons learn broader associations across assemblies so activating core A selectively suppresses overlapping non-target assemblies B and C, directly targeting the Day-10 precision drop (0.88-0.93 -> 0.74-0.89).
+2. Add a two-stage consolidation and excitability rule in CA3 (Cupolillo et al. 2025 [7]; Climer et al. 2025 [10]; Negri et al. 2025 [12]; OLD Luboeinski & Tetzlaff 2021 [14]): fast recurrent E-to-E potentiation during encoding (0-6 h equivalent) paired with a delayed intrinsic excitability boost (24 h equivalent) for consolidated core cells, plus synaptic tags so untagged background potentiation decays during sleep/rest downscaling (Gonzalez et al. 2025 [8]).
+3. Separate the novelty write gate from recurrent recall drive using plateau-gated plasticity (Li et al. 2026 [3]; Cone et al. 2026 [2]): when a known place cue arrives together with novel event input, let a distal/DG instructive signal trigger one-shot potentiation on a fresh subset of CA3 cells while tuning proximal plastic vs distal instructive coupling to an intermediate regime so the old place core neither blocks new event encoding nor gets overwritten.
+4. Keep DG active at episode transitions as a controlled orthogonalizer (GoodSmith et al. 2025 [9]): allow DG mossy-fiber input to inject sparse transition-locked drive when new content occurs at a familiar place, rather than clamping DG silent or letting it fire continuously.
+5. Bound rest replay with recurrent gain control plus fast termination (Cano & Kempter 2026 [6]): lower effective recurrent gain R = M * p_r * w_EE during offline states and add short-term synaptic depression (STD) on CA3-CA3 synapses and/or spike-frequency adaptation alongside fast GABA_A inhibition so each replayed core neuron fires ~1 spike per event instead of entering an all-or-none burst.
+
+Parameter values to use or sweep:
+- Core size M: your ~3% of 8,000 CA3 cells gives M approx 240 cells; tune effective recurrent drive R = M * p_r * w_EE so resting AI subthreshold voltage stays near mean -51 mV with sigma approx 0.5 mV (Cano & Kempter 2026 [6]).
+- Membrane time constant and delays: tau_m = 20 ms and synaptic delays tau_l = 0.1 to 4.0 ms (Cano & Kempter 2026 [6]).
+- Consolidation timing ratio: early E-to-E weight tagging immediately (3-6 h window) followed by excitability elevation on the ~24 h timescale (Cupolillo et al. 2025 [7]), with sleep downscaling applied to untagged synapses between simulated days (Gonzalez et al. 2025 [8]).
+- Sparsity / participation target: keep >= 85% of CA3 excitatory cells participating in at most 1-2 stored assemblies as memory load grows (Kim & Kim 2025 [11]).
+
+Measurable targets to log in your 10-day simulation:
+- Precision over 10 lived days: hold recall precision (core cells / all active) >= 0.85 across 10 days (vs your current drop to 0.74-0.89), and measure retrieval success across 4%-binned pairwise engram overlap intervals up to high load (benchmark: ~80% down to ~60% at 500 stored assemblies in Kim & Kim 2025 [11]).
+- New content at a known place: measure recall of newly attached event cells when cued by the familiar place + context without dropping original place-core recall below 0.45-0.60.
+- Rest replay stability: target ~1 spike per participating core cell per ripple/replay window (~50-100 ms) with zero global runaway bursts, and verify that replay reactivates recent/tagged assemblies selectively rather than recruiting the whole 8,000-cell CA3 pool.
+- Population geometry vs single-cell drift: track both single-cell turnover and day-to-day pairwise distance / subspace angle preservation across Days 1-10 (Sylte et al. 2025 [13]) to verify that any residual drift stays coordinated and decodable by CA1.

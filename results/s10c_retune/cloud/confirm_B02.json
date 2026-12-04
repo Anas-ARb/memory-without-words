@@ -1,0 +1,27 @@
+{
+ "cand": "B02",
+ "n": 4,
+ "per_seed": [
+  {
+   "seed": 101,
+   "status": "complete",
+   "gate": false
+  },
+  {
+   "seed": 102,
+   "status": "complete",
+   "gate": false
+  },
+  {
+   "seed": 103,
+   "status": "complete",
+   "gate": false
+  },
+  {
+   "seed": 104,
+   "status": "complete",
+   "gate": false
+  }
+ ],
+ "pass": false
+}

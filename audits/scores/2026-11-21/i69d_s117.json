@@ -1,0 +1,142 @@
+{
+ "day": 5,
+ "core_sizes": {
+  "danger@1": 309,
+  "meal@19": 124,
+  "talk:nell@19": 41,
+  "bite@4": 228,
+  "talk:gerd@4": 42,
+  "talk:mara@17": 22,
+  "meal@0": 51,
+  "talk:nell@1": 39,
+  "meal@5": 39,
+  "talk:nell@5": 20,
+  "talk:mara@5": 30,
+  "bite@23": 107,
+  "talk:mara@23": 31,
+  "sale@22": 34,
+  "meal@11": 46,
+  "sale@1": 63,
+  "talk:nell@20": 19,
+  "talk:nell@16": 20,
+  "danger@6": 92,
+  "talk:nell@22": 19,
+  "sale@9": 32,
+  "talk:osric@3": 17,
+  "sleep@2": 22,
+  "sleep@1": 37,
+  "sleep@14": 17,
+  "sleep@5": 14,
+  "talk:nell@11": 10,
+  "danger@9": 78,
+  "danger@21": 102
+ },
+ "variants": {
+  "A_kicks": {
+   "adapt_path": [
+    {
+     "step": 0,
+     "inh": 0.3,
+     "v_shift": 0.0,
+     "max_bin_frac": 0.1051
+    }
+   ],
+   "in_band": true,
+   "final_inh": 0.3,
+   "final_v_shift": 0.0,
+   "blocks_aborted_at_ms": [
+    1961,
+    1570,
+    5372,
+    1019,
+    1551
+   ],
+   "n_bins": 1000,
+   "bins_over_10pct": 6,
+   "bins_over_30pct": 5,
+   "bin_frac_q50_90_99_max": [
+    0.0,
+    0.0027,
+    0.0342,
+    1.0
+   ],
+   "replay_bins": {
+    "bite": 6,
+    "danger": 6
+   },
+   "ignites": {
+    "danger@1": 5,
+    "danger@6": 1
+   },
+   "neutral_ignites": {},
+   "core_share_active_of_core_mean": 1.0,
+   "core_share_of_burst_cells_mean": 0.0395
+  },
+  "B_synaptic": {
+   "adapt_path": [
+    {
+     "step": 0,
+     "inh": 0.3,
+     "v_shift": 0.0,
+     "max_bin_frac": 1.0
+    },
+    {
+     "step": 1,
+     "inh": 0.333,
+     "v_shift": 0.0,
+     "max_bin_frac": 1.0
+    },
+    {
+     "step": 2,
+     "inh": 0.3696,
+     "v_shift": 0.0,
+     "max_bin_frac": 0.0219
+    },
+    {
+     "step": 3,
+     "inh": 0.3327,
+     "v_shift": 0.25,
+     "max_bin_frac": 0.137
+    }
+   ],
+   "in_band": true,
+   "final_inh": 0.3327,
+   "final_v_shift": 0.25,
+   "blocks_aborted_at_ms": [
+    1019,
+    1019,
+    1019,
+    1019,
+    1019
+   ],
+   "n_bins": 1000,
+   "bins_over_10pct": 10,
+   "bins_over_30pct": 5,
+   "bin_frac_q50_90_99_max": [
+    0.0,
+    0.0,
+    0.0291,
+    1.0
+   ],
+   "replay_bins": {
+    "bite": 5,
+    "danger": 10
+   },
+   "ignites": {
+    "danger@6": 5,
+    "danger@1": 5
+   },
+   "neutral_ignites": {},
+   "core_share_active_of_core_mean": 0.9837,
+   "core_share_of_burst_cells_mean": 0.0599
+  }
+ },
+ "std": true,
+ "abort_full": true,
+ "steps": [
+  60,
+  0.9,
+  1.11,
+  0.25
+ ]
+}

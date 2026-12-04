@@ -1,0 +1,13 @@
+{
+ "source": "results/cp_cloud/full/cp/evaluate.json (CP g66, day 5, A_free_hz_P), commit 2a5edfd",
+ "targets_hz": {
+  "115_bite": 6.574923547400612,
+  "115_danger": 4.692737430167599,
+  "116_bite": 6.235632183908046,
+  "116_danger": 4.491017964071856,
+  "117_bite": 6.066066066066067,
+  "117_danger": 4.549019607843138,
+  "118_bite": 6.875,
+  "118_danger": 5.0
+ }
+}

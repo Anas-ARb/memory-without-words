@@ -1,0 +1,27 @@
+{
+ "btsp_h_window": 0.145,
+ "btsp_mod_clip": 2.24,
+ "btsp_mod_k": 2.26,
+ "btsp_q": 0.144,
+ "btsp_t_ref_ms": 5947.374999407306,
+ "d36_r_off": 0.0,
+ "d36_r_on": 2.8039977385209403,
+ "d36_set2": true,
+ "d36a_sched": true,
+ "n_eli": 1000,
+ "p_eli_ca3": 0.25,
+ "r4": {
+  "median_hz": 6.015543372887718,
+  "seeds": [
+   101,
+   102
+  ],
+  "version": "3615dccbac4dbe5cff49c13ab2debfc9a29ccd42f12ec224b0c81e0413ae34ac"
+ },
+ "set1_ref_for_r_on": {
+  "encoder_max_hz": 40.0,
+  "p_ec_ca3": 0.15,
+  "w_ec_ca3": 4.5
+ },
+ "w_eli_ca3": 1.85
+}

@@ -1,0 +1,113 @@
+id,quantity,value,units,group,n,script,output,date
+S0001,cells with totalFireRate > 0,882,count,CA3_p,882,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0002,whole-session rate p5 (totalFireRate),0.045976,Hz,CA3_p,882,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0003,whole-session rate p25 (totalFireRate),0.106015,Hz,CA3_p,882,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0004,whole-session rate p50 (totalFireRate),0.231386,Hz,CA3_p,882,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0005,whole-session rate p75 (totalFireRate),0.544802,Hz,CA3_p,882,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0006,whole-session rate p95 (totalFireRate),1.11847,Hz,CA3_p,882,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0007,whole-session rate mean,0.38953,Hz,CA3_p,882,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0008,whole-session rate share_under_1hz,0.933107,fraction,CA3_p,882,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0009,whole-session rate log10_sd,0.467793,log10 Hz (SD),CA3_p,882,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0010,cells with totalFireRate > 0,198,count,CA3_i,198,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0011,whole-session rate p5 (totalFireRate),0.359637,Hz,CA3_i,198,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0012,whole-session rate p25 (totalFireRate),2.16676,Hz,CA3_i,198,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0013,whole-session rate p50 (totalFireRate),6.26723,Hz,CA3_i,198,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0014,whole-session rate p75 (totalFireRate),14.5467,Hz,CA3_i,198,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0015,whole-session rate p95 (totalFireRate),25.1679,Hz,CA3_i,198,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0016,whole-session rate mean,9.3231,Hz,CA3_i,198,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0017,whole-session rate share_under_1hz,0.126263,fraction,CA3_i,198,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0018,whole-session rate log10_sd,0.58531,log10 Hz (SD),CA3_i,198,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0019,cells with totalFireRate > 0,3107,count,CA1_p,3107,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0020,whole-session rate p5 (totalFireRate),0.0834575,Hz,CA1_p,3107,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0021,whole-session rate p25 (totalFireRate),0.227079,Hz,CA1_p,3107,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0022,whole-session rate p50 (totalFireRate),0.45943,Hz,CA1_p,3107,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0023,whole-session rate p75 (totalFireRate),0.941088,Hz,CA1_p,3107,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0024,whole-session rate p95 (totalFireRate),2.21772,Hz,CA1_p,3107,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0025,whole-session rate mean,0.731341,Hz,CA1_p,3107,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0026,whole-session rate share_under_1hz,0.773737,fraction,CA1_p,3107,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0027,whole-session rate log10_sd,0.439928,log10 Hz (SD),CA1_p,3107,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0028,cells with totalFireRate > 0,419,count,CA1_i,419,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0029,whole-session rate p5 (totalFireRate),1.68144,Hz,CA1_i,419,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0030,whole-session rate p25 (totalFireRate),6.09494,Hz,CA1_i,419,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0031,whole-session rate p50 (totalFireRate),12.1889,Hz,CA1_i,419,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0032,whole-session rate p75 (totalFireRate),19.6152,Hz,CA1_i,419,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0033,whole-session rate p95 (totalFireRate),30.982,Hz,CA1_i,419,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0034,whole-session rate mean,13.6618,Hz,CA1_i,419,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0035,whole-session rate share_under_1hz,0.0238663,fraction,CA1_i,419,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0036,whole-session rate log10_sd,0.419431,log10 Hz (SD),CA1_i,419,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0037,cells with totalFireRate > 0,66,count,DG_p,66,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0038,whole-session rate p5 (totalFireRate),0.0370265,Hz,DG_p,66,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0039,whole-session rate p25 (totalFireRate),0.0887538,Hz,DG_p,66,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0040,whole-session rate p50 (totalFireRate),0.166572,Hz,DG_p,66,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0041,whole-session rate p75 (totalFireRate),0.343359,Hz,DG_p,66,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0042,whole-session rate p95 (totalFireRate),0.854772,Hz,DG_p,66,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0043,whole-session rate mean,0.308717,Hz,DG_p,66,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0044,whole-session rate share_under_1hz,0.969697,fraction,DG_p,66,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0045,whole-session rate log10_sd,0.44156,log10 Hz (SD),DG_p,66,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0046,cells with totalFireRate > 0,52,count,DG_i,52,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0047,whole-session rate p5 (totalFireRate),0.80646,Hz,DG_i,52,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0048,whole-session rate p25 (totalFireRate),2.74732,Hz,DG_i,52,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0049,whole-session rate p50 (totalFireRate),5.73682,Hz,DG_i,52,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0050,whole-session rate p75 (totalFireRate),12.7801,Hz,DG_i,52,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0051,whole-session rate p95 (totalFireRate),18.7265,Hz,DG_i,52,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0052,whole-session rate mean,7.57892,Hz,DG_i,52,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0053,whole-session rate share_under_1hz,0.0769231,fraction,DG_i,52,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0054,whole-session rate log10_sd,0.489551,log10 Hz (SD),DG_i,52,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0055,within: min_cells_per_session,15,count,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0056,within: n_sessions,28,count,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0057,within: n_cells,879,count,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0058,within: pooled_within_session_log10_sd,0.436689,log10 Hz (SD),CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0059,within: pooled_within_session_log10_sd_nk,0.443815,log10 Hz (SD),CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0060,within: per_session_log10_sd median,0.408681,log10 Hz (SD),CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0061,within: per_session_log10_sd min,0.255098,log10 Hz (SD),CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0062,within: per_session_log10_sd max,0.709943,log10 Hz (SD),CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0063,within: sd_of_session_means,0.196547,log10 Hz (SD),CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0064,within: n_animals,5,count,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0065,within: pooled_within_animal_log10_sd,0.464978,log10 Hz (SD),CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0066,within: pooled_within_animal_log10_sd_nk,0.466302,log10 Hz (SD),CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0067,within: per_session_share_under_0p1hz median,0.216591,fraction,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0068,within: per_session_share_under_0p1hz min,0.0555556,fraction,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0069,within: per_session_share_under_0p1hz max,0.578947,fraction,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0070,within: per_session_p95_over_p5 median,16.7755,ratio,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0071,within: per_session_p95_over_p5 min,5.52228,ratio,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0072,within: per_session_p95_over_p5 max,58.1049,ratio,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0073,within: pooled_share_under_0p1hz_in_these_sessions,0.230944,fraction,CA3_p,879,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0074,within: min_cells_per_session,15,count,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0075,within: n_sessions,1,count,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0076,within: n_cells,15,count,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0077,within: pooled_within_session_log10_sd,0.453454,log10 Hz (SD),CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0078,within: pooled_within_session_log10_sd_nk,0.46937,log10 Hz (SD),CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0079,within: per_session_log10_sd median,0.453454,log10 Hz (SD),CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0080,within: per_session_log10_sd min,0.453454,log10 Hz (SD),CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0081,within: per_session_log10_sd max,0.453454,log10 Hz (SD),CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0082,within: sd_of_session_means,null,log10 Hz (SD),CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0083,within: n_animals,5,count,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0084,within: pooled_within_animal_log10_sd,0.554885,log10 Hz (SD),CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0085,within: pooled_within_animal_log10_sd_nk,0.562026,log10 Hz (SD),CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0086,within: per_session_share_under_0p1hz median,0,fraction,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0087,within: per_session_share_under_0p1hz min,0,fraction,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0088,within: per_session_share_under_0p1hz max,0,fraction,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0089,within: per_session_p95_over_p5 median,17.495,ratio,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0090,within: per_session_p95_over_p5 min,17.495,ratio,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0091,within: per_session_p95_over_p5 max,17.495,ratio,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0092,within: pooled_share_under_0p1hz_in_these_sessions,0,fraction,CA3_i,15,a0/hc3_rates.py,results/hc3/rates.json,2026-11-02
+S0093,share of CA3 pyramidal cells with a field,0.4,fraction,CA3_p ec013.978 linear,50,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0094,in-field peak rate median (field cells),2.71721,Hz,CA3_p ec013.978 linear,20,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0095,in-field peak rate p90 (field cells),18.6075,Hz,CA3_p ec013.978 linear,20,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0096,peak rate median (all CA3 pyramidal cells),0.54478,Hz,CA3_p ec013.978 linear,50,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0097,in-field mean rate median (field >= 20% of peak),1.87769,Hz,CA3_p ec013.978 linear,20,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0098,in-field mean rate p90 (field >= 20% of peak),11.4823,Hz,CA3_p ec013.978 linear,20,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0099,in-field mean rate median (bins >= 50% of peak),2.16374,Hz,CA3_p ec013.978 linear,20,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0100,share of CA3 pyramidal cells active per running 300 ms window (mean),0.0338255,fraction,CA3_p ec013.978 linear,50,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0101,spikes per active cell per running 300 ms window,2.61772,count,CA3_p ec013.978 linear,50,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0102,running time,584.218,s,CA3_p ec013.978 linear,,a0/hc3_ca3_fields.py,results/hc3/ca3_fields_ec013.978.json,2026-11-03
+S0103,"share of spikes in bursts (ISI <= 6 ms), pooled, whole session",0.321478,fraction,CA3_p ec013.978 linear,50,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04
+S0104,"spikes per burst, pooled mean, whole session",2.23872,count,CA3_p ec013.978 linear,50,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04
+S0105,"spikes per burst, pooled median, whole session",2,count,CA3_p ec013.978 linear,50,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04
+S0106,"intraburst ISI, pooled median, whole session",3.7,ms,CA3_p ec013.978 linear,50,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04
+S0107,"burst rate per cell, pooled, whole session",0.0427983,Hz,CA3_p ec013.978 linear,50,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04
+S0108,"share of spikes in bursts, per-cell median (cells >= 50 spikes), whole session",0.304818,fraction,CA3_p ec013.978 linear,24,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04
+S0109,"share of spikes in bursts, pooled, in-field running",0.319249,fraction,CA3_p ec013.978 linear,20,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04
+S0110,"spikes per burst, pooled mean, in-field running",2.18526,count,CA3_p ec013.978 linear,20,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04
+S0111,"intraburst ISI, pooled median, in-field running",3.9,ms,CA3_p ec013.978 linear,20,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04
+S0112,"burst rate, pooled, in-field running",0.553344,Hz,CA3_p ec013.978 linear,20,a0/hc3_bursts.py,results/hc3/ca3_bursts_ec013.978.json,2026-11-04

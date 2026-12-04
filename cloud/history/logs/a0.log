@@ -1,0 +1,31 @@
+01:51:09 [a0] begin: expected 110 min, hard limit 220 min (until 05:31)
+created neura-1 2.31.43.212
+01:51:46 watchdog installed: active; token MISSING
+01:51:48 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+01:53:46 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+01:53:47 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+01:53:50 [a0] server up; deadline written on the server
+a0/cloud_wave.sh:0
+a0/runner.py:0
+40780153f2711dfa316997b7907ef445d5714bf0
+1
+01:55:59 [a0] A0 running (commit 40780153f2711dfa316997b7907ef445d5714bf0)
+STOPPED: the world-1 pipeline tripped G1 or G2 (or a run is missing); no A0 run on the D6h worlds (D6f)
+  }
+ },
+ "t4_r_difference_sd": 0.10721048159353073
+}
+2026-10-30T23:05:28Z STATUS: STOPPED: the world-1 pipeline tripped G1 or G2 (or a run is missing); no A0 run on the D6h worlds (D6f)
+02:06:24 [a0] results/a0 home in /d/PP/cell-place-memory/results/a0_cloud
+02:06:24 [a0] A0 done
+02:06:24 [a0] exit code 0 after 15 min: bringing results home and the server down
+02:06:28 [a0] results/a0 home in /d/PP/cell-place-memory/results/a0_cloud
+02:06:30 bringing results, audits and run copies home
+02:06:45 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+02:06:45 refreshing the snapshot
+snapshot 450160737 (1 older removed)
+deleted neura-1
+02:07:43 deleted; billing stopped (snapshot kept for the next 'up')
+02:07:44 [a0] server gone; billing stopped
+02:07:44 [a0] job time 0.25 h, about 0.06 EUR at 0.2452 EUR/h

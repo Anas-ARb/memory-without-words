@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Without Words</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  :root {
+    --ink: #16181d; --ink-2: #4a4f5a; --ink-3: #7a808c; --rule: #e2e4e8; --panel: #f5f6f8; --surface: #ffffff;
+    --accent: #2a78d6; --accent-soft: #e8f1fc; --base: #a3a8b3;
+    --good: #0b7a3e; --good-soft: #e6f4ec; --bad: #b3261e; --bad-soft: #fbeaea; --part: #8a5a00; --part-soft: #fdf3dc;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: var(--surface); color: var(--ink);
+         font: 10.4pt/1.5 "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  .page { page-break-after: always; break-after: page; }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  h1 { font-size: 26pt; line-height: 1.1; margin: 0 0 4pt; letter-spacing: -0.5pt; }
+  h2 { font-size: 15pt; margin: 0 0 8pt; padding-top: 2pt; letter-spacing: -0.2pt; }
+  h3 { font-size: 11pt; margin: 14pt 0 4pt; }
+  p { margin: 0 0 8pt; }
+  .kicker { text-transform: uppercase; letter-spacing: 1.4pt; font-size: 8.5pt; color: var(--accent); font-weight: 700; margin-bottom: 8pt; }
+  .sub { font-size: 12pt; color: var(--ink-2); margin-bottom: 8pt; }
+  .byline { color: var(--ink-3); font-size: 9pt; margin-bottom: 10pt; }
+  .lead { font-size: 10.6pt; }
+  .muted { color: var(--ink-3); }
+  .small { font-size: 8.8pt; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7pt; margin: 10pt 0; }
+  .tile { background: var(--panel); border-radius: 6pt; padding: 8pt 10pt; border-left: 3pt solid var(--rule); }
+  .tile .num { font-size: 17pt; font-weight: 700; line-height: 1.1; }
+  .tile .lab { font-size: 8.8pt; color: var(--ink-2); margin-top: 3pt; }
+  .tile .tag { display: inline-block; font-size: 7.6pt; font-weight: 700; letter-spacing: .6pt; text-transform: uppercase; padding: 1pt 5pt; border-radius: 3pt; margin-top: 5pt; }
+  .tile.good { border-left-color: var(--good); } .tile.bad { border-left-color: var(--bad); } .tile.part { border-left-color: var(--part); }
+  .tag.good { background: var(--good-soft); color: var(--good); } .tag.bad { background: var(--bad-soft); color: var(--bad); } .tag.part { background: var(--part-soft); color: var(--part); }
+  .callout { background: var(--accent-soft); border-radius: 6pt; padding: 8pt 11pt; margin: 8pt 0; font-size: 9.6pt; }
+  .note { background: var(--panel); border-radius: 6pt; padding: 8pt 11pt; margin: 8pt 0; font-size: 9.2pt; color: var(--ink-2); }
+  table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; font-size: 9.2pt; }
+  th { text-align: left; font-weight: 600; color: var(--ink-2); border-bottom: 1.2pt solid var(--ink); padding: 4pt 6pt; }
+  td { border-bottom: 0.6pt solid var(--rule); padding: 4pt 6pt; vertical-align: top; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .pill { display: inline-block; font-size: 7.6pt; font-weight: 700; letter-spacing: .5pt; text-transform: uppercase; padding: 1pt 5pt; border-radius: 3pt; white-space: nowrap; }
+  .pill.good { background: var(--good-soft); color: var(--good); } .pill.bad { background: var(--bad-soft); color: var(--bad); } .pill.part { background: var(--part-soft); color: var(--part); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; }
+  figure { margin: 8pt 0 12pt; }
+  figcaption { font-size: 8.8pt; color: var(--ink-3); margin-top: 4pt; }
+  svg text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  ul { margin: 0 0 8pt; padding-left: 16pt; } li { margin-bottom: 3pt; }
+  .steps { counter-reset: s; list-style: none; padding: 0; }
+  .steps li { counter-increment: s; position: relative; padding-left: 22pt; margin-bottom: 6pt; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 15pt; height: 15pt; border-radius: 50%; background: var(--accent); color: #fff; font-size: 8pt; font-weight: 700; text-align: center; line-height: 15pt; }
+  .foot { margin-top: 10pt; padding-top: 5pt; border-top: 0.6pt solid var(--rule); font-size: 8.4pt; color: var(--ink-3); }
+  .help { display: grid; grid-template-columns: 1fr 1fr; gap: 8pt; }
+  .help div { background: var(--panel); border-radius: 6pt; padding: 9pt 11pt; }
+  .help b { display: block; margin-bottom: 2pt; }
+  @media screen { body { max-width: 820px; margin: 0 auto; padding: 24px 16px; } .page { padding-bottom: 32px; margin-bottom: 32px; border-bottom: 1px solid var(--rule); } }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: cover and summary -->
+<section class="page">
+  <div class="kicker">Experimental work in progress <div class="kicker">Progress report, December 2026</div>middot; progress report, December 2026</div>
+  <h1>Memory Without Words</h1>
+  <div class="sub">A spiking model of the hippocampus that stores everyday episodes and recalls them from a place, with no labels and no scripted answers.</div>
+  <div class="byline">Anas M Albearoti &middot; independent research &middot; 4 December 2026 &middot; Proof pack: <a href="https://doi.org/10.5281/zenodo.24839824" style="color:var(--accent)">doi.org/10.5281/zenodo.24839824</a></div>
+
+  <p class="lead">How does a brain remember <em>what happened where</em> without words for it? I am building a model of the hippocampus out of thousands of spiking neurons and the learning rules measured at their connections. The model lives simulated days in a small world (places, and events such as a bite, danger, a meal, a sale, a talk, sleep). It forms memory traces on its own, and is later asked to recall them when it returns to a place.</p>
+  <p>This report shows where the model stands today, with every number taken from a saved run, every test declared before it was run, and a proof pack that lets anyone recompute the main table. It also shows what does not work yet, because that is where help would matter most.</p>
+
+  <div class="tiles">
+    <div class="tile good"><div class="num">0.88 to 0.93</div><div class="lab">Recall precision (share of recalled cells that belong to the memory), 5 runs</div><span class="tag good">Meets 0.88 target</span></div>
+    <div class="tile good"><div class="num">10 of 10</div><div class="lab">Memories that stay quiet at the wrong places (guard)</div><span class="tag good">Meets target</span></div>
+    <div class="tile good"><div class="num">95%</div><div class="lab">Ordinary events that form their own memory trace (116 of 122)</div><span class="tag good">Forms on its own</span></div>
+    <div class="tile bad"><div class="num">0.44 to 0.61</div><div class="lab">Recall of strong memories from a place cue, 5 runs</div><span class="tag bad">Below 0.75 target</span></div>
+    <div class="tile bad"><div class="num">0.22</div><div class="lab">Recall of ordinary memories (mean of 10)</div><span class="tag bad">Below 0.60 target</span></div>
+    <div class="tile part"><div class="num">6 of 6</div><div class="lab">Old memories kept when new content is added, but new content recalled on only 1 of 6</div><span class="tag part">Half way</span></div>
+  </div>
+
+  <div class="callout"><b>How the work is run.</b> Every test is written down first: what it checks, the line it must pass, and predictions with probabilities. Only then does it run, on a rented cloud server. The result is scored against the declaration, predictions included, and nothing is retuned afterwards. About 135 tests so far, all in the public record.</div>
+
+  <div class="note"><b>How this work is made.</b> The model, its code and its analyses are built with AI assistants (Claude, by Anthropic) working under my direction: one writes the code, runs the tests and writes the reports; a second session reviews them. I set the questions, the targets, the budget and the scope, and approve each test before it runs. The AI does not produce the numbers: every number comes from a saved simulation run, and the proof pack lets you recompute the main ones yourself.</div>
+
+  <div class="foot"><b>Status: experimental and not finished.</b> The targets are not all met, the model is still changing, and results may be revised. This is a computer model, not a brain. "Recall 0.49" is the model's own measure (defined on page 4). Small samples: 2 simulated worlds and 3 to 9 random seeds per test; per-seed values are always shown.</div>
+</section>
+
+<!-- PAGE 2: the model -->
+<section class="page">
+  <div class="kicker">The model</div>
+  <h2>A hippocampus built from neurons and learning rules</h2>
+  <p>The model follows the main path of the real hippocampus. Inputs about the current place arrive from the entorhinal cortex (EC). The dentate gyrus (DG) separates similar places into distinct patterns. CA3, with its many connections between its own cells, is where an episode is bound together and later completed from a part. Inhibitory interneurons keep CA3 in check. CA1 reads the result out.</p>
+
+  <figure>
+    <svg viewBox="0 0 680 250" width="100%" role="img" aria-label="Diagram: world to EC to DG to CA3 to CA1, with CA3 interneurons and a recall gate">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f5a"/></marker></defs>
+      <rect x="10" y="85" width="96" height="70" rx="10" fill="#f5f6f8" stroke="#c9ccd3"/>
+      <text x="58" y="113" text-anchor="middle" font-size="12" font-weight="700" fill="#16181d">World</text>
+      <text x="58" y="130" text-anchor="middle" font-size="9.5" fill="#4a4f5a">places, events,</text>
+      <text x="58" y="143" text-anchor="middle" font-size="9.5" fill="#4a4f5a">simulated days</text>
+      <rect x="140" y="85" width="88" height="70" rx="10" fill="#e8f1fc" stroke="#2a78d6"/>
+      <text x="184" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#16181d">EC</text>
+      <text x="184" y="132" text-anchor="middle" font-size="9.5" fill="#4a4f5a">place and event</text>
+      <text x="184" y="144" text-anchor="middle" font-size="9.5" fill="#4a4f5a">input</text>
+      <rect x="262" y="20" width="96" height="66" rx="10" fill="#e8f1fc" stroke="#2a78d6"/>
+      <text x="310" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="#16181d">DG</text>
+      <text x="310" y="65" text-anchor="middle" font-size="9.5" fill="#4a4f5a">pattern separation</text>
+      <rect x="392" y="85" width="120" height="70" rx="10" fill="#2a78d6" stroke="#2a78d6"/>
+      <text x="452" y="113" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">CA3</text>
+      <text x="452" y="130" text-anchor="middle" font-size="9.5" fill="#ffffff">memory traces bound</text>
+      <text x="452" y="143" text-anchor="middle" font-size="9.5" fill="#ffffff">by recurrent links</text>
+      <path d="M492,85 C520,52 556,70 520,92" fill="none" stroke="#2a78d6" stroke-width="1.6" marker-end="url(#ar)"/>
+      <rect x="392" y="182" width="120" height="52" rx="10" fill="#fbeaea" stroke="#b3261e"/>
+      <text x="452" y="204" text-anchor="middle" font-size="11" font-weight="700" fill="#16181d">CA3 interneurons</text>
+      <text x="452" y="220" text-anchor="middle" font-size="9.5" fill="#4a4f5a">inhibition, its own plasticity</text>
+      <rect x="560" y="85" width="108" height="70" rx="10" fill="#e8f1fc" stroke="#2a78d6"/>
+      <text x="614" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#16181d">CA1</text>
+      <text x="614" y="132" text-anchor="middle" font-size="9.5" fill="#4a4f5a">read-out of</text>
+      <text x="614" y="144" text-anchor="middle" font-size="9.5" fill="#4a4f5a">the recall</text>
+      <line x1="106" y1="120" x2="138" y2="120" stroke="#4a4f5a" stroke-width="1.4" marker-end="url(#ar)"/>
+      <line x1="228" y1="105" x2="262" y2="66" stroke="#4a4f5a" stroke-width="1.4" marker-end="url(#ar)"/>
+      <line x1="228" y1="125" x2="390" y2="125" stroke="#4a4f5a" stroke-width="1.4" marker-end="url(#ar)"/>
+      <line x1="358" y1="66" x2="404" y2="88" stroke="#4a4f5a" stroke-width="1.4" marker-end="url(#ar)"/>
+      <line x1="512" y1="120" x2="558" y2="120" stroke="#4a4f5a" stroke-width="1.4" marker-end="url(#ar)"/>
+      <line x1="440" y1="155" x2="440" y2="180" stroke="#b3261e" stroke-width="1.4" marker-end="url(#ar)"/>
+      <line x1="466" y1="180" x2="466" y2="157" stroke="#b3261e" stroke-width="1.4" marker-end="url(#ar)"/>
+      <text x="10" y="205" font-size="9.5" fill="#4a4f5a">Recall gate: the circuit's own activity history decides</text>
+      <text x="10" y="219" font-size="9.5" fill="#4a4f5a">when to complete a memory (no labels used).</text>
+    </svg>
+    <figcaption>Figure 1. The model's main path. Every box is a population of spiking neurons; every arrow is a set of synapses.</figcaption>
+  </figure>
+
+  <h3>The rules it follows</h3>
+  <ul>
+    <li><b>No labels, no scripts.</b> The model is never told what an event is or where a memory belongs. Memory traces must come from connections and learning alone.</li>
+    <li><b>Learning rules from measured biology.</b> Memory traces form through plateau-driven synaptic plasticity (after Bittner et al. 2017, Science; Milstein et al. 2021, eLife), and inhibitory synapses change by the rule measured by Udakis et al. 2020 (Nature Communications). Published mechanisms are re-implemented from their equations, with credit.</li>
+    <li><b>Numbers from the literature, with sources.</b> A fact table of about 1,870 measured values (each with paper, DOI and where in the paper) sets the model's constants. It is included in the proof pack.</li>
+    <li><b>Brain-like questions for every change.</b> Each test states which brain region it concerns, whether it is a separate module, what happens if it is missing, that recall is imperfect and favours salient events, and that behaviour comes from connections, not scripts.</li>
+  </ul>
+  <div class="note">What the model is not: it is not a language model, it is not trained on text, and it does not see labels. It is a small simulated animal's hippocampus living through days.</div>
+</section>
+
+<!-- PAGE 3: method -->
+<section class="page">
+  <div class="kicker">The method</div>
+  <h2>Declare first, run second, never retune</h2>
+  <ol class="steps">
+    <li><b>Declare.</b> Before a test runs, a file states the question, the pass lines, the cost cap, the expected run time, and predictions of the outcome with probabilities (for example "recall gain of at least +0.05 on 4 of 5 seeds, P = 0.50"). It is committed to version control.</li>
+    <li><b>Run on rented servers.</b> Tests run on a cloud server from a clean export of one exact code version. Before each wave, a 1% check must reproduce an earlier saved result bit for bit, so the code under test is the code declared.</li>
+    <li><b>Score against the declaration.</b> A scoring script written before the data exists turns the saved outputs into the pass or fail lines. Each prediction is scored with the Brier score (0 is perfect, 0.25 is a coin flip).</li>
+    <li><b>Report, including misses.</b> The report states what passed, what failed, and what was learned. Lines are never moved after a result; an unclear result is reported as unclear.</li>
+    <li><b>Second review.</b> A separate AI reviewer session reads every report and rules on the next step; its rulings are in the record. I decide goals, money and scope, and approve every test before it runs.</li>
+  </ol>
+
+  <h3>How good are the predictions?</h3>
+  <figure>
+    <svg viewBox="0 0 680 236" width="100%" role="img" aria-label="Bar chart of mean Brier score per recent test, with the coin-flip line at 0.25">
+      <g font-size="10" fill="#4a4f5a">
+        <line x1="150" y1="16" x2="150" y2="206" stroke="#c9ccd3"/>
+        <line x1="550" y1="10" x2="550" y2="206" stroke="#b3261e" stroke-dasharray="4 3"/>
+        <text x="550" y="222" text-anchor="middle" fill="#b3261e">0.25 = coin flip</text>
+        <text x="150" y="222" text-anchor="middle">0</text>
+        <text x="390" y="222" text-anchor="middle">0.15</text>
+        <line x1="390" y1="16" x2="390" y2="206" stroke="#eef0f3"/>
+      </g>
+      <g font-size="10.5" fill="#16181d">
+        <text x="142" y="32" text-anchor="end">Recall gate (67e)</text>      <rect x="150" y="22" width="248" height="14" rx="2" fill="#2a78d6"/><text x="404" y="33" font-size="10" fill="#4a4f5a">0.155</text>
+        <text x="142" y="58" text-anchor="end">Lived recalls (70A)</text>    <rect x="150" y="48" width="193.6" height="14" rx="2" fill="#2a78d6"/><text x="349" y="59" font-size="10" fill="#4a4f5a">0.121</text>
+        <text x="142" y="84" text-anchor="end">Filler causes (70E)</text>    <rect x="150" y="74" width="452.8" height="14" rx="2" fill="#2a78d6"/><text x="608" y="85" font-size="10" fill="#4a4f5a">0.283</text>
+        <text x="142" y="110" text-anchor="end">Update test (71)</text>      <rect x="150" y="100" width="334.4" height="14" rx="2" fill="#2a78d6"/><text x="490" y="111" font-size="10" fill="#4a4f5a">0.209</text>
+        <text x="142" y="136" text-anchor="end">Ordinary memories (73B)</text><rect x="150" y="126" width="324.8" height="14" rx="2" fill="#2a78d6"/><text x="481" y="137" font-size="10" fill="#4a4f5a">0.203</text>
+        <text x="142" y="162" text-anchor="end">Precision loss (74a)</text>   <rect x="150" y="152" width="435.2" height="14" rx="2" fill="#2a78d6"/><text x="591" y="163" font-size="10" fill="#4a4f5a">0.272</text>
+        <text x="142" y="188" text-anchor="end">Use vs disuse (74c)</text>    <rect x="150" y="178" width="225.6" height="14" rx="2" fill="#2a78d6"/><text x="382" y="189" font-size="10" fill="#4a4f5a">0.141</text>
+      </g>
+    </svg>
+    <figcaption>Figure 2. Mean Brier score of the declared predictions in the seven most recent scored tests (lower is better). Five of seven beat a coin flip; two did not, and they are reported as such. Across all records, about 280 scored predictions average about 0.18 (a mechanical count; the proof pack lets anyone recount).</figcaption>
+  </figure>
+  <p class="small muted">Cost so far: about 22 EUR of rented server time in total, each test capped in advance. Every report gives the arithmetic (hours &times; rate).</p>
+</section>
+
+<!-- PAGE 4: results -->
+<section class="page">
+  <div class="kicker">Results</div>
+  <h2>Where the model stands against its targets</h2>
+  <table>
+    <tr><th>Target</th><th>Best current result (no helpers)</th><th>Status</th></tr>
+    <tr><td>Memories form on their own</td><td>95% of ordinary events form a trace (116 of 122, 5 runs)</td><td><span class="pill good">Met</span></td></tr>
+    <tr><td>Recall precision &ge; 0.88</td><td>0.883 to 0.934 per run, mean 0.917 (5 runs)</td><td><span class="pill good">Met</span></td></tr>
+    <tr><td>Quiet at wrong places (guard G2 &le; 1.25)</td><td>10 of 10 memories, largest 1.122 (5-day runs)</td><td><span class="pill good">Met</span></td></tr>
+    <tr><td>Recall of strong memories &ge; 0.75</td><td>0.441 to 0.614 per run, mean 0.493</td><td><span class="pill bad">Not yet</span></td></tr>
+    <tr><td>Recall of ordinary memories &ge; 0.60</td><td>mean 0.221 (range 0.000 to 0.396, 10 memories)</td><td><span class="pill bad">Not yet</span></td></tr>
+    <tr><td>Adding to and updating a memory</td><td>old memory kept 6 of 6; new content recalled 1 of 6; "updated" 0 of 3 runs</td><td><span class="pill part">Partly</span></td></tr>
+  </table>
+
+  <figure>
+    <svg viewBox="0 0 680 230" width="100%" role="img" aria-label="Dot plot of recall per run, baseline versus gated, with targets 0.60 and 0.75">
+      <g font-size="10" fill="#4a4f5a">
+        <line x1="120" y1="14" x2="120" y2="186" stroke="#c9ccd3"/>
+        <line x1="408" y1="10" x2="408" y2="186" stroke="#8a5a00" stroke-dasharray="4 3"/>
+        <text x="408" y="200" text-anchor="middle" fill="#8a5a00">0.60 ordinary target</text>
+        <line x1="552" y1="10" x2="552" y2="186" stroke="#b3261e" stroke-dasharray="4 3"/>
+        <text x="552" y="214" text-anchor="middle" fill="#b3261e">0.75 strong target</text>
+        <text x="120" y="200" text-anchor="middle">0.30</text><text x="216" y="200" text-anchor="middle">0.40</text><text x="312" y="200" text-anchor="middle">0.50</text><text x="504" y="200" text-anchor="middle">0.70</text><text x="600" y="200" text-anchor="middle">0.80</text>
+        <line x1="216" y1="14" x2="216" y2="186" stroke="#eef0f3"/><line x1="312" y1="14" x2="312" y2="186" stroke="#eef0f3"/><line x1="504" y1="14" x2="504" y2="186" stroke="#eef0f3"/>
+      </g>
+      <g font-size="10.5" fill="#16181d">
+        <text x="112" y="34" text-anchor="end">World A, seed 117</text><line x1="211.2" y1="30" x2="256.4" y2="30" stroke="#c9ccd3" stroke-width="2"/><circle cx="211.2" cy="30" r="5" fill="#a3a8b3" stroke="#fff" stroke-width="2"/><circle cx="256.4" cy="30" r="5.5" fill="#2a78d6" stroke="#fff" stroke-width="2"/><text x="266" y="34" font-size="10" fill="#4a4f5a">0.441</text>
+        <text x="112" y="68" text-anchor="end">World A, seed 119</text><line x1="241.9" y1="64" x2="299.5" y2="64" stroke="#c9ccd3" stroke-width="2"/><circle cx="241.9" cy="64" r="5" fill="#a3a8b3" stroke="#fff" stroke-width="2"/><circle cx="299.5" cy="64" r="5.5" fill="#2a78d6" stroke="#fff" stroke-width="2"/><text x="309" y="68" font-size="10" fill="#4a4f5a">0.487</text>
+        <text x="112" y="102" text-anchor="end">World A, seed 120</text><line x1="204.5" y1="98" x2="266.9" y2="98" stroke="#c9ccd3" stroke-width="2"/><circle cx="204.5" cy="98" r="5" fill="#a3a8b3" stroke="#fff" stroke-width="2"/><circle cx="266.9" cy="98" r="5.5" fill="#2a78d6" stroke="#fff" stroke-width="2"/><text x="276" y="102" font-size="10" fill="#4a4f5a">0.453</text>
+        <text x="112" y="136" text-anchor="end">World B, seed 127</text><line x1="234.2" y1="132" x2="282.2" y2="132" stroke="#c9ccd3" stroke-width="2"/><circle cx="234.2" cy="132" r="5" fill="#a3a8b3" stroke="#fff" stroke-width="2"/><circle cx="282.2" cy="132" r="5.5" fill="#2a78d6" stroke="#fff" stroke-width="2"/><text x="292" y="136" font-size="10" fill="#4a4f5a">0.469</text>
+        <text x="112" y="170" text-anchor="end">World B, seed 128</text><line x1="361.0" y1="166" x2="421.4" y2="166" stroke="#c9ccd3" stroke-width="2"/><circle cx="361.0" cy="166" r="5" fill="#a3a8b3" stroke="#fff" stroke-width="2"/><circle cx="421.4" cy="166" r="5.5" fill="#2a78d6" stroke="#fff" stroke-width="2"/><text x="431" y="170" font-size="10" fill="#4a4f5a">0.614</text>
+      </g>
+      <g font-size="9.5" fill="#4a4f5a"><circle cx="440" cy="226" r="4.5" fill="#a3a8b3"/><text x="449" y="229">without recall gate</text><circle cx="560" cy="226" r="4.5" fill="#2a78d6"/><text x="569" y="229">with recall gate</text></g>
+    </svg>
+    <figcaption>Figure 3. Recall of strong memories (bite, danger) from a place cue, per run: 48 cue trials each, mean per memory then over memories. The recall gate adds +0.046 to +0.065 on every run while precision stays at 0.88 or above, but no run reaches the 0.75 target.</figcaption>
+  </figure>
+  <div class="note"><b>Definitions.</b> <i>Recall</i>: the share of a memory's held-back cells that fire above their baseline when only part of the memory is cued at its place. <i>Precision</i>: of all cells active at recall, the share that belong to the memory. <i>Guard G2</i>: activity at the wrong places relative to a reference run; above 1.25 means the memory leaks to places where it did not happen. <i>Seed</i>: one random start of the same world; <i>world</i>: one simulated schedule of places and events.</div>
+</section>
+
+<!-- PAGE 4b: inside one recall (schematic + real-data figures) -->
+<section class="page">
+  <div class="kicker">Inside one recall</div>
+  <h2>What happens when the model returns to a place</h2>
+  <figure>
+    <svg viewBox="0 0 680 168" width="100%" role="img" aria-label="Schematic of the recall path in five steps">
+      <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f5a"/></marker></defs>
+      <g font-size="10" fill="#16181d">
+        <rect x="4" y="20" width="118" height="92" rx="9" fill="#f5f6f8" stroke="#c9ccd3"/>
+        <text x="63" y="40" text-anchor="middle" font-weight="700">1. Back at a place</text>
+        <text x="63" y="58" text-anchor="middle" fill="#4a4f5a">EC sends the place's</text><text x="63" y="71" text-anchor="middle" fill="#4a4f5a">input; DG passes a</text><text x="63" y="84" text-anchor="middle" fill="#4a4f5a">separated pattern</text><text x="63" y="97" text-anchor="middle" fill="#4a4f5a">on to CA3</text>
+        <rect x="140" y="20" width="118" height="92" rx="9" fill="#e8f1fc" stroke="#2a78d6"/>
+        <text x="199" y="40" text-anchor="middle" font-weight="700">2. Part of it fires</text>
+        <text x="199" y="58" text-anchor="middle" fill="#4a4f5a">Only part of the</text><text x="199" y="71" text-anchor="middle" fill="#4a4f5a">memory's CA3 cells</text><text x="199" y="84" text-anchor="middle" fill="#4a4f5a">are driven (the cue)</text>
+        <rect x="276" y="20" width="118" height="92" rx="9" fill="#2a78d6" stroke="#2a78d6"/>
+        <text x="335" y="40" text-anchor="middle" font-weight="700" fill="#fff">3. Synapses complete</text>
+        <text x="335" y="58" text-anchor="middle" fill="#fff">Recurrent synapses</text><text x="335" y="71" text-anchor="middle" fill="#fff">strengthened when the</text><text x="335" y="84" text-anchor="middle" fill="#fff">event happened drive</text><text x="335" y="97" text-anchor="middle" fill="#fff">the held-back cells</text>
+        <rect x="412" y="20" width="118" height="92" rx="9" fill="#fbeaea" stroke="#b3261e"/>
+        <text x="471" y="40" text-anchor="middle" font-weight="700">4. Inhibition limits</text>
+        <text x="471" y="58" text-anchor="middle" fill="#4a4f5a">Interneurons hold back</text><text x="471" y="71" text-anchor="middle" fill="#4a4f5a">spread to cells outside</text><text x="471" y="84" text-anchor="middle" fill="#4a4f5a">the memory; the gate</text><text x="471" y="97" text-anchor="middle" fill="#4a4f5a">decides when to boost</text>
+        <rect x="548" y="20" width="128" height="92" rx="9" fill="#e8f1fc" stroke="#2a78d6"/>
+        <text x="612" y="40" text-anchor="middle" font-weight="700">5. Scored</text>
+        <text x="612" y="58" text-anchor="middle" fill="#4a4f5a">Which CA3 cells are</text><text x="612" y="71" text-anchor="middle" fill="#4a4f5a">active is compared</text><text x="612" y="84" text-anchor="middle" fill="#4a4f5a">with the memory: recall</text><text x="612" y="97" text-anchor="middle" fill="#4a4f5a">and precision</text>
+        <line x1="122" y1="66" x2="138" y2="66" stroke="#4a4f5a" stroke-width="1.4" marker-end="url(#ar2)"/>
+        <line x1="258" y1="66" x2="274" y2="66" stroke="#4a4f5a" stroke-width="1.4" marker-end="url(#ar2)"/>
+        <line x1="394" y1="66" x2="410" y2="66" stroke="#4a4f5a" stroke-width="1.4" marker-end="url(#ar2)"/>
+        <line x1="530" y1="66" x2="546" y2="66" stroke="#4a4f5a" stroke-width="1.4" marker-end="url(#ar2)"/>
+        <text x="4" y="138" fill="#4a4f5a">Schematic. The figures below are not drawings: every mark is a number saved by the simulator, drawn by a script</text>
+        <text x="4" y="152" fill="#4a4f5a">included in the proof pack (check/make_figures.py), so anyone can redraw them from the same data.</text>
+      </g>
+    </svg>
+  </figure>
+  <figure>
+    <img src="figures/fig_recall_cells.svg" style="width:100%" alt="One real cue trial, cell by cell, without and with the recall gate">
+    <figcaption id="cap-cells">Figure 4. One real cue trial (bite memory; world A, seed 119; trial 17 of 48). The memory has 247 of the 8,000 CA3 cells. The cue drove 173 of them (blue); 74 were held back to see if they would come back. Without the gate, 26 of the 74 came back (recall 26/74 = 0.351) and 2 cells outside the memory fired (precision 0.990). With the gate, 40 came back (40/74 = 0.541) and 5 outside cells fired (precision 0.977). The gate fired on this trial, which was chosen as the one closest to the median for this memory.</figcaption>
+  </figure>
+</section>
+
+<section class="page">
+  <div class="kicker">Inside one recall</div>
+  <h2>Across trials, and in the synapses</h2>
+  <figure>
+    <img src="figures/fig_trials.svg" style="width:100%" alt="Recall on every cue trial for the two strong memories, without and with the gate">
+    <figcaption id="cap-trials">Figure 5. All 48 cue trials of the same run, in order (24 per memory). Trials come in groups of four with the same cue size (30%, 50% or 70% of the memory, each given twice); inside a group the cue strength steps down from 1.5 to 0.5. Shaded: the gate fired (bite 6 of 24, danger 14 of 24). Mean recall without and with the gate: bite 0.427 to 0.468, danger 0.427 to 0.506 (together 0.427 to 0.487, the value in Figure 3).</figcaption>
+  </figure>
+  <figure>
+    <img src="figures/fig_synapses.svg" style="width:100%" alt="CA3 recurrent synapse weights inside a memory, into it, and elsewhere">
+    <figcaption id="cap-syn">Figure 6. The CA3-to-CA3 synapses as saved at the end of the same run, grouped by the bite memory's 247 cells. Inside the memory (3,378 synapses) the middle value, 2.99, is about the same as for the 3.5 million synapses elsewhere (2.98), but a quarter are above 10.3 and one in twenty above 32.7: learning made a subset of the memory's internal links several times stronger. In the model these internal links are the route by which a cued part can bring back the rest; a test that removes them is not yet done. Synapses from outside into the memory are slightly weaker (middle value 2.78).</figcaption>
+  </figure>
+</section>
+
+<!-- PAGE 5: what failed and what we learned -->
+<section class="page">
+  <div class="kicker">What did not work, and what it taught</div>
+  <h2>The honest list</h2>
+  <h3>1. Recall is too weak, and the reason is known</h3>
+  <p>Memory traces form, but they are recalled only in part. A cortex-like "gap filler" that learns which cells fire together can lift recall by +0.20 to +0.27 when a memory is replayed 3 to 4 times. But the model's own life provides almost no such replays: strong memories were recalled from their place only 0 to 1 times in 5 simulated days. Four ways of producing replay during rest were tried; all four failed (either nothing replayed or everything did).</p>
+  <h3>2. Adding new content to a memory does not work yet</h3>
+  <p>In a 10-day test, new events were added at known places after day 5. Old memories were kept (within 0.05 of the control on 6 of 6), which is good. New content was recalled on only 1 of 6, so "updated" passed on 0 of 3 runs.</p>
+  <h3>3. A model observation: precision erodes with lived time</h3>
+  <p>Between day 5 and day 10, recall precision fell from 0.86 to 0.95 to 0.74 to 0.89, in the control runs too, so it comes from living longer, not from the update. A follow-up traced two routes: a memory that keeps being re-lived grows and spreads while the inhibition around it weakens, and a memory that is never re-lived at its place slowly fades. Only 16% of the wrongly recalled cells belong to other known memories, so it is mostly spread, not confusion between memories.</p>
+  <p class="small muted">This is not a new discovery about brains. Place codes in real mice change over days (Ziv et al. 2013; Hainmueller and Bartos 2018), and one study reports CA3 patterns as more stable than CA1's over hours to days (Mankin et al. 2012). Whether the model's CA3 erosion matches biology or contradicts it is an open question, and data across days would settle it.</p>
+  <h3>4. The latest test (4 December): did weakened inhibition cause the spread?</h3>
+  <p id="i74b">Yes, in part. Stopping that weakening after day 5 raised the inhibition onto the memory by about a third and cut the wrongly recalled cells by 18 to 37% on all three runs. But recall fell on every run as well (by 0.05 to 0.07), and precision rose enough on only one of three: inhibition acts here as a single dial that trades recall for precision. So the declared test failed as a fix; it points to inhibition that is selective, holding back cells outside a memory but not the memory itself. The same test produced the first day-10 reference for the guard: against it, most of the day-10 "leaks" reported earlier fall back within the line.</p>
+  <div class="note"><b>Limits.</b> Two simulated worlds, 3 to 9 seeds per test. One simulated animal's hippocampus, not a whole brain. Some early reference numbers used a helper that a brain does not have (marked "oracle" in the records); none of the numbers in this report use it. A few early tests were committed in the same minute as their result, or hold the declaration and result in one file; this is stated in the proof pack.</div>
+</section>
+
+<!-- PAGE 6: check it and help -->
+<section class="page">
+  <div class="kicker">Check it yourself</div>
+  <h2>The proof pack</h2>
+  <p>The proof pack (<a href="https://doi.org/10.5281/zenodo.24839824" style="color:var(--accent)">doi.org/10.5281/zenodo.24839824</a>) holds the real records and data behind this report:</p>
+  <ul>
+    <li><b>Every declaration, report and score file</b> (about 420 files), with git evidence of the order they were written in.</li>
+    <li><b>The raw saved outputs behind Figure 3</b>, and a short script that recomputes the whole results table with Python and numpy only. It prints MATCH or DIFFERENT for every number.</li>
+    <li><b>SHA-256 fingerprints</b> of every file in the pack, fixed in time by the record's DOI.</li>
+    <li><b>The fact table</b> of about 1,870 literature values with their sources.</li>
+  </ul>
+  <p>The model code is held back for now. Researchers who want to replicate or extend the work can ask for it.</p>
+
+  <div class="kicker" style="margin-top:18pt">How you can help</div>
+  <h2>What would move this forward</h2>
+  <div class="help">
+    <div><b>Recordings across days</b>Hippocampal ensemble data (CA3 or CA1) from the same animals over several days, with events at known places, to test whether real memory traces lose precision with lived time the way the model's do.</div>
+    <div><b>Replay data</b>Data or published values on how often a specific episode is reactivated during rest and sleep in its first days, to set the model's replay rate from biology instead of a guess.</div>
+    <div><b>Review</b>Computational neuroscientists willing to read the method and records and say where it is wrong. Critical reviews are the most useful.</div>
+    <div><b>Inhibitory plasticity</b>Measured rules for how inhibition onto CA3 cells changes over days of repeated experience (the current rule comes from CA1 slices).</div>
+    <div><b>Replication</b>A group willing to rebuild a part of the model from the equations and check one result independently.</div>
+    <div><b>Compute and collaboration</b>Server time or a research home for the next stage: closing the loop so the gap filler runs inside the circuit.</div>
+  </div>
+  <p style="margin-top:12pt">Contact: <a href="https://www.linkedin.com/in/anas-albearoti" style="color:var(--accent)">linkedin.com/in/anas-albearoti</a>. Corrections are published as new versions of the proof pack with an errata list; nothing is silently replaced.</p>
+
+</section>
+
+<!-- PAGE 7: author contributions and use of AI -->
+<section class="page">
+  <div class="kicker">Author contributions and use of AI</div>
+  <h2>Who did what</h2>
+  <div class="note" style="color:var(--ink)">
+    <p><b>Tools.</b> Claude (Anthropic; Opus and Sonnet models of October to December 2026, through Claude Code) wrote all of the model code, ran the simulations on rented servers, scored them and drafted the reports, including this one. A separate Claude session reviewed each report. Gemini (Google) and Claude agents searched the literature; each value taken from a paper is logged in the fact table with its DOI, where in the paper it was found, and how strictly it was checked (full text or abstract only).</p>
+    <p><b>The author</b> chose the question, the targets, the budget and the scope, approved each test before it ran, and stopped or redirected work when needed (decisions are in the records). The author takes full responsibility for the content.</p>
+    <p><b>What the AI got wrong, on the record.</b> A literature search returned citations that did not hold up when the papers were opened; a verification pass caught them, and every search must now quote its source. Script and process mistakes cost money several times, each one logged (for example a launcher that ran one wave twice, 0.61 EUR, and a run left going after it should have been stopped, 0.50 EUR). A draft of this report called the predictions the author's and the reviewer "independent"; both were corrected before publication.</p>
+    <p style="margin-bottom:0"><b>Why the numbers can be trusted anyway.</b> No number in this report is written by the AI from memory: each one is computed from a saved run by a script fixed before the data existed, and the main table can be recomputed by anyone from the proof pack.</p>
+    <p style="margin-top:8pt;margin-bottom:0"><b>What has not happened yet.</b> No independent human expert has checked the model or its results. The checks so far are scripts, pre-declared lines and a second AI session. A human review is the first thing this report asks for.</p>
+  </div>
+  <div class="foot">References: Bittner KC et al. (2017) Science, doi:10.1126/science.aan3846. Hainmueller T, Bartos M (2018) Nature 558:292, doi:10.1038/s41586-018-0191-2. Mankin EA et al. (2012) PNAS 109:19462, PMID 23132944. Milstein AD et al. (2021) eLife, doi:10.7554/eLife.73046. Udakis M et al. (2020) Nature Communications 11:4395, doi:10.1038/s41467-020-18074-8. Ziv Y et al. (2013) Nature Neuroscience 16:264, doi:10.1038/nn.3329. Data and records: CC BY 4.0.</div>
+</section>
+
+</body>
+</html>

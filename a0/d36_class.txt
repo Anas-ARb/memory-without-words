@@ -1,0 +1,133 @@
+
+
+class D36Circuit(PkgCircuit):
+    def __init__(self, n_ec: int, n_groups: int, params: dict, seed: int):
+        super().__init__(n_ec, n_groups, params, seed)
+        p = self.p
+        self.d36 = bool(p.get("d36_set2", False))
+        self.ext_skip = np.zeros(self.N, np.bool_)
+        self.eli_groups = []
+        self.eli_win = 0
+        self.circuit_seed = seed
+        self.plat_step = np.full(self.N, -1, np.int64)       # D36a: scheduled plateau step per cell
+        self.sched_on = False
+        if not self.d36:
+            return
+        if not (self.route and self.btsp):
+            raise ValueError("d36_set2 needs the route and BTSP bases")
+        N0, M0 = self.N, len(self.w)
+        n_in = int(p["n_eli"])
+        G = n_groups
+        self.sl["eli"] = (N0, N0 + G * n_in)
+        N = N0 + G * n_in
+        ext = N - N0
+        # grow every per-cell array (first dimension N0); per-cell values the ELI rows need are set below
+        for k, a in list(vars(self).items()):
+            if isinstance(a, np.ndarray) and a.ndim >= 1 and a.shape[0] == N0 and k not in ("ptr", "pl_ptr", "i4_ptr"):
+                pad = np.zeros((ext,) + a.shape[1:], dtype=a.dtype)
+                setattr(self, k, np.concatenate([a, pad]))
+        self.N = N
+        e0, e1 = self.sl["eli"]
+        self.tau[e0:e1], self.ref_t[e0:e1] = p["tau_pyr"], p["ref_pyr"]
+        self.v_rest[e0:e1] = p["v_rest"]
+        self.v_rest0[e0:e1] = p["v_rest"]
+        self.V[e0:e1] = p["v_rest"]
+        self.layer[e0:e1] = -1
+        if hasattr(self, "grp"):
+            self.grp[e0:e1] = -1
+        for k in ("H", "Hbg", "nf", "o1d"):
+            getattr(self, k)[e0:e1] = 1.0
+        self.ext_skip[e0:e1] = True
+        self.plat_step = np.full(N, -1, np.int64)
+        self.sched_on = bool(p.get("d36a_sched", True))      # D36a: the stochastic schedule replaces thr
+        # set 2 from ELI(G) to ens(G), own generator, in W.GROUPS order
+        rr = np.random.default_rng([seed, 36])
+        pre_l, post_l = [], []
+        for g in range(G):
+            src = np.arange(e0 + g * n_in, e0 + (g + 1) * n_in)
+            ens = np.asarray(self.ev_ca3[g])
+            m = rr.random((n_in, len(ens))) < float(p["p_eli_ca3"])
+            i, j = np.nonzero(m)
+            pre_l.append(src[i])
+            post_l.append(ens[j])
+        pre_n = np.concatenate(pre_l).astype(np.int32)
+        post_n = np.concatenate(post_l).astype(np.int32)
+        o = np.argsort(pre_n, kind="stable")
+        pre_n, post_n = pre_n[o], post_n[o]
+        m_new = len(pre_n)
+        w_n = float(p["w_eli_ca3"])
+        new_vals = {"pre": pre_n, "post": post_n, "w": np.full(m_new, w_n), "w0": np.full(m_new, w_n),
+                    "plastic": np.full(m_new, 2, np.int8), "kind": np.zeros(m_new, np.int8),
+                    "wcap": np.full(m_new, w_n * p["w_max_factor"]), "wstep": np.full(m_new, w_n * p["w_max_factor"]),
+                    "enabled": np.ones(m_new, np.bool_), "cls": np.full(m_new, -1, np.int8)}
+        new_vals["w0_orig"], new_vals["wcap_orig"] = new_vals["w0"].copy(), new_vals["wcap"].copy()
+        new_vals["wstep_orig"] = new_vals["wstep"].copy()
+        new_vals["sc_mask"] = np.ones(m_new, np.bool_)
+        for k, a in list(vars(self).items()):
+            if isinstance(a, np.ndarray) and a.ndim == 1 and a.shape[0] == M0:
+                add = new_vals.get(k, np.zeros(m_new, dtype=a.dtype))
+                setattr(self, k, np.concatenate([a, add.astype(a.dtype)]))
+        bad = [k for k in new_vals if not (isinstance(getattr(self, k, None), np.ndarray)
+                                           and len(getattr(self, k)) == M0 + m_new)]
+        if bad:
+            raise ValueError(f"D36: synapse arrays not grown: {bad}")
+        # the reader's old set 2: disabled, every weight term at exactly 0 (build check B7)
+        v0, v1 = self.sl["ev"]
+        old2 = (self.plastic == 2) & (self.pre >= v0) & (self.pre < v1)
+        self.old_set2 = np.nonzero(old2)[0]
+        for k in ("w", "w0", "wcap", "wstep", "w0_orig", "wcap_orig", "wstep_orig"):
+            a = getattr(self, k, None)
+            if isinstance(a, np.ndarray):
+                a[self.old_set2] = 0.0
+        self.enabled[self.old_set2] = False
+        self.eli_set2 = np.arange(M0, M0 + m_new)
+        # indexes by pre and by post
+        self.ptr = np.concatenate([[0], np.cumsum(np.bincount(self.pre, minlength=N))]).astype(np.int64)
+        P = np.nonzero(self.plastic > 0)[0]
+        o2 = np.argsort(self.post[P], kind="stable")
+        self.pl_idx = P[o2].astype(np.int64)
+        self.pl_ptr = np.concatenate([[0], np.cumsum(np.bincount(self.post[P], minlength=N))]).astype(np.int64)
+        idx4 = np.nonzero(self.inh4)[0]
+        o4 = np.argsort(self.post[idx4], kind="stable")
+        self.i4_idx = idx4[o4].astype(np.int64)
+        self.i4_ptr = np.concatenate([[0], np.cumsum(np.bincount(self.post[idx4], minlength=N))]).astype(np.int64)
+        self.s1_idx = np.nonzero(self.plastic == 1)[0]
+        self.target = self._plastic_sums()
+        self.T0 = self.target.copy()
+        # BTSP trigger: 0 (never) until the analysis writes d36_thr (per CA3 cell, after R4)
+        c0, c1 = self.sl["ca3"]
+        self.thr[:] = 0.0
+        if p.get("d36_thr") is not None:
+            self.thr[c0:c1] = np.asarray(p["d36_thr"], float)
+        self.set_events([])
+
+    def set_events(self, groups):
+        super().set_events(groups)
+        if getattr(self, "d36", False):
+            self.eli_groups = list(groups)
+            e0, e1 = self.sl["ev"]
+            self.ev_drive[e0:e1] = self.p["ev_off_hz"]        # the reader gets no event kicks
+
+    def _eli_raster(self, n):
+        """Per-step ELI spike list for one window from default_rng([seed, 36, window index]); empty when off."""
+        if not getattr(self, "d36", False):
+            return False, np.zeros(1, np.int64), np.zeros(0, np.int64)
+        self.eli_win += 1
+        r_on = float(self.p.get("d36_r_on", 0.0))
+        if not self.eli_groups or r_on <= 0.0:
+            return False, np.zeros(1, np.int64), np.zeros(0, np.int64)
+        rr = np.random.default_rng([self.circuit_seed, 36, self.eli_win])
+        n_in = int(self.p["n_eli"])
+        e0 = self.sl["eli"][0]
+        cells, steps = [], []
+        for g in self.eli_groups:
+            src = np.arange(e0 + g * n_in, e0 + (g + 1) * n_in)
+            k = rr.poisson(r_on * n * DT / 1000.0, size=n_in)
+            cells.append(np.repeat(src, k))
+            steps.append(rr.integers(0, n, size=int(k.sum())))
+        cells, steps = np.concatenate(cells), np.concatenate(steps)
+        o = np.argsort(steps, kind="stable")
+        ext_cell = cells[o].astype(np.int64)
+        ext_ptr = np.searchsorted(steps[o], np.arange(n + 1)).astype(np.int64)
+        return True, ext_ptr, ext_cell
+

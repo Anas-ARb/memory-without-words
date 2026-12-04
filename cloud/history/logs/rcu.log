@@ -1,0 +1,35 @@
+Read from remote host 138.201.189.55: Software caused connection abort
+client_loop: send disconnect: Broken pipe
+tar: Unexpected EOF in archive
+tar: Unexpected EOF in archive
+tar: Error is not recoverable: exiting now
+ --iltd --tc s3 --pc1 --cue30 --memory-gate --rcu A:bite
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of 98b6660e061ae6c4e0f5da4e03923fa0ca4c86f1
+16:13:35 [rcu] preflight smokes passed from a clean export of 98b6660e061ae6c4e0f5da4e03923fa0ca4c86f1
+created neura-1 138.201.189.55
+16:14:47 watchdog installed: active; token present
+16:14:49 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+16:17:02 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+16:17:03 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+16:17:07 [rcu] server up; deadline written on the server
+98b6660e061ae6c4e0f5da4e03923fa0ca4c86f1
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+1
+16:18:53 [rcu] RCU running (commit 98b6660e061ae6c4e0f5da4e03923fa0ca4c86f1)
+16:18:54 [rcu] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 00:10 (2.0 EUR)
+16:26:39 [rcu] projection after first units: finish about 16:59, about 0.24 EUR (cap 00:10; slowest unit 6.6 min)
+DONE: RCU finished
+17:32:38 [rcu] RCU home in /d/PP/cell-place-memory-a0/results/rcu_cloud
+17:32:38 [rcu] RCU done
+17:32:38 [rcu] exit code 0 after 81 min: bringing results home and the server down
+17:37:01 [rcu] RCU home in /d/PP/cell-place-memory-a0/results/rcu_cloud
+17:39:28 [rcu] full results fetch FAILED
+17:39:28 [rcu] server gone; billing stopped
+17:39:29 [rcu] job time 1.35 h, about 0.33 EUR at 0.2452 EUR/h

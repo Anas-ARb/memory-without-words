@@ -1,0 +1,30 @@
+19:03:07 [d46] begin: expected 90 min, hard limit 180 min (until 22:03)
+created neura-1 138.201.189.55
+19:03:44 watchdog installed: active; token MISSING
+19:03:46 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+19:05:59 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+19:05:59 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+19:06:02 [d46] server up; deadline written on the server
+cf4e72fa5611350ff9d841a066929a7c9ec8a07c
+manifest.json
+w1.pkl
+w9003.pkl
+1
+19:07:47 [d46] D46 step 3 running (commit cf4e72fa5611350ff9d841a066929a7c9ec8a07c)
+19:07:47 [d46] progress-aware limit on: units 4 per job, stall floor 10 min, money cap 22:57 (1.0 EUR)
+19:45:39 [d46] projection after first units: finish about 19:58, about 0.27 EUR (cap 22:57; slowest unit 11.1 min)
+DONE: step 3 finished
+20:07:12 [d46] D46 home in /d/PP/cell-place-memory-a0/results/d46_cloud
+20:07:12 [d46] D46 step 3 done
+20:07:12 [d46] exit code 0 after 64 min: bringing results home and the server down
+20:07:14 [d46] D46 home in /d/PP/cell-place-memory-a0/results/d46_cloud
+20:07:36 [d46] full results tree home in /d/PP/cell-place-memory-a0/results/d46_cloud/full
+20:07:39 bringing results, audits and run copies home
+20:08:01 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+20:08:01 refreshing the snapshot
+snapshot 451260864 (1 older removed)
+deleted neura-1
+20:08:38 deleted; billing stopped (snapshot kept for the next 'up')
+20:08:39 [d46] server gone; billing stopped
+20:08:39 [d46] job time 1.07 h, about 0.26 EUR at 0.2452 EUR/h

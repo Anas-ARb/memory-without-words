@@ -1,0 +1,30 @@
+08:45:34 [d29_twin] begin: expected 48 min, hard limit 96 min (until 10:21)
+created neura-1 2.31.43.212
+08:46:18 watchdog installed: active; token MISSING
+08:46:20 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+08:48:16 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+08:48:17 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+08:48:20 [d29_twin] server up; deadline written on the server
+0
+a00559c9680e9ba0c6f61d85d66810dc5c4ca3b7
+cython-cache-d5
+d5_stdp_standalone
+venv-a0
+venv-d5
+venv-s10c
+1
+08:50:01 [d29_twin] D29 twin running (commit a00559c9680e9ba0c6f61d85d66810dc5c4ca3b7)
+DONE: twin (i) four runs finished (compare at home)
+09:33:31 [d29_twin] twin (i) home in /d/PP/cell-place-memory/results/d29_twin_cloud
+09:33:31 [d29_twin] D29 twin done
+09:33:31 [d29_twin] exit code 0 after 47 min: bringing results home and the server down
+09:33:34 [d29_twin] twin (i) home in /d/PP/cell-place-memory/results/d29_twin_cloud
+09:33:36 bringing results, audits and run copies home
+09:33:52 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+09:33:52 refreshing the snapshot
+snapshot 450682860 (1 older removed)
+deleted neura-1
+09:34:50 deleted; billing stopped (snapshot kept for the next 'up')
+09:34:51 [d29_twin] server gone; billing stopped
+09:34:51 [d29_twin] job time 0.78 h, about 0.19 EUR at 0.2452 EUR/h

@@ -1,0 +1,686 @@
+{
+ "seeds": [
+  "w1170_s117",
+  "w1170_s119",
+  "w1001_s128",
+  "w1001_s127",
+  "w1170_s120"
+ ],
+ "k_used": {
+  "w1170_s117": {
+   "bite": 3,
+   "danger": 4,
+   "sleep@1": 0,
+   "talk:gerd@4": 3
+  },
+  "w1170_s119": {
+   "bite": 3,
+   "danger": 4,
+   "sleep@1": 0,
+   "talk:nell@1": 0
+  },
+  "w1001_s128": {
+   "bite": 4,
+   "danger": 4,
+   "sleep@4": 0,
+   "talk:gerd@14": 1
+  },
+  "w1001_s127": {
+   "bite": 4,
+   "danger": 4,
+   "sleep@4": 0,
+   "talk:gerd@14": 1
+  },
+  "w1170_s120": {
+   "bite": 3,
+   "danger": 4,
+   "sleep@2": 0,
+   "talk:nell@19": 1
+  }
+ },
+ "no_rule": {
+  "w1170_s117": {
+   "gated": 0.44121073304935066,
+   "filled": 0.6385151974115748,
+   "gain": 0.19730446436222415,
+   "strict": 0.9040340340131567,
+   "G2_filled": {
+    "bite": 0.993,
+    "danger": 1.122
+   },
+   "neutral_filled_strict": 0.5563130963728433,
+   "neutral_filled_recall": 0.26570000000000005,
+   "neutral_gated_recall": 0.2585,
+   "neutral": {
+    "sleep@1": {
+     "gated": 0.2504,
+     "filled": 0.2504,
+     "strict": 0.3573
+    },
+    "talk:gerd@4": {
+     "gated": 0.2666,
+     "filled": 0.281,
+     "strict": 0.7553
+    }
+   }
+  },
+  "w1170_s119": {
+   "gated": 0.48710895569441814,
+   "filled": 0.7151904400364106,
+   "gain": 0.2280814843419925,
+   "strict": 0.9157642464504197,
+   "G2_filled": {
+    "bite": 1.01,
+    "danger": 0.81
+   },
+   "neutral_filled_strict": 0.6413744998946398,
+   "neutral_filled_recall": 0.22344999999999998,
+   "neutral_gated_recall": 0.22344999999999998,
+   "neutral": {
+    "sleep@1": {
+     "gated": 0.2477,
+     "filled": 0.2477,
+     "strict": 0.5611
+    },
+    "talk:nell@1": {
+     "gated": 0.1992,
+     "filled": 0.1992,
+     "strict": 0.7217
+    }
+   }
+  },
+  "w1001_s128": {
+   "gated": 0.6143519604026292,
+   "filled": 0.832220241954552,
+   "gain": 0.21786828155192284,
+   "strict": 0.8580898499252622,
+   "G2_filled": {
+    "bite": 0.67,
+    "danger": 1.016
+   },
+   "neutral_filled_strict": 0.6461665518595128,
+   "neutral_filled_recall": 0.22625,
+   "neutral_gated_recall": 0.1981,
+   "neutral": {
+    "sleep@4": {
+     "gated": 0.0,
+     "filled": 0.0,
+     "strict": 0.7456
+    },
+    "talk:gerd@14": {
+     "gated": 0.3962,
+     "filled": 0.4525,
+     "strict": 0.5468
+    }
+   }
+  },
+  "w1001_s127": {
+   "gated": 0.46911055935711726,
+   "filled": 0.7375299570761058,
+   "gain": 0.26841939771898854,
+   "strict": 0.8795347318507565,
+   "G2_filled": {
+    "bite": 0.815,
+    "danger": 0.871
+   },
+   "neutral_filled_strict": 0.4837780789397137,
+   "neutral_filled_recall": 0.20895000000000002,
+   "neutral_gated_recall": 0.1916,
+   "neutral": {
+    "sleep@4": {
+     "gated": 0.0678,
+     "filled": 0.0678,
+     "strict": 0.297
+    },
+    "talk:gerd@14": {
+     "gated": 0.3154,
+     "filled": 0.3501,
+     "strict": 0.6706
+    }
+   }
+  },
+  "w1170_s120": {
+   "gated": 0.45327535008488196,
+   "filled": 0.6749705461703961,
+   "gain": 0.22169519608551413,
+   "strict": 0.9256823192894665,
+   "G2_filled": {
+    "bite": 0.845,
+    "danger": 1.088
+   },
+   "neutral_filled_strict": 0.6431278486145965,
+   "neutral_filled_recall": 0.2324,
+   "neutral_gated_recall": 0.2324,
+   "neutral": {
+    "sleep@2": {
+     "gated": 0.3514,
+     "filled": 0.3514,
+     "strict": 0.7519
+    },
+    "talk:nell@19": {
+     "gated": 0.1134,
+     "filled": 0.1134,
+     "strict": 0.5344
+    }
+   }
+  }
+ },
+ "rule_k3": {
+  "w1170_s117": {
+   "gated": 0.44121073304935066,
+   "filled": 0.6385151974115748,
+   "gain": 0.19730446436222415,
+   "strict": 0.9040340340131567,
+   "G2_filled": {
+    "bite": 0.993,
+    "danger": 1.122
+   },
+   "neutral_filled_strict": 0.5792429908295412,
+   "neutral_filled_recall": 0.26570000000000005,
+   "neutral_gated_recall": 0.2585,
+   "neutral": {
+    "sleep@1": {
+     "gated": 0.2504,
+     "filled": 0.2504,
+     "strict": 0.4032
+    },
+    "talk:gerd@4": {
+     "gated": 0.2666,
+     "filled": 0.281,
+     "strict": 0.7553
+    }
+   }
+  },
+  "w1170_s119": {
+   "gated": 0.48710895569441814,
+   "filled": 0.7151904400364106,
+   "gain": 0.2280814843419925,
+   "strict": 0.9157642464504197,
+   "G2_filled": {
+    "bite": 1.01,
+    "danger": 0.81
+   },
+   "neutral_filled_strict": 0.6425642064476756,
+   "neutral_filled_recall": 0.22344999999999998,
+   "neutral_gated_recall": 0.22344999999999998,
+   "neutral": {
+    "sleep@1": {
+     "gated": 0.2477,
+     "filled": 0.2477,
+     "strict": 0.5634
+    },
+    "talk:nell@1": {
+     "gated": 0.1992,
+     "filled": 0.1992,
+     "strict": 0.7217
+    }
+   }
+  },
+  "w1001_s128": {
+   "gated": 0.6143519604026292,
+   "filled": 0.832220241954552,
+   "gain": 0.21786828155192284,
+   "strict": 0.8580898499252622,
+   "G2_filled": {
+    "bite": 0.67,
+    "danger": 1.016
+   },
+   "neutral_filled_strict": 0.6497650960193873,
+   "neutral_filled_recall": 0.1981,
+   "neutral_gated_recall": 0.1981,
+   "neutral": {
+    "sleep@4": {
+     "gated": 0.0,
+     "filled": 0.0,
+     "strict": 0.7456
+    },
+    "talk:gerd@14": {
+     "gated": 0.3962,
+     "filled": 0.3962,
+     "strict": 0.5539
+    }
+   }
+  },
+  "w1001_s127": {
+   "gated": 0.46911055935711726,
+   "filled": 0.7375299570761058,
+   "gain": 0.26841939771898854,
+   "strict": 0.8795347318507565,
+   "G2_filled": {
+    "bite": 0.815,
+    "danger": 0.871
+   },
+   "neutral_filled_strict": 0.5484429326307538,
+   "neutral_filled_recall": 0.1916,
+   "neutral_gated_recall": 0.1916,
+   "neutral": {
+    "sleep@4": {
+     "gated": 0.0678,
+     "filled": 0.0678,
+     "strict": 0.4276
+    },
+    "talk:gerd@14": {
+     "gated": 0.3154,
+     "filled": 0.3154,
+     "strict": 0.6692
+    }
+   }
+  },
+  "w1170_s120": {
+   "gated": 0.45327535008488196,
+   "filled": 0.6749705461703961,
+   "gain": 0.22169519608551413,
+   "strict": 0.9256823192894665,
+   "G2_filled": {
+    "bite": 0.845,
+    "danger": 1.088
+   },
+   "neutral_filled_strict": 0.6452120658280953,
+   "neutral_filled_recall": 0.2324,
+   "neutral_gated_recall": 0.2324,
+   "neutral": {
+    "sleep@2": {
+     "gated": 0.3514,
+     "filled": 0.3514,
+     "strict": 0.7519
+    },
+    "talk:nell@19": {
+     "gated": 0.1134,
+     "filled": 0.1134,
+     "strict": 0.5386
+    }
+   }
+  }
+ },
+ "theta": {
+  "0.4": {
+   "w1170_s117": {
+    "gated": 0.44121073304935066,
+    "filled": 0.6598764858962669,
+    "gain": 0.21866575284691625,
+    "strict": 0.899954634866897,
+    "G2_filled": {
+     "bite": 0.993,
+     "danger": 1.122
+    },
+    "neutral_filled_strict": 0.5260349469282226,
+    "neutral_filled_recall": 0.2786,
+    "neutral_gated_recall": 0.2585,
+    "neutral": {
+     "sleep@1": {
+      "gated": 0.2504,
+      "filled": 0.2504,
+      "strict": 0.2958
+     },
+     "talk:gerd@4": {
+      "gated": 0.2666,
+      "filled": 0.3068,
+      "strict": 0.7563
+     }
+    }
+   },
+   "w1170_s119": {
+    "gated": 0.48710895569441814,
+    "filled": 0.7201025758434427,
+    "gain": 0.23299362014902458,
+    "strict": 0.9120824565278387,
+    "G2_filled": {
+     "bite": 1.079,
+     "danger": 0.81
+    },
+    "neutral_filled_strict": 0.6359264114736842,
+    "neutral_filled_recall": 0.22344999999999998,
+    "neutral_gated_recall": 0.22344999999999998,
+    "neutral": {
+     "sleep@1": {
+      "gated": 0.2477,
+      "filled": 0.2477,
+      "strict": 0.5502
+     },
+     "talk:nell@1": {
+      "gated": 0.1992,
+      "filled": 0.1992,
+      "strict": 0.7217
+     }
+    }
+   },
+   "w1001_s128": {
+    "gated": 0.6143519604026292,
+    "filled": 0.8323223661375585,
+    "gain": 0.21797040573492932,
+    "strict": 0.8531573842406482,
+    "G2_filled": {
+     "bite": 0.67,
+     "danger": 1.016
+    },
+    "neutral_filled_strict": 0.6457923496061077,
+    "neutral_filled_recall": 0.27635,
+    "neutral_gated_recall": 0.1981,
+    "neutral": {
+     "sleep@4": {
+      "gated": 0.0,
+      "filled": 0.0,
+      "strict": 0.7456
+     },
+     "talk:gerd@14": {
+      "gated": 0.3962,
+      "filled": 0.5527,
+      "strict": 0.546
+     }
+    }
+   },
+   "w1001_s127": {
+    "gated": 0.46911055935711726,
+    "filled": 0.7501864441890569,
+    "gain": 0.2810758848319396,
+    "strict": 0.8756956290615165,
+    "G2_filled": {
+     "bite": 0.833,
+     "danger": 0.916
+    },
+    "neutral_filled_strict": 0.45094492420552407,
+    "neutral_filled_recall": 0.241,
+    "neutral_gated_recall": 0.1916,
+    "neutral": {
+     "sleep@4": {
+      "gated": 0.0678,
+      "filled": 0.0703,
+      "strict": 0.2302
+     },
+     "talk:gerd@14": {
+      "gated": 0.3154,
+      "filled": 0.4117,
+      "strict": 0.6717
+     }
+    }
+   },
+   "w1170_s120": {
+    "gated": 0.45327535008488196,
+    "filled": 0.6878678075776571,
+    "gain": 0.23459245749277513,
+    "strict": 0.923139271178324,
+    "G2_filled": {
+     "bite": 0.845,
+     "danger": 1.088
+    },
+    "neutral_filled_strict": 0.6358034888051363,
+    "neutral_filled_recall": 0.2324,
+    "neutral_gated_recall": 0.2324,
+    "neutral": {
+     "sleep@2": {
+      "gated": 0.3514,
+      "filled": 0.3514,
+      "strict": 0.7519
+     },
+     "talk:nell@19": {
+      "gated": 0.1134,
+      "filled": 0.1134,
+      "strict": 0.5198
+     }
+    }
+   }
+  },
+  "0.5": {
+   "w1170_s117": {
+    "gated": 0.44121073304935066,
+    "filled": 0.6385151974115748,
+    "gain": 0.19730446436222415,
+    "strict": 0.9040340340131567,
+    "G2_filled": {
+     "bite": 0.993,
+     "danger": 1.122
+    },
+    "neutral_filled_strict": 0.5563130963728433,
+    "neutral_filled_recall": 0.26570000000000005,
+    "neutral_gated_recall": 0.2585,
+    "neutral": {
+     "sleep@1": {
+      "gated": 0.2504,
+      "filled": 0.2504,
+      "strict": 0.3573
+     },
+     "talk:gerd@4": {
+      "gated": 0.2666,
+      "filled": 0.281,
+      "strict": 0.7553
+     }
+    }
+   },
+   "w1170_s119": {
+    "gated": 0.48710895569441814,
+    "filled": 0.7151904400364106,
+    "gain": 0.2280814843419925,
+    "strict": 0.9157642464504197,
+    "G2_filled": {
+     "bite": 1.01,
+     "danger": 0.81
+    },
+    "neutral_filled_strict": 0.6413744998946398,
+    "neutral_filled_recall": 0.22344999999999998,
+    "neutral_gated_recall": 0.22344999999999998,
+    "neutral": {
+     "sleep@1": {
+      "gated": 0.2477,
+      "filled": 0.2477,
+      "strict": 0.5611
+     },
+     "talk:nell@1": {
+      "gated": 0.1992,
+      "filled": 0.1992,
+      "strict": 0.7217
+     }
+    }
+   },
+   "w1001_s128": {
+    "gated": 0.6143519604026292,
+    "filled": 0.832220241954552,
+    "gain": 0.21786828155192284,
+    "strict": 0.8580898499252622,
+    "G2_filled": {
+     "bite": 0.67,
+     "danger": 1.016
+    },
+    "neutral_filled_strict": 0.6461665518595128,
+    "neutral_filled_recall": 0.22625,
+    "neutral_gated_recall": 0.1981,
+    "neutral": {
+     "sleep@4": {
+      "gated": 0.0,
+      "filled": 0.0,
+      "strict": 0.7456
+     },
+     "talk:gerd@14": {
+      "gated": 0.3962,
+      "filled": 0.4525,
+      "strict": 0.5468
+     }
+    }
+   },
+   "w1001_s127": {
+    "gated": 0.46911055935711726,
+    "filled": 0.7375299570761058,
+    "gain": 0.26841939771898854,
+    "strict": 0.8795347318507565,
+    "G2_filled": {
+     "bite": 0.815,
+     "danger": 0.871
+    },
+    "neutral_filled_strict": 0.4837780789397137,
+    "neutral_filled_recall": 0.20895000000000002,
+    "neutral_gated_recall": 0.1916,
+    "neutral": {
+     "sleep@4": {
+      "gated": 0.0678,
+      "filled": 0.0678,
+      "strict": 0.297
+     },
+     "talk:gerd@14": {
+      "gated": 0.3154,
+      "filled": 0.3501,
+      "strict": 0.6706
+     }
+    }
+   },
+   "w1170_s120": {
+    "gated": 0.45327535008488196,
+    "filled": 0.6749705461703961,
+    "gain": 0.22169519608551413,
+    "strict": 0.9256823192894665,
+    "G2_filled": {
+     "bite": 0.845,
+     "danger": 1.088
+    },
+    "neutral_filled_strict": 0.6431278486145965,
+    "neutral_filled_recall": 0.2324,
+    "neutral_gated_recall": 0.2324,
+    "neutral": {
+     "sleep@2": {
+      "gated": 0.3514,
+      "filled": 0.3514,
+      "strict": 0.7519
+     },
+     "talk:nell@19": {
+      "gated": 0.1134,
+      "filled": 0.1134,
+      "strict": 0.5344
+     }
+    }
+   }
+  },
+  "0.6": {
+   "w1170_s117": {
+    "gated": 0.44121073304935066,
+    "filled": 0.5531787645004396,
+    "gain": 0.11196803145108891,
+    "strict": 0.9164019240374797,
+    "G2_filled": {
+     "bite": 0.993,
+     "danger": 1.122
+    },
+    "neutral_filled_strict": 0.5659433907638476,
+    "neutral_filled_recall": 0.2585,
+    "neutral_gated_recall": 0.2585,
+    "neutral": {
+     "sleep@1": {
+      "gated": 0.2504,
+      "filled": 0.2504,
+      "strict": 0.3769
+     },
+     "talk:gerd@4": {
+      "gated": 0.2666,
+      "filled": 0.2666,
+      "strict": 0.755
+     }
+    }
+   },
+   "w1170_s119": {
+    "gated": 0.48710895569441814,
+    "filled": 0.6838447656899584,
+    "gain": 0.1967358099955403,
+    "strict": 0.9260344368439882,
+    "G2_filled": {
+     "bite": 0.968,
+     "danger": 0.81
+    },
+    "neutral_filled_strict": 0.6423032188706843,
+    "neutral_filled_recall": 0.22344999999999998,
+    "neutral_gated_recall": 0.22344999999999998,
+    "neutral": {
+     "sleep@1": {
+      "gated": 0.2477,
+      "filled": 0.2477,
+      "strict": 0.5629
+     },
+     "talk:nell@1": {
+      "gated": 0.1992,
+      "filled": 0.1992,
+      "strict": 0.7217
+     }
+    }
+   },
+   "w1001_s128": {
+    "gated": 0.6143519604026292,
+    "filled": 0.8043884160453565,
+    "gain": 0.1900364556427273,
+    "strict": 0.867624971082714,
+    "G2_filled": {
+     "bite": 0.67,
+     "danger": 1.016
+    },
+    "neutral_filled_strict": 0.6489171459532157,
+    "neutral_filled_recall": 0.1981,
+    "neutral_gated_recall": 0.1981,
+    "neutral": {
+     "sleep@4": {
+      "gated": 0.0,
+      "filled": 0.0,
+      "strict": 0.7456
+     },
+     "talk:gerd@14": {
+      "gated": 0.3962,
+      "filled": 0.3962,
+      "strict": 0.5523
+     }
+    }
+   },
+   "w1001_s127": {
+    "gated": 0.46911055935711726,
+    "filled": 0.685578776675582,
+    "gain": 0.21646821731846472,
+    "strict": 0.9069441897823953,
+    "G2_filled": {
+     "bite": 0.815,
+     "danger": 0.871
+    },
+    "neutral_filled_strict": 0.5240423534661642,
+    "neutral_filled_recall": 0.1916,
+    "neutral_gated_recall": 0.1916,
+    "neutral": {
+     "sleep@4": {
+      "gated": 0.0678,
+      "filled": 0.0678,
+      "strict": 0.3788
+     },
+     "talk:gerd@14": {
+      "gated": 0.3154,
+      "filled": 0.3154,
+      "strict": 0.6692
+     }
+    }
+   },
+   "w1170_s120": {
+    "gated": 0.45327535008488196,
+    "filled": 0.5914429742621499,
+    "gain": 0.1381676241772679,
+    "strict": 0.932425933294062,
+    "G2_filled": {
+     "bite": 0.836,
+     "danger": 1.088
+    },
+    "neutral_filled_strict": 0.6432707373335331,
+    "neutral_filled_recall": 0.2324,
+    "neutral_gated_recall": 0.2324,
+    "neutral": {
+     "sleep@2": {
+      "gated": 0.3514,
+      "filled": 0.3514,
+      "strict": 0.7519
+     },
+     "talk:nell@19": {
+      "gated": 0.1134,
+      "filled": 0.1134,
+      "strict": 0.5347
+     }
+    }
+   }
+  }
+ },
+ "line": {
+  "n_seeds": 5,
+  "gain_ge012": 5,
+  "strict_ge086": 4,
+  "pass": true,
+  "strict_out": 1,
+  "stop": false
+ }
+}

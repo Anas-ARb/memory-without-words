@@ -1,0 +1,34 @@
+17:44:35 [memroot] begin: expected 100 min, hard limit 200 min (until 21:04)
+preflight: smoke 1 passed in 253 s (4.9 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --world 1001 --days 5 --rp --iltd --tc s3 --pc1
+preflight: all 1 smoke(s) passed from a clean export of 5b195d60bd94c87c9558936a1116e3338ac2e937
+17:48:50 [memroot] preflight smokes passed from a clean export of 5b195d60bd94c87c9558936a1116e3338ac2e937
+created neura-1 138.201.189.55
+17:49:40 watchdog installed: active; token present
+17:49:42 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+17:51:47 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+17:51:47 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+17:51:51 [memroot] server up; deadline written on the server
+5b195d60bd94c87c9558936a1116e3338ac2e937
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+17:53:37 [memroot] memroot running (commit 5b195d60bd94c87c9558936a1116e3338ac2e937)
+17:53:37 [memroot] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 01:43 (2.0 EUR)
+18:03:33 [memroot] projection after first units: finish about 18:41, about 0.28 EUR (cap 01:43; slowest unit 7.7 min)
+DONE: memroot finished
+18:49:47 [memroot] memroot home in /d/PP/cell-place-memory-a0/results/memroot_cloud
+18:49:47 [memroot] memroot done
+18:49:47 [memroot] exit code 0 after 65 min: bringing results home and the server down
+18:50:01 [memroot] memroot home in /d/PP/cell-place-memory-a0/results/memroot_cloud
+18:51:28 [memroot] full results tree home in /d/PP/cell-place-memory-a0/results/memroot_cloud/full
+18:51:31 bringing results, audits and run copies home
+18:51:47 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+18:51:47 refreshing the snapshot
+snapshot 452910830 (1 older removed)
+deleted neura-1
+18:53:06 deleted; billing stopped (snapshot kept for the next 'up')
+18:53:07 [memroot] server gone; billing stopped
+18:53:07 [memroot] job time 1.08 h, about 0.27 EUR at 0.2452 EUR/h

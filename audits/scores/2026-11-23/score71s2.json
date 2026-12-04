@@ -1,0 +1,373 @@
+{
+ "seeds": {
+  "w1170_s117": {
+   "t_m1": {
+    "bite": {
+     "recruited": 0.5110685941043084,
+     "strict": 0.8883200769313037,
+     "n": 24,
+     "G2": 1.8697
+    },
+    "danger": {
+     "recruited": 0.444211718438869,
+     "strict": 0.8717184752538651,
+     "n": 24,
+     "G2": 1.1221
+    }
+   },
+   "t_m2": {
+    "m2_def": {
+     "mode": "test",
+     "day0": 5,
+     "days": 10,
+     "defs": {
+      "4": {
+       "m1": "bite",
+       "g2": "talk:nell",
+       "salient": false
+      },
+      "1": {
+       "m1": "danger",
+       "g2": "sale",
+       "salient": false
+      }
+     },
+     "stripped": {}
+    },
+    "m2": {
+     "sale@1": {
+      "salient": false,
+      "m1": "danger",
+      "recruited": 0.4420789867671206,
+      "strict": 0.6812627484303148,
+      "n": 24
+     },
+     "talk:nell@4": {
+      "salient": false,
+      "m1": "bite",
+      "recruited": 0.0,
+      "strict": 0.3182059850138495,
+      "n": 24
+     }
+    },
+    "skipped": []
+   },
+   "c_m1": {
+    "bite": {
+     "recruited": 0.5109456373213813,
+     "strict": 0.8754516271285621,
+     "n": 24,
+     "G2": 2.0974
+    },
+    "danger": {
+     "recruited": 0.4754131819992035,
+     "strict": 0.8879388336653707,
+     "n": 24,
+     "G2": 1.3679
+    }
+   },
+   "c_m2": {
+    "m2_def": {
+     "mode": "control",
+     "day0": 5,
+     "days": 10,
+     "defs": {
+      "4": {
+       "m1": "bite",
+       "g2": "talk:nell",
+       "salient": false
+      },
+      "1": {
+       "m1": "danger",
+       "g2": "sale",
+       "salient": false
+      }
+     },
+     "stripped": {
+      "4": 1,
+      "1": 11
+     }
+    },
+    "m2": {
+     "sale@1": {
+      "salient": false,
+      "m1": "danger",
+      "recruited": 0.186720237176519,
+      "strict": 0.5719862328863214,
+      "n": 24
+     }
+    },
+    "skipped": [
+     {
+      "group": "talk:nell",
+      "P": 4,
+      "skipped": "core 0 cells"
+     }
+    ]
+   },
+   "lines": {
+    "U1": {
+     "sale@1": false,
+     "talk:nell@4": false
+    },
+    "U2": {
+     "bite": true,
+     "danger": false
+    },
+    "U3_all_G2_le_125": false,
+    "G2": [
+     1.8697,
+     1.1221,
+     2.0974,
+     1.3679
+    ],
+    "updated": false
+   }
+  },
+  "w1170_s119": {
+   "t_m1": {
+    "bite": {
+     "recruited": 0.5856374807987712,
+     "strict": 0.8354023989250731,
+     "n": 24,
+     "G2": 2.1355
+    },
+    "danger": {
+     "recruited": 0.4527907637505,
+     "strict": 0.8617831207436776,
+     "n": 24,
+     "G2": 1.4014
+    }
+   },
+   "t_m2": {
+    "m2_def": {
+     "mode": "test",
+     "day0": 5,
+     "days": 10,
+     "defs": {
+      "4": {
+       "m1": "bite",
+       "g2": "talk:nell",
+       "salient": false
+      },
+      "1": {
+       "m1": "danger",
+       "g2": "sale",
+       "salient": false
+      }
+     },
+     "stripped": {}
+    },
+    "m2": {
+     "sale@1": {
+      "salient": false,
+      "m1": "danger",
+      "recruited": 0.2748730270686744,
+      "strict": 0.6848681302914508,
+      "n": 24
+     },
+     "talk:nell@4": {
+      "salient": false,
+      "m1": "bite",
+      "recruited": 0.41773504273504275,
+      "strict": 0.618265265029262,
+      "n": 24
+     }
+    },
+    "skipped": []
+   },
+   "c_m1": {
+    "bite": {
+     "recruited": 0.6150766880057131,
+     "strict": 0.8143039665453511,
+     "n": 24,
+     "G2": 2.323
+    },
+    "danger": {
+     "recruited": 0.4434717607010214,
+     "strict": 0.8661588464531186,
+     "n": 24,
+     "G2": 1.0668
+    }
+   },
+   "c_m2": {
+    "m2_def": {
+     "mode": "control",
+     "day0": 5,
+     "days": 10,
+     "defs": {
+      "4": {
+       "m1": "bite",
+       "g2": "talk:nell",
+       "salient": false
+      },
+      "1": {
+       "m1": "danger",
+       "g2": "sale",
+       "salient": false
+      }
+     },
+     "stripped": {
+      "4": 1,
+      "1": 11
+     }
+    },
+    "m2": {
+     "sale@1": {
+      "salient": false,
+      "m1": "danger",
+      "recruited": 0.3415706026000143,
+      "strict": 0.5618070036270152,
+      "n": 24
+     }
+    },
+    "skipped": [
+     {
+      "group": "talk:nell",
+      "P": 4,
+      "skipped": "core 0 cells"
+     }
+    ]
+   },
+   "lines": {
+    "U1": {
+     "sale@1": false,
+     "talk:nell@4": false
+    },
+    "U2": {
+     "bite": false,
+     "danger": false
+    },
+    "U3_all_G2_le_125": false,
+    "G2": [
+     2.1355,
+     1.4014,
+     2.323,
+     1.0668
+    ],
+    "updated": false
+   }
+  },
+  "w1001_s128": {
+   "t_m1": {
+    "bite": {
+     "recruited": 0.6694480799131961,
+     "strict": 0.7683792075592176,
+     "n": 24,
+     "G2": 1.3996
+    },
+    "danger": {
+     "recruited": 0.49688133874239354,
+     "strict": 0.8409765926239068,
+     "n": 24,
+     "G2": 0.5429
+    }
+   },
+   "t_m2": {
+    "m2_def": {
+     "mode": "test",
+     "day0": 5,
+     "days": 10,
+     "defs": {
+      "4": {
+       "m1": "bite",
+       "g2": "danger",
+       "salient": true
+      },
+      "1": {
+       "m1": "danger",
+       "g2": "meal",
+       "salient": false
+      }
+     },
+     "stripped": {}
+    },
+    "m2": {
+     "meal@1": {
+      "salient": false,
+      "m1": "danger",
+      "recruited": 0.7445032500179559,
+      "strict": 0.3923608029607906,
+      "n": 24
+     },
+     "danger@4": {
+      "salient": true,
+      "m1": "bite",
+      "recruited": 0.510827664399093,
+      "strict": 0.37405711160871324,
+      "n": 24
+     }
+    },
+    "skipped": []
+   },
+   "c_m1": {
+    "bite": {
+     "recruited": 0.7103742058854117,
+     "strict": 0.7347080307363946,
+     "n": 24,
+     "G2": 1.5949
+    },
+    "danger": {
+     "recruited": 0.5254577980617534,
+     "strict": 0.8394359045377389,
+     "n": 24,
+     "G2": 0.513
+    }
+   },
+   "c_m2": {
+    "m2_def": {
+     "mode": "control",
+     "day0": 5,
+     "days": 10,
+     "defs": {
+      "4": {
+       "m1": "bite",
+       "g2": "danger",
+       "salient": true
+      },
+      "1": {
+       "m1": "danger",
+       "g2": "meal",
+       "salient": false
+      }
+     },
+     "stripped": {
+      "4": 1,
+      "1": 1
+     }
+    },
+    "m2": {},
+    "skipped": [
+     {
+      "group": "meal",
+      "P": 1,
+      "skipped": "core 0 cells"
+     },
+     {
+      "group": "danger",
+      "P": 4,
+      "skipped": "core 0 cells"
+     }
+    ]
+   },
+   "lines": {
+    "U1": {
+     "meal@1": true,
+     "danger@4": false
+    },
+    "U2": {
+     "bite": false,
+     "danger": false
+    },
+    "U3_all_G2_le_125": false,
+    "G2": [
+     1.3996,
+     0.5429,
+     1.5949,
+     0.513
+    ],
+    "updated": false
+   }
+  }
+ }
+}

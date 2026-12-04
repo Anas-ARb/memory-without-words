@@ -1,0 +1,26 @@
+16:27:11 [d45] begin: expected 45 min, hard limit 90 min (until 17:57)
+created neura-1 138.201.189.55
+16:27:54 watchdog installed: active; token MISSING
+16:27:56 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+16:29:57 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+16:29:58 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+16:30:01 [d45] server up; deadline written on the server
+a5f48f39dec0144df490a23b4c528362fb68d5fc
+manifest.json
+w1.pkl
+w9003.pkl
+1
+16:31:46 [d45] D45 running (commit a5f48f39dec0144df490a23b4c528362fb68d5fc)
+17:57:16 [d45] over the hard limit (90 min): killing the server's test processes
+17:57:17 [d45] exit code 124 after 90 min: bringing results home and the server down
+17:57:19 [d45] D45 home in /d/PP/cell-place-memory-a0/results/d45_cloud
+17:57:47 [d45] full results tree home in /d/PP/cell-place-memory-a0/results/d45_cloud/full
+17:57:50 bringing results, audits and run copies home
+17:58:11 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+17:58:12 refreshing the snapshot
+snapshot 451250501 (1 older removed)
+deleted neura-1
+17:59:20 deleted; billing stopped (snapshot kept for the next 'up')
+17:59:21 [d45] server gone; billing stopped
+17:59:21 [d45] job time 1.50 h, about 0.37 EUR at 0.2452 EUR/h

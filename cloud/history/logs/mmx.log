@@ -1,0 +1,36 @@
+15:23:50 [mmx] begin: expected 90 min, hard limit 180 min (until 18:23)
+preflight: smoke 1 passed in 103 s (11.8 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: smoke 2 passed in 96 s (11.6 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of e6f93082238fe8daaa5195876c0aac9a11328a89
+15:27:18 [mmx] preflight smokes passed from a clean export of e6f93082238fe8daaa5195876c0aac9a11328a89
+created neura-1 138.201.189.55
+15:28:03 watchdog installed: active; token present
+15:28:05 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+15:30:08 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+15:30:09 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+15:30:13 [mmx] server up; deadline written on the server
+e6f93082238fe8daaa5195876c0aac9a11328a89
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+3
+15:31:59 [mmx] MMX running (commit e6f93082238fe8daaa5195876c0aac9a11328a89)
+15:31:59 [mmx] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 23:23 (2.0 EUR)
+15:38:35 [mmx] projection after first units: finish about 16:11, about 0.24 EUR (cap 23:23; slowest unit 6.6 min)
+DONE: MMX finished
+16:15:50 [mmx] MMX home in /d/PP/cell-place-memory-a0/results/mmx12_cloud
+16:15:50 [mmx] MMX done
+16:15:50 [mmx] exit code 0 after 52 min: bringing results home and the server down
+16:17:13 [mmx] MMX home in /d/PP/cell-place-memory-a0/results/mmx12_cloud
+16:18:17 [mmx] full results tree home in /d/PP/cell-place-memory-a0/results/mmx12_cloud/full
+16:18:20 bringing results, audits and run copies home
+16:18:32 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+16:18:32 refreshing the snapshot
+snapshot 453256699 (1 older removed)
+deleted neura-1
+16:19:20 deleted; billing stopped (snapshot kept for the next 'up')
+16:19:20 [mmx] server gone; billing stopped
+16:19:20 [mmx] job time 0.87 h, about 0.21 EUR at 0.2452 EUR/h

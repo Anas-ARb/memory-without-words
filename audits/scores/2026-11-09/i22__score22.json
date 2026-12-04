@@ -1,0 +1,172 @@
+{
+ "ref 1.7 (b) s116": {
+  "recruited": 0.787,
+  "strict": 0.855,
+  "adjusted": 0.948,
+  "false_strict": 37.5,
+  "ca3_x_d50_max": 1.2,
+  "g1": [
+   0.94,
+   0.59
+  ],
+  "g2": [
+   1.82,
+   1.4
+  ],
+  "core_mean": 57.1,
+  "pass": false
+ },
+ "ref 1.7 (b) s117": {
+  "recruited": 0.831,
+  "strict": 0.897,
+  "adjusted": 0.963,
+  "false_strict": 26.0,
+  "ca3_x_d50_max": 1.31,
+  "g1": [
+   1.2,
+   0.87
+  ],
+  "g2": [
+   1.62,
+   5.13
+  ],
+  "core_mean": 56.1,
+  "pass": false
+ },
+ "a14 s116": {
+  "recruited": 0.768,
+  "strict": 0.861,
+  "adjusted": 0.942,
+  "false_strict": 29.5,
+  "ca3_x_d50_max": 1.27,
+  "g1": [
+   0.78,
+   0.45
+  ],
+  "g2": [
+   1.58,
+   2.24
+  ],
+  "core_mean": 46.4,
+  "pass": false
+ },
+ "a14 s117": {
+  "recruited": 0.743,
+  "strict": 0.895,
+  "adjusted": 0.956,
+  "false_strict": 22.5,
+  "ca3_x_d50_max": 1.14,
+  "g1": [
+   0.89,
+   0.74
+  ],
+  "g2": [
+   1.34,
+   3.03
+  ],
+  "core_mean": 47.2,
+  "pass": false
+ },
+ "a12 s116": {
+  "recruited": 0.784,
+  "strict": 0.889,
+  "adjusted": 0.964,
+  "false_strict": 19.5,
+  "ca3_x_d50_max": 1.11,
+  "g1": [
+   0.72,
+   0.53
+  ],
+  "g2": [
+   1.45,
+   1.57
+  ],
+  "core_mean": 39.7,
+  "pass": false
+ },
+ "a12 s117": {
+  "recruited": 0.745,
+  "strict": 0.9,
+  "adjusted": 0.961,
+  "false_strict": 17.75,
+  "ca3_x_d50_max": 1.17,
+  "g1": [
+   0.83,
+   0.62
+  ],
+  "g2": [
+   1.33,
+   1.39
+  ],
+  "core_mean": 40.5,
+  "pass": false
+ },
+ "b s116": {
+  "recruited": 0.764,
+  "strict": 0.909,
+  "adjusted": 0.985,
+  "false_strict": 22.75,
+  "ca3_x_d50_max": 0.98,
+  "g1": [
+   0.64,
+   0.43
+  ],
+  "g2": [
+   1.22,
+   0.95
+  ],
+  "core_mean": 57.4,
+  "pass": true
+ },
+ "b (server) s117": {
+  "recruited": 0.797,
+  "strict": 0.927,
+  "adjusted": 0.983,
+  "false_strict": 17.75,
+  "ca3_x_d50_max": 0.95,
+  "g1": [
+   0.74,
+   0.58
+  ],
+  "g2": [
+   0.96,
+   2.42
+  ],
+  "core_mean": 56.4,
+  "pass": false
+ },
+ "c s116": {
+  "recruited": 0.724,
+  "strict": 0.887,
+  "adjusted": 0.951,
+  "false_strict": 19.25,
+  "ca3_x_d50_max": 0.9,
+  "g1": [
+   0.58,
+   0.39
+  ],
+  "g2": [
+   0.92,
+   1.09
+  ],
+  "core_mean": 40.1,
+  "pass": false
+ },
+ "c s117": {
+  "recruited": 0.663,
+  "strict": 0.929,
+  "adjusted": 0.99,
+  "false_strict": 12.25,
+  "ca3_x_d50_max": 0.9,
+  "g1": [
+   0.71,
+   0.59
+  ],
+  "g2": [
+   0.96,
+   1.55
+  ],
+  "core_mean": 40.3,
+  "pass": false
+ }
+}

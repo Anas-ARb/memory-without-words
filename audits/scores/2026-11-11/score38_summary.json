@@ -1,0 +1,137 @@
+{
+ "all": {
+  "L1": {
+   "n": 18,
+   "r_B": 0.493,
+   "r_B_se": 0.023,
+   "r_B_lesion": 0.014,
+   "lesion_ratio": 0.03,
+   "r_B_other": 0.003,
+   "rB_gt_other": "18 of 18",
+   "r_own": 0.539,
+   "r_B_Q": 0.5,
+   "rB_Q_lower_pairs": "10 of 18",
+   "gain_own_spk": 20.2,
+   "gain_mis_spk": 32.6,
+   "ca3_rec_a1": 0.581
+  },
+  "g1": {
+   "n": 18,
+   "r_B": 0.541,
+   "r_B_se": 0.033,
+   "r_B_lesion": 0.076,
+   "lesion_ratio": 0.14,
+   "r_B_other": 0.009,
+   "rB_gt_other": "18 of 18",
+   "r_own": 0.553,
+   "r_B_Q": 0.527,
+   "rB_Q_lower_pairs": "9 of 18",
+   "gain_own_spk": 12.4,
+   "gain_mis_spk": 5.7,
+   "ca3_rec_a1": 0.196
+  },
+  "L1_minus_g1": {
+   "d": -0.048,
+   "se": 0.04,
+   "above_2se": false
+  },
+  "g1_quiet": false,
+  "line4_parts": {
+   "above_g1": false,
+   "lesion": true,
+   "specific": true,
+   "wrong_place_lower": false
+  },
+  "line4_pass": false
+ },
+ "w1001": {
+  "L1": {
+   "n": 10,
+   "r_B": 0.504,
+   "r_B_se": 0.036,
+   "r_B_lesion": -0.012,
+   "lesion_ratio": -0.02,
+   "r_B_other": 0.008,
+   "rB_gt_other": "10 of 10",
+   "r_own": 0.54,
+   "r_B_Q": 0.527,
+   "rB_Q_lower_pairs": "5 of 10",
+   "gain_own_spk": 25.0,
+   "gain_mis_spk": 29.0,
+   "ca3_rec_a1": 0.602
+  },
+  "g1": {
+   "n": 10,
+   "r_B": 0.536,
+   "r_B_se": 0.036,
+   "r_B_lesion": 0.068,
+   "lesion_ratio": 0.13,
+   "r_B_other": -0.009,
+   "rB_gt_other": "10 of 10",
+   "r_own": 0.558,
+   "r_B_Q": 0.494,
+   "rB_Q_lower_pairs": "5 of 10",
+   "gain_own_spk": 6.4,
+   "gain_mis_spk": 9.8,
+   "ca3_rec_a1": 0.196
+  },
+  "L1_minus_g1": {
+   "d": -0.032,
+   "se": 0.051,
+   "above_2se": false
+  },
+  "g1_quiet": false,
+  "line4_parts": {
+   "above_g1": false,
+   "lesion": true,
+   "specific": true,
+   "wrong_place_lower": false
+  },
+  "line4_pass": false
+ },
+ "w1170": {
+  "L1": {
+   "n": 8,
+   "r_B": 0.478,
+   "r_B_se": 0.027,
+   "r_B_lesion": 0.048,
+   "lesion_ratio": 0.1,
+   "r_B_other": -0.003,
+   "rB_gt_other": "8 of 8",
+   "r_own": 0.537,
+   "r_B_Q": 0.466,
+   "rB_Q_lower_pairs": "5 of 8",
+   "gain_own_spk": 14.1,
+   "gain_mis_spk": 37.0,
+   "ca3_rec_a1": 0.555
+  },
+  "g1": {
+   "n": 8,
+   "r_B": 0.547,
+   "r_B_se": 0.062,
+   "r_B_lesion": 0.086,
+   "lesion_ratio": 0.16,
+   "r_B_other": 0.031,
+   "rB_gt_other": "8 of 8",
+   "r_own": 0.546,
+   "r_B_Q": 0.567,
+   "rB_Q_lower_pairs": "4 of 8",
+   "gain_own_spk": 20.0,
+   "gain_mis_spk": 0.6,
+   "ca3_rec_a1": 0.195
+  },
+  "L1_minus_g1": {
+   "d": -0.069,
+   "se": 0.068,
+   "above_2se": false
+  },
+  "g1_quiet": false,
+  "line4_parts": {
+   "above_g1": false,
+   "lesion": true,
+   "specific": true,
+   "wrong_place_lower": true
+  },
+  "line4_pass": false
+ }
+}

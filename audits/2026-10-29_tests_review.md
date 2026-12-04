@@ -1,0 +1,32 @@
+# Review: TESTS_DECLARED.md draft 1 (2026-10-29)
+
+Reviewer: neuroscience auditor. Read only. Citations are from memory; check them before quoting them in project documents.
+
+## Verdict
+Not ready to freeze. The overall design is sound (held-out worlds, one tuning seed, failures reported, lesions declared). But four tests can pass for reasons other than the claim (5, 6, 3, 8c), two thresholds contradict biology (DG rate floor, weights at bounds), tests 1 and 5 disagree on what counts as true, and Stage C cannot run tests 5, 3 and the 4-of-5 rule as written.
+
+## Required changes (before freezing)
+1. **Plasticity during probes.** Say whether test cues change weights. If they do, the cues in test 1 rehearse everything and contaminate tests 5 and 6. Fix: snapshot weights before each probe and restore after. Rehearsal in test 5 happens only through declared re-cues.
+2. **Forgetting must not be just the decay constant.** With closed-form decay, test 5 measures the chosen time constant. Add a retroactive-interference arm: the same age, with many vs few later events at the same place, where heavier interference must give more loss (Wixted 2004). Report the curve shape (power vs exponential; Wixted and Ebbesen 1991; Murre and Dros 2015). Raise n from 6+6 to at least 30+30 per world, because with 6 items the steps are 1/6.
+3. **Recency truth vs forgetting.** Test 1 counts any pair from the last 14 days as true and asks for 0.80 hits, while test 5 asks unrehearsed pairs to lose 30% within 14 days. Score test 1 by age bins (0 to 2 days, 3 to 7, 8 to 14). The threshold applies to the 0 to 2 day bin, and hits must fall with age.
+4. **Sleep needs a dose-matched control and a check that replay is real.** 20 s of replay against about 40 s of waking input per day is a large extra dose of plasticity, so "sleep helps" could just mean "more training helps". Add a control with the same plasticity time made of awake re-presentation in random order. Replay must come from CA3 dynamics with no day log fed in, and its place sequences must match the day's route above a shuffle (Wilson and McNaughton 1994; Lee and Wilson 2002). Sleep must not raise false recall by more than 0.05. Recall per item is binary, so use McNemar's test, not Wilcoxon.
+5. **Reliability for separation.** Noise alone lowers cosine. Require that two visits to the same place overlap by at least 0.80 in CA3, and judge each pair against that. Add a graded input sweep (0.95, 0.8, 0.6, 0.4): completion at high input overlap and separation at moderate overlap is the real CA3 signature (Guzowski 2004; Leutgeb 2004, 2007; Neunuebel and Knierim 2014). Say plainly that sparse expansion in an untrained DG separates patterns without any learning (Marr; Cayco-Gajic and Silver 2019).
+6. **Interference in recall (lures).** Cue A' after an event at A (mnemonic-similarity style; Yassa and Stark 2011). Report lure false recall with a threshold (for example 0.25 or less), and repeat it in 8a: the DG lesion must raise lure errors, as in McHugh 2007, not only overlap.
+7. **Controls that must fail.** Plasticity off from day 1: tests 1, 2, 4 and 5 fail. Place labels shuffled with event frequencies kept: tests 1 and 2 at chance. Compare against an event base-rate predictor. Completion on trained places must beat completion on novel places.
+8. **One-shot learning.** The held-out new pairs are single exposures. Report them as their own class with a next-day hit threshold (for example 0.60 or more). Episodic memory is one-trial (Tse 2007; Bittner 2017 BTSP).
+9. **Lesion definitions.** 8a: keep the perforant path to CA3 and state whether the test is acute or after homeostasis. 8b: r must drop by at least 0.15 and stay at or below the half cue's input correlation (0.71), because 0.60 can come from thresholding alone. 8c is a sanity check, not a lesion proof. Replace it with event-to-CA3 plasticity off (memory lost, place code kept).
+10. **Stability thresholds.** DG granule cells fire at about 0.1 Hz and most are silent; about 2 to 4% are active (Jung and McNaughton 1993; Chawla 2005). Use active fraction for DG and CA3, apply rate limits to excitatory cells only, and set interneuron limits separately. In a sparse code, many weights sitting at 0 is healthy (Buzsaki and Mizuseki 2014). Count only weights at w_max (at most 20%).
+11. **Baseline.** 20 cues give an unstable SD. Use 100 or more cues matched to place input in rate and sparsity, or the 99th percentile.
+12. **Stage C rules.** One real run cannot give "4 of 5 worlds". Declare 5 circuit seeds on the same data plus a bootstrap over items. Chance in test 2 becomes true places / N places. Declare the place-input encoder from real features (kind, position, neighbours) now. If fewer than 4 pairs reach 0.70 or more input overlap, tests 3, 6 (lure) and 8a are "not testable", not a pass. With 20 days, the 4 held-out days cannot follow 14 days of forgetting, so test 5 in Stage C uses all days, with rehearsal only by declared cues. Declare minimum n (30 new pairs for test 6, or pool all days). Declare the visit segmentation rule (dwell threshold) and how game-off time counts.
+13. **Measurement days** for tests 3, 4 and 8 (for example the end of days 38 and 48).
+
+## Optional
+1. Scale the visit window with dwell (for example log of minutes). Equal 2 s windows separate memory strength from exposure.
+2. Use separate circuit seeds from world seeds, so world and circuit variation are not confounded.
+3. Add a "who" test (person at place) and an order or recency judgement; the world already logs them.
+4. Report drift: the same place's CA3 pattern on day d vs d+7 (Ziv 2013).
+5. Add a decaying count table as a non-spiking reference.
+6. **Cost arithmetic.** With 25 visits a day: (25 x 2 s + 20 s) x 48 days = 3,360 simulated s. Probes add about 17 s a day (24 cues x 0.5 s + 10 baseline cues x 0.5 s). At 0.25 ms per step that is about 14 M steps. Fitting 2 h (7,200 s) needs at most 0.5 ms per step for up to 6,000 cells and CA3 plasticity, which is tight in Python. Say whether the 2 h limit covers each control rerun.
+
+## What is good
+The held-out worlds are never seen during tuning, the parameter file is frozen with a hash, all worlds are reported with failures included, the power statement is given (d of about 0.53 at n = 30 is right for a paired t-test), the Stage A label is on every result, and the 0.80 to 0.50 separation target is plausible for CA3 with similar inputs.

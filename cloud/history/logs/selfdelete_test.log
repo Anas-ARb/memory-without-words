@@ -1,0 +1,5 @@
+09:18:36 watchdog installed: active; token present
+armed
+09:20:39 armed: deadline 21 min in the past; watching from the PC
+09:21:42 PASS: server deleted itself after 3 min from up
+test exit 0

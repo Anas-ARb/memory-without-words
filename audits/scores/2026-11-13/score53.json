@@ -1,0 +1,81 @@
+{
+ "measures": {
+  "L1_old": {
+   "ca3_d5": 0.3271376883404716,
+   "dg_d5": 0.22661190135379533,
+   "ca3_bin_d5": 0.03397121710526316,
+   "recruited": 0.504,
+   "strict": 0.96,
+   "false_strict": 8.25
+  },
+  "se_old": {
+   "ca3_d5": 0.3296486766320636,
+   "dg_d5": 0.2270990841966297,
+   "ca3_bin_d5": 0.036110197368421054,
+   "recruited": 0.573,
+   "strict": 0.941,
+   "false_strict": 13.25
+  },
+  "L1_dd": {
+   "ca3_d5": 1.0496394281885724,
+   "dg_d5": 0.22754633401955957,
+   "ca3_bin_d5": 0.010274671052631579,
+   "recruited": 0.027,
+   "strict": 0.799,
+   "false_strict": 37.75
+  },
+  "se_dd": {
+   "ca3_d5": 1.024163758810327,
+   "dg_d5": 0.22585317397561072,
+   "ca3_bin_d5": 0.010986019736842106,
+   "recruited": 0.042,
+   "strict": 0.792,
+   "false_strict": 39.5
+  }
+ },
+ "G2": {
+  "L1_old": {
+   "vs_IL_old": {
+    "bite": 0.993,
+    "danger": 1.039
+   }
+  },
+  "se_old": {
+   "vs_IL_old": {
+    "bite": 1.104,
+    "danger": 1.476
+   }
+  },
+  "L1_dd": {
+   "vs_IL_old": {
+    "bite": 1.846,
+    "danger": 26.465
+   },
+   "vs_IL_dd": {
+    "bite": 1.98,
+    "danger": 27.267
+   }
+  },
+  "se_dd": {
+   "vs_IL_old": {
+    "bite": 4.557,
+    "danger": 23.606
+   },
+   "vs_IL_dd": {
+    "bite": 4.886,
+    "danger": 24.322
+   }
+  }
+ },
+ "ca3_d5_over_L1_old": {
+  "L1_dd": 3.20855549696295,
+  "se_dd": 3.1306810413859103
+ },
+ "lines": {
+  "P1": false,
+  "P2": false,
+  "P3": false,
+  "P4": false
+ },
+ "all_pass": false
+}

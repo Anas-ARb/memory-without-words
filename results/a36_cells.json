@@ -1,0 +1,2076 @@
+{
+ "115": {
+  "n_plateau_cells": 50,
+  "own_mean": 66.76,
+  "elsewhere_mean": 5.325555555555554,
+  "nonplateau_ens_at_place_mean": 21.458791885378183,
+  "share_own_gt_elsewhere": 0.98,
+  "share_own_gt_nonplateau": 0.9,
+  "median_own_over_nonplateau": 3.6529974644611323,
+  "rows": [
+   {
+    "cell": 1114,
+    "g": 5,
+    "place": 8,
+    "rec": 0,
+    "own": 56.0,
+    "elsewhere": 1.2777777777777777,
+    "nonplateau_ens_at_place": 26.307692307692307,
+    "template_day": 2
+   },
+   {
+    "cell": 1791,
+    "g": 5,
+    "place": 8,
+    "rec": 0,
+    "own": 65.0,
+    "elsewhere": 0.5555555555555556,
+    "nonplateau_ens_at_place": 26.307692307692307,
+    "template_day": 2
+   },
+   {
+    "cell": 4717,
+    "g": 5,
+    "place": 8,
+    "rec": 0,
+    "own": 54.0,
+    "elsewhere": 1.2777777777777777,
+    "nonplateau_ens_at_place": 26.307692307692307,
+    "template_day": 2
+   },
+   {
+    "cell": 2694,
+    "g": 7,
+    "place": 6,
+    "rec": 1,
+    "own": 22.0,
+    "elsewhere": 6.944444444444445,
+    "nonplateau_ens_at_place": 1.1551724137931034,
+    "template_day": 3
+   },
+   {
+    "cell": 3451,
+    "g": 7,
+    "place": 6,
+    "rec": 1,
+    "own": 33.0,
+    "elsewhere": 2.4444444444444446,
+    "nonplateau_ens_at_place": 1.1551724137931034,
+    "template_day": 3
+   },
+   {
+    "cell": 5345,
+    "g": 7,
+    "place": 6,
+    "rec": 1,
+    "own": 28.0,
+    "elsewhere": 13.333333333333334,
+    "nonplateau_ens_at_place": 1.1551724137931034,
+    "template_day": 3
+   },
+   {
+    "cell": 6314,
+    "g": 7,
+    "place": 6,
+    "rec": 1,
+    "own": 22.0,
+    "elsewhere": 9.166666666666666,
+    "nonplateau_ens_at_place": 1.1551724137931034,
+    "template_day": 3
+   },
+   {
+    "cell": 6954,
+    "g": 2,
+    "place": 19,
+    "rec": 2,
+    "own": 26.0,
+    "elsewhere": 7.777777777777778,
+    "nonplateau_ens_at_place": 3.6134453781512605,
+    "template_day": 4
+   },
+   {
+    "cell": 3949,
+    "g": 0,
+    "place": 11,
+    "rec": 3,
+    "own": 28.0,
+    "elsewhere": 4.111111111111111,
+    "nonplateau_ens_at_place": 30.389830508474578,
+    "template_day": 2
+   },
+   {
+    "cell": 7090,
+    "g": 0,
+    "place": 11,
+    "rec": 3,
+    "own": 74.0,
+    "elsewhere": 0.7222222222222222,
+    "nonplateau_ens_at_place": 30.389830508474578,
+    "template_day": 2
+   },
+   {
+    "cell": 4207,
+    "g": 5,
+    "place": 8,
+    "rec": 4,
+    "own": 36.0,
+    "elsewhere": 3.0555555555555554,
+    "nonplateau_ens_at_place": 27.03361344537815,
+    "template_day": 2
+   },
+   {
+    "cell": 514,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 28.0,
+    "elsewhere": 11.5,
+    "nonplateau_ens_at_place": 3.1551724137931036,
+    "template_day": 4
+   },
+   {
+    "cell": 647,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 9.0,
+    "elsewhere": 4.0,
+    "nonplateau_ens_at_place": 3.1551724137931036,
+    "template_day": 4
+   },
+   {
+    "cell": 5537,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 53.0,
+    "elsewhere": 12.666666666666666,
+    "nonplateau_ens_at_place": 3.1551724137931036,
+    "template_day": 4
+   },
+   {
+    "cell": 6022,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 0.0,
+    "elsewhere": 3.2777777777777777,
+    "nonplateau_ens_at_place": 3.1551724137931036,
+    "template_day": 4
+   },
+   {
+    "cell": 6936,
+    "g": 2,
+    "place": 0,
+    "rec": 6,
+    "own": 108.0,
+    "elsewhere": 4.166666666666667,
+    "nonplateau_ens_at_place": 32.1764705882353,
+    "template_day": 4
+   },
+   {
+    "cell": 496,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 187.0,
+    "elsewhere": 4.666666666666667,
+    "nonplateau_ens_at_place": 51.02608695652174,
+    "template_day": 4
+   },
+   {
+    "cell": 541,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 233.0,
+    "elsewhere": 3.9444444444444446,
+    "nonplateau_ens_at_place": 51.02608695652174,
+    "template_day": 4
+   },
+   {
+    "cell": 4698,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 140.0,
+    "elsewhere": 4.277777777777778,
+    "nonplateau_ens_at_place": 51.02608695652174,
+    "template_day": 4
+   },
+   {
+    "cell": 5843,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 117.0,
+    "elsewhere": 2.5555555555555554,
+    "nonplateau_ens_at_place": 51.02608695652174,
+    "template_day": 4
+   },
+   {
+    "cell": 7861,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 238.0,
+    "elsewhere": 2.0555555555555554,
+    "nonplateau_ens_at_place": 51.02608695652174,
+    "template_day": 4
+   },
+   {
+    "cell": 4684,
+    "g": 0,
+    "place": 6,
+    "rec": 8,
+    "own": 93.0,
+    "elsewhere": 3.6666666666666665,
+    "nonplateau_ens_at_place": 22.593220338983052,
+    "template_day": 3
+   },
+   {
+    "cell": 7228,
+    "g": 0,
+    "place": 6,
+    "rec": 8,
+    "own": 28.0,
+    "elsewhere": 2.9444444444444446,
+    "nonplateau_ens_at_place": 22.593220338983052,
+    "template_day": 3
+   },
+   {
+    "cell": 813,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 64.0,
+    "elsewhere": 15.277777777777779,
+    "nonplateau_ens_at_place": 2.717948717948718,
+    "template_day": 4
+   },
+   {
+    "cell": 2749,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 28.0,
+    "elsewhere": 7.0,
+    "nonplateau_ens_at_place": 2.717948717948718,
+    "template_day": 4
+   },
+   {
+    "cell": 5756,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 6.0,
+    "elsewhere": 0.9444444444444444,
+    "nonplateau_ens_at_place": 2.717948717948718,
+    "template_day": 4
+   },
+   {
+    "cell": 650,
+    "g": 2,
+    "place": 23,
+    "rec": 10,
+    "own": 95.0,
+    "elsewhere": 6.222222222222222,
+    "nonplateau_ens_at_place": 32.66949152542373,
+    "template_day": 3
+   },
+   {
+    "cell": 5443,
+    "g": 2,
+    "place": 23,
+    "rec": 10,
+    "own": 49.0,
+    "elsewhere": 6.555555555555555,
+    "nonplateau_ens_at_place": 32.66949152542373,
+    "template_day": 3
+   },
+   {
+    "cell": 3447,
+    "g": 8,
+    "place": 9,
+    "rec": 11,
+    "own": 27.0,
+    "elsewhere": 5.0,
+    "nonplateau_ens_at_place": 2.0672268907563027,
+    "template_day": 4
+   },
+   {
+    "cell": 1989,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 96.0,
+    "elsewhere": 7.0,
+    "nonplateau_ens_at_place": 21.196581196581196,
+    "template_day": 3
+   },
+   {
+    "cell": 4874,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 85.0,
+    "elsewhere": 4.444444444444445,
+    "nonplateau_ens_at_place": 21.196581196581196,
+    "template_day": 3
+   },
+   {
+    "cell": 6387,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 76.0,
+    "elsewhere": 11.555555555555555,
+    "nonplateau_ens_at_place": 21.196581196581196,
+    "template_day": 3
+   },
+   {
+    "cell": 5843,
+    "g": 1,
+    "place": 2,
+    "rec": 13,
+    "own": 26.0,
+    "elsewhere": 7.611111111111111,
+    "nonplateau_ens_at_place": 23.26050420168067,
+    "template_day": 3
+   },
+   {
+    "cell": 282,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 45.0,
+    "elsewhere": 5.0,
+    "nonplateau_ens_at_place": 1.1367521367521367,
+    "template_day": 4
+   },
+   {
+    "cell": 2833,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 6.0,
+    "elsewhere": 2.5555555555555554,
+    "nonplateau_ens_at_place": 1.1367521367521367,
+    "template_day": 4
+   },
+   {
+    "cell": 6805,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 36.0,
+    "elsewhere": 3.9444444444444446,
+    "nonplateau_ens_at_place": 1.1367521367521367,
+    "template_day": 4
+   },
+   {
+    "cell": 4827,
+    "g": 4,
+    "place": 12,
+    "rec": 15,
+    "own": 81.0,
+    "elsewhere": 4.5,
+    "nonplateau_ens_at_place": 24.347457627118644,
+    "template_day": 3
+   },
+   {
+    "cell": 7899,
+    "g": 4,
+    "place": 12,
+    "rec": 15,
+    "own": 19.0,
+    "elsewhere": 1.3888888888888888,
+    "nonplateau_ens_at_place": 24.347457627118644,
+    "template_day": 3
+   },
+   {
+    "cell": 7544,
+    "g": 2,
+    "place": 19,
+    "rec": 16,
+    "own": 30.0,
+    "elsewhere": 11.777777777777779,
+    "nonplateau_ens_at_place": 3.5798319327731094,
+    "template_day": 4
+   },
+   {
+    "cell": 51,
+    "g": 2,
+    "place": 0,
+    "rec": 17,
+    "own": 25.0,
+    "elsewhere": 10.333333333333334,
+    "nonplateau_ens_at_place": 32.1025641025641,
+    "template_day": 4
+   },
+   {
+    "cell": 3328,
+    "g": 2,
+    "place": 0,
+    "rec": 17,
+    "own": 102.0,
+    "elsewhere": 6.555555555555555,
+    "nonplateau_ens_at_place": 32.1025641025641,
+    "template_day": 4
+   },
+   {
+    "cell": 5306,
+    "g": 2,
+    "place": 0,
+    "rec": 17,
+    "own": 54.0,
+    "elsewhere": 4.222222222222222,
+    "nonplateau_ens_at_place": 32.1025641025641,
+    "template_day": 4
+   },
+   {
+    "cell": 2542,
+    "g": 1,
+    "place": 1,
+    "rec": 18,
+    "own": 204.0,
+    "elsewhere": 1.0555555555555556,
+    "nonplateau_ens_at_place": 55.285714285714285,
+    "template_day": 4
+   },
+   {
+    "cell": 7854,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 108.0,
+    "elsewhere": 1.4444444444444444,
+    "nonplateau_ens_at_place": 29.445378151260503,
+    "template_day": 4
+   },
+   {
+    "cell": 5649,
+    "g": 3,
+    "place": 16,
+    "rec": 20,
+    "own": 38.0,
+    "elsewhere": 10.88888888888889,
+    "nonplateau_ens_at_place": 29.39830508474576,
+    "template_day": 4
+   },
+   {
+    "cell": 5883,
+    "g": 3,
+    "place": 16,
+    "rec": 20,
+    "own": 4.0,
+    "elsewhere": 0.4444444444444444,
+    "nonplateau_ens_at_place": 29.39830508474576,
+    "template_day": 4
+   },
+   {
+    "cell": 4413,
+    "g": 2,
+    "place": 14,
+    "rec": 21,
+    "own": 92.0,
+    "elsewhere": 5.888888888888889,
+    "nonplateau_ens_at_place": 24.92436974789916,
+    "template_day": 4
+   },
+   {
+    "cell": 3510,
+    "g": 6,
+    "place": 14,
+    "rec": 21,
+    "own": 85.0,
+    "elsewhere": 2.0555555555555554,
+    "nonplateau_ens_at_place": 23.333333333333332,
+    "template_day": 4
+   },
+   {
+    "cell": 4464,
+    "g": 6,
+    "place": 14,
+    "rec": 21,
+    "own": 86.0,
+    "elsewhere": 4.611111111111111,
+    "nonplateau_ens_at_place": 23.333333333333332,
+    "template_day": 4
+   },
+   {
+    "cell": 5799,
+    "g": 6,
+    "place": 14,
+    "rec": 21,
+    "own": 93.0,
+    "elsewhere": 7.611111111111111,
+    "nonplateau_ens_at_place": 23.333333333333332,
+    "template_day": 4
+   }
+  ]
+ },
+ "116": {
+  "n_plateau_cells": 57,
+  "own_mean": 59.54385964912281,
+  "elsewhere_mean": 5.154970760233918,
+  "nonplateau_ens_at_place_mean": 23.44271702119974,
+  "share_own_gt_elsewhere": 0.9473684210526315,
+  "share_own_gt_nonplateau": 0.8421052631578947,
+  "median_own_over_nonplateau": 2.4234462858357433,
+  "rows": [
+   {
+    "cell": 535,
+    "g": 5,
+    "place": 8,
+    "rec": 0,
+    "own": 119.0,
+    "elsewhere": 4.222222222222222,
+    "nonplateau_ens_at_place": 25.155172413793103,
+    "template_day": 2
+   },
+   {
+    "cell": 2095,
+    "g": 5,
+    "place": 8,
+    "rec": 0,
+    "own": 51.0,
+    "elsewhere": 0.8888888888888888,
+    "nonplateau_ens_at_place": 25.155172413793103,
+    "template_day": 2
+   },
+   {
+    "cell": 3762,
+    "g": 5,
+    "place": 8,
+    "rec": 0,
+    "own": 130.0,
+    "elsewhere": 6.5,
+    "nonplateau_ens_at_place": 25.155172413793103,
+    "template_day": 2
+   },
+   {
+    "cell": 6155,
+    "g": 5,
+    "place": 8,
+    "rec": 0,
+    "own": 72.0,
+    "elsewhere": 1.2777777777777777,
+    "nonplateau_ens_at_place": 25.155172413793103,
+    "template_day": 2
+   },
+   {
+    "cell": 6864,
+    "g": 7,
+    "place": 6,
+    "rec": 1,
+    "own": 8.0,
+    "elsewhere": 4.611111111111111,
+    "nonplateau_ens_at_place": 2.457627118644068,
+    "template_day": 3
+   },
+   {
+    "cell": 7081,
+    "g": 7,
+    "place": 6,
+    "rec": 1,
+    "own": 28.0,
+    "elsewhere": 4.333333333333333,
+    "nonplateau_ens_at_place": 2.457627118644068,
+    "template_day": 3
+   },
+   {
+    "cell": 2506,
+    "g": 2,
+    "place": 19,
+    "rec": 2,
+    "own": 10.0,
+    "elsewhere": 10.666666666666666,
+    "nonplateau_ens_at_place": 4.338983050847458,
+    "template_day": 4
+   },
+   {
+    "cell": 4754,
+    "g": 2,
+    "place": 19,
+    "rec": 2,
+    "own": 13.0,
+    "elsewhere": 9.666666666666666,
+    "nonplateau_ens_at_place": 4.338983050847458,
+    "template_day": 4
+   },
+   {
+    "cell": 448,
+    "g": 0,
+    "place": 11,
+    "rec": 3,
+    "own": 148.0,
+    "elsewhere": 2.2777777777777777,
+    "nonplateau_ens_at_place": 29.887931034482758,
+    "template_day": 2
+   },
+   {
+    "cell": 959,
+    "g": 0,
+    "place": 11,
+    "rec": 3,
+    "own": 27.0,
+    "elsewhere": 2.2777777777777777,
+    "nonplateau_ens_at_place": 29.887931034482758,
+    "template_day": 2
+   },
+   {
+    "cell": 1362,
+    "g": 0,
+    "place": 11,
+    "rec": 3,
+    "own": 74.0,
+    "elsewhere": 9.555555555555555,
+    "nonplateau_ens_at_place": 29.887931034482758,
+    "template_day": 2
+   },
+   {
+    "cell": 6826,
+    "g": 0,
+    "place": 11,
+    "rec": 3,
+    "own": 51.0,
+    "elsewhere": 3.0555555555555554,
+    "nonplateau_ens_at_place": 29.887931034482758,
+    "template_day": 2
+   },
+   {
+    "cell": 3315,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 42.0,
+    "elsewhere": 4.166666666666667,
+    "nonplateau_ens_at_place": 3.948717948717949,
+    "template_day": 4
+   },
+   {
+    "cell": 4414,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 0.0,
+    "elsewhere": 6.277777777777778,
+    "nonplateau_ens_at_place": 3.948717948717949,
+    "template_day": 4
+   },
+   {
+    "cell": 5949,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 31.0,
+    "elsewhere": 9.166666666666666,
+    "nonplateau_ens_at_place": 3.948717948717949,
+    "template_day": 4
+   },
+   {
+    "cell": 5949,
+    "g": 2,
+    "place": 0,
+    "rec": 6,
+    "own": 59.0,
+    "elsewhere": 7.611111111111111,
+    "nonplateau_ens_at_place": 36.389830508474574,
+    "template_day": 4
+   },
+   {
+    "cell": 7517,
+    "g": 2,
+    "place": 0,
+    "rec": 6,
+    "own": 78.0,
+    "elsewhere": 2.388888888888889,
+    "nonplateau_ens_at_place": 36.389830508474574,
+    "template_day": 4
+   },
+   {
+    "cell": 2352,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 196.0,
+    "elsewhere": 2.888888888888889,
+    "nonplateau_ens_at_place": 45.82051282051282,
+    "template_day": 4
+   },
+   {
+    "cell": 4780,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 103.0,
+    "elsewhere": 3.7777777777777777,
+    "nonplateau_ens_at_place": 45.82051282051282,
+    "template_day": 4
+   },
+   {
+    "cell": 5334,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 32.0,
+    "elsewhere": 2.3333333333333335,
+    "nonplateau_ens_at_place": 45.82051282051282,
+    "template_day": 4
+   },
+   {
+    "cell": 176,
+    "g": 0,
+    "place": 6,
+    "rec": 8,
+    "own": 24.0,
+    "elsewhere": 7.166666666666667,
+    "nonplateau_ens_at_place": 21.050847457627118,
+    "template_day": 3
+   },
+   {
+    "cell": 1758,
+    "g": 0,
+    "place": 6,
+    "rec": 8,
+    "own": 65.0,
+    "elsewhere": 3.388888888888889,
+    "nonplateau_ens_at_place": 21.050847457627118,
+    "template_day": 3
+   },
+   {
+    "cell": 856,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 32.0,
+    "elsewhere": 2.388888888888889,
+    "nonplateau_ens_at_place": 2.330508474576271,
+    "template_day": 4
+   },
+   {
+    "cell": 4790,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 12.0,
+    "elsewhere": 5.277777777777778,
+    "nonplateau_ens_at_place": 2.330508474576271,
+    "template_day": 4
+   },
+   {
+    "cell": 392,
+    "g": 2,
+    "place": 23,
+    "rec": 10,
+    "own": 86.0,
+    "elsewhere": 3.0555555555555554,
+    "nonplateau_ens_at_place": 33.55555555555556,
+    "template_day": 3
+   },
+   {
+    "cell": 2117,
+    "g": 2,
+    "place": 23,
+    "rec": 10,
+    "own": 79.0,
+    "elsewhere": 8.666666666666666,
+    "nonplateau_ens_at_place": 33.55555555555556,
+    "template_day": 3
+   },
+   {
+    "cell": 4256,
+    "g": 2,
+    "place": 23,
+    "rec": 10,
+    "own": 59.0,
+    "elsewhere": 3.4444444444444446,
+    "nonplateau_ens_at_place": 33.55555555555556,
+    "template_day": 3
+   },
+   {
+    "cell": 7401,
+    "g": 8,
+    "place": 9,
+    "rec": 11,
+    "own": 22.0,
+    "elsewhere": 5.333333333333333,
+    "nonplateau_ens_at_place": 2.327731092436975,
+    "template_day": 4
+   },
+   {
+    "cell": 3846,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 83.0,
+    "elsewhere": 8.833333333333334,
+    "nonplateau_ens_at_place": 22.07758620689655,
+    "template_day": 3
+   },
+   {
+    "cell": 3869,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 14.0,
+    "elsewhere": 6.555555555555555,
+    "nonplateau_ens_at_place": 22.07758620689655,
+    "template_day": 3
+   },
+   {
+    "cell": 4048,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 42.0,
+    "elsewhere": 4.166666666666667,
+    "nonplateau_ens_at_place": 22.07758620689655,
+    "template_day": 3
+   },
+   {
+    "cell": 5622,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 55.0,
+    "elsewhere": 7.444444444444445,
+    "nonplateau_ens_at_place": 22.07758620689655,
+    "template_day": 3
+   },
+   {
+    "cell": 283,
+    "g": 1,
+    "place": 2,
+    "rec": 13,
+    "own": 2.0,
+    "elsewhere": 2.5,
+    "nonplateau_ens_at_place": 21.52991452991453,
+    "template_day": 3
+   },
+   {
+    "cell": 5371,
+    "g": 1,
+    "place": 2,
+    "rec": 13,
+    "own": 90.0,
+    "elsewhere": 3.611111111111111,
+    "nonplateau_ens_at_place": 21.52991452991453,
+    "template_day": 3
+   },
+   {
+    "cell": 5654,
+    "g": 1,
+    "place": 2,
+    "rec": 13,
+    "own": 46.0,
+    "elsewhere": 5.0,
+    "nonplateau_ens_at_place": 21.52991452991453,
+    "template_day": 3
+   },
+   {
+    "cell": 765,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 57.0,
+    "elsewhere": 4.777777777777778,
+    "nonplateau_ens_at_place": 2.4152542372881354,
+    "template_day": 4
+   },
+   {
+    "cell": 6322,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 36.0,
+    "elsewhere": 3.8333333333333335,
+    "nonplateau_ens_at_place": 2.4152542372881354,
+    "template_day": 4
+   },
+   {
+    "cell": 7073,
+    "g": 2,
+    "place": 19,
+    "rec": 16,
+    "own": 115.0,
+    "elsewhere": 8.0,
+    "nonplateau_ens_at_place": 3.5294117647058822,
+    "template_day": 4
+   },
+   {
+    "cell": 3540,
+    "g": 1,
+    "place": 1,
+    "rec": 18,
+    "own": 252.0,
+    "elsewhere": 7.333333333333333,
+    "nonplateau_ens_at_place": 45.63559322033898,
+    "template_day": 4
+   },
+   {
+    "cell": 4440,
+    "g": 1,
+    "place": 1,
+    "rec": 18,
+    "own": 55.0,
+    "elsewhere": 1.2777777777777777,
+    "nonplateau_ens_at_place": 45.63559322033898,
+    "template_day": 4
+   },
+   {
+    "cell": 369,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 97.0,
+    "elsewhere": 1.4444444444444444,
+    "nonplateau_ens_at_place": 27.228070175438596,
+    "template_day": 4
+   },
+   {
+    "cell": 1954,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 66.0,
+    "elsewhere": 2.111111111111111,
+    "nonplateau_ens_at_place": 27.228070175438596,
+    "template_day": 4
+   },
+   {
+    "cell": 2205,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 9.0,
+    "elsewhere": 5.722222222222222,
+    "nonplateau_ens_at_place": 27.228070175438596,
+    "template_day": 4
+   },
+   {
+    "cell": 3643,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 53.0,
+    "elsewhere": 1.4444444444444444,
+    "nonplateau_ens_at_place": 27.228070175438596,
+    "template_day": 4
+   },
+   {
+    "cell": 6062,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 9.0,
+    "elsewhere": 1.8333333333333333,
+    "nonplateau_ens_at_place": 27.228070175438596,
+    "template_day": 4
+   },
+   {
+    "cell": 7467,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 5.0,
+    "elsewhere": 2.111111111111111,
+    "nonplateau_ens_at_place": 27.228070175438596,
+    "template_day": 4
+   },
+   {
+    "cell": 346,
+    "g": 3,
+    "place": 16,
+    "rec": 20,
+    "own": 49.0,
+    "elsewhere": 8.666666666666666,
+    "nonplateau_ens_at_place": 26.23728813559322,
+    "template_day": 4
+   },
+   {
+    "cell": 7192,
+    "g": 3,
+    "place": 16,
+    "rec": 20,
+    "own": 29.0,
+    "elsewhere": 4.0,
+    "nonplateau_ens_at_place": 26.23728813559322,
+    "template_day": 4
+   },
+   {
+    "cell": 2131,
+    "g": 2,
+    "place": 14,
+    "rec": 21,
+    "own": 12.0,
+    "elsewhere": 4.555555555555555,
+    "nonplateau_ens_at_place": 23.35042735042735,
+    "template_day": 4
+   },
+   {
+    "cell": 4050,
+    "g": 2,
+    "place": 14,
+    "rec": 21,
+    "own": 61.0,
+    "elsewhere": 8.055555555555555,
+    "nonplateau_ens_at_place": 23.35042735042735,
+    "template_day": 4
+   },
+   {
+    "cell": 7881,
+    "g": 2,
+    "place": 14,
+    "rec": 21,
+    "own": 56.0,
+    "elsewhere": 7.611111111111111,
+    "nonplateau_ens_at_place": 23.35042735042735,
+    "template_day": 4
+   },
+   {
+    "cell": 4865,
+    "g": 6,
+    "place": 14,
+    "rec": 21,
+    "own": 72.0,
+    "elsewhere": 3.2222222222222223,
+    "nonplateau_ens_at_place": 24.720338983050848,
+    "template_day": 4
+   },
+   {
+    "cell": 7266,
+    "g": 6,
+    "place": 14,
+    "rec": 21,
+    "own": 87.0,
+    "elsewhere": 1.0,
+    "nonplateau_ens_at_place": 24.720338983050848,
+    "template_day": 4
+   },
+   {
+    "cell": 1647,
+    "g": 2,
+    "place": 0,
+    "rec": 23,
+    "own": 106.0,
+    "elsewhere": 2.5,
+    "nonplateau_ens_at_place": 35.689655172413794,
+    "template_day": 4
+   },
+   {
+    "cell": 2117,
+    "g": 2,
+    "place": 0,
+    "rec": 23,
+    "own": 53.0,
+    "elsewhere": 10.11111111111111,
+    "nonplateau_ens_at_place": 35.689655172413794,
+    "template_day": 4
+   },
+   {
+    "cell": 7073,
+    "g": 2,
+    "place": 0,
+    "rec": 23,
+    "own": 76.0,
+    "elsewhere": 10.166666666666666,
+    "nonplateau_ens_at_place": 35.689655172413794,
+    "template_day": 4
+   },
+   {
+    "cell": 7170,
+    "g": 2,
+    "place": 0,
+    "rec": 23,
+    "own": 56.0,
+    "elsewhere": 19.27777777777778,
+    "nonplateau_ens_at_place": 35.689655172413794,
+    "template_day": 4
+   }
+  ]
+ },
+ "117": {
+  "n_plateau_cells": 54,
+  "own_mean": 68.83333333333333,
+  "elsewhere_mean": 4.977366255144033,
+  "nonplateau_ens_at_place_mean": 21.284604787533038,
+  "share_own_gt_elsewhere": 0.9259259259259259,
+  "share_own_gt_nonplateau": 0.8703703703703703,
+  "median_own_over_nonplateau": 2.9296054802380658,
+  "rows": [
+   {
+    "cell": 2302,
+    "g": 7,
+    "place": 6,
+    "rec": 1,
+    "own": 55.0,
+    "elsewhere": 11.944444444444445,
+    "nonplateau_ens_at_place": 1.0252100840336134,
+    "template_day": 3
+   },
+   {
+    "cell": 1239,
+    "g": 2,
+    "place": 19,
+    "rec": 2,
+    "own": 76.0,
+    "elsewhere": 4.777777777777778,
+    "nonplateau_ens_at_place": 5.837606837606837,
+    "template_day": 4
+   },
+   {
+    "cell": 2965,
+    "g": 2,
+    "place": 19,
+    "rec": 2,
+    "own": 0.0,
+    "elsewhere": 8.666666666666666,
+    "nonplateau_ens_at_place": 5.837606837606837,
+    "template_day": 4
+   },
+   {
+    "cell": 5296,
+    "g": 2,
+    "place": 19,
+    "rec": 2,
+    "own": 0.0,
+    "elsewhere": 2.4444444444444446,
+    "nonplateau_ens_at_place": 5.837606837606837,
+    "template_day": 4
+   },
+   {
+    "cell": 4012,
+    "g": 0,
+    "place": 11,
+    "rec": 3,
+    "own": 50.0,
+    "elsewhere": 1.3333333333333333,
+    "nonplateau_ens_at_place": 29.059322033898304,
+    "template_day": 2
+   },
+   {
+    "cell": 6109,
+    "g": 0,
+    "place": 11,
+    "rec": 3,
+    "own": 85.0,
+    "elsewhere": 1.2222222222222223,
+    "nonplateau_ens_at_place": 29.059322033898304,
+    "template_day": 2
+   },
+   {
+    "cell": 1070,
+    "g": 5,
+    "place": 8,
+    "rec": 4,
+    "own": 115.0,
+    "elsewhere": 7.111111111111111,
+    "nonplateau_ens_at_place": 28.361344537815125,
+    "template_day": 2
+   },
+   {
+    "cell": 1349,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 13.0,
+    "elsewhere": 10.61111111111111,
+    "nonplateau_ens_at_place": 5.330508474576271,
+    "template_day": 4
+   },
+   {
+    "cell": 3437,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 117.0,
+    "elsewhere": 8.722222222222221,
+    "nonplateau_ens_at_place": 5.330508474576271,
+    "template_day": 4
+   },
+   {
+    "cell": 968,
+    "g": 2,
+    "place": 0,
+    "rec": 6,
+    "own": 85.0,
+    "elsewhere": 5.722222222222222,
+    "nonplateau_ens_at_place": 31.35042735042735,
+    "template_day": 4
+   },
+   {
+    "cell": 6016,
+    "g": 2,
+    "place": 0,
+    "rec": 6,
+    "own": 74.0,
+    "elsewhere": 16.0,
+    "nonplateau_ens_at_place": 31.35042735042735,
+    "template_day": 4
+   },
+   {
+    "cell": 7058,
+    "g": 2,
+    "place": 0,
+    "rec": 6,
+    "own": 127.0,
+    "elsewhere": 1.6111111111111112,
+    "nonplateau_ens_at_place": 31.35042735042735,
+    "template_day": 4
+   },
+   {
+    "cell": 728,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 74.0,
+    "elsewhere": 0.2222222222222222,
+    "nonplateau_ens_at_place": 47.991379310344826,
+    "template_day": 4
+   },
+   {
+    "cell": 1802,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 45.0,
+    "elsewhere": 3.2777777777777777,
+    "nonplateau_ens_at_place": 47.991379310344826,
+    "template_day": 4
+   },
+   {
+    "cell": 2863,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 275.0,
+    "elsewhere": 2.1666666666666665,
+    "nonplateau_ens_at_place": 47.991379310344826,
+    "template_day": 4
+   },
+   {
+    "cell": 3418,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 128.0,
+    "elsewhere": 2.888888888888889,
+    "nonplateau_ens_at_place": 47.991379310344826,
+    "template_day": 4
+   },
+   {
+    "cell": 6617,
+    "g": 0,
+    "place": 6,
+    "rec": 8,
+    "own": 69.0,
+    "elsewhere": 6.944444444444445,
+    "nonplateau_ens_at_place": 23.50420168067227,
+    "template_day": 3
+   },
+   {
+    "cell": 3439,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 26.0,
+    "elsewhere": 4.166666666666667,
+    "nonplateau_ens_at_place": 2.7130434782608694,
+    "template_day": 4
+   },
+   {
+    "cell": 5680,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 31.0,
+    "elsewhere": 3.1666666666666665,
+    "nonplateau_ens_at_place": 2.7130434782608694,
+    "template_day": 4
+   },
+   {
+    "cell": 6410,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 35.0,
+    "elsewhere": 3.8333333333333335,
+    "nonplateau_ens_at_place": 2.7130434782608694,
+    "template_day": 4
+   },
+   {
+    "cell": 7688,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 126.0,
+    "elsewhere": 14.222222222222221,
+    "nonplateau_ens_at_place": 2.7130434782608694,
+    "template_day": 4
+   },
+   {
+    "cell": 7802,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 99.0,
+    "elsewhere": 9.38888888888889,
+    "nonplateau_ens_at_place": 2.7130434782608694,
+    "template_day": 4
+   },
+   {
+    "cell": 7170,
+    "g": 2,
+    "place": 23,
+    "rec": 10,
+    "own": 44.0,
+    "elsewhere": 7.388888888888889,
+    "nonplateau_ens_at_place": 30.873949579831933,
+    "template_day": 3
+   },
+   {
+    "cell": 1097,
+    "g": 8,
+    "place": 9,
+    "rec": 11,
+    "own": 7.0,
+    "elsewhere": 5.666666666666667,
+    "nonplateau_ens_at_place": 1.4741379310344827,
+    "template_day": 4
+   },
+   {
+    "cell": 2410,
+    "g": 8,
+    "place": 9,
+    "rec": 11,
+    "own": 0.0,
+    "elsewhere": 1.7777777777777777,
+    "nonplateau_ens_at_place": 1.4741379310344827,
+    "template_day": 4
+   },
+   {
+    "cell": 5960,
+    "g": 8,
+    "place": 9,
+    "rec": 11,
+    "own": 106.0,
+    "elsewhere": 1.3333333333333333,
+    "nonplateau_ens_at_place": 1.4741379310344827,
+    "template_day": 4
+   },
+   {
+    "cell": 6644,
+    "g": 8,
+    "place": 9,
+    "rec": 11,
+    "own": 12.0,
+    "elsewhere": 3.7777777777777777,
+    "nonplateau_ens_at_place": 1.4741379310344827,
+    "template_day": 4
+   },
+   {
+    "cell": 279,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 7.0,
+    "elsewhere": 10.0,
+    "nonplateau_ens_at_place": 22.683760683760685,
+    "template_day": 3
+   },
+   {
+    "cell": 7322,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 44.0,
+    "elsewhere": 5.444444444444445,
+    "nonplateau_ens_at_place": 22.683760683760685,
+    "template_day": 3
+   },
+   {
+    "cell": 7636,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 81.0,
+    "elsewhere": 9.722222222222221,
+    "nonplateau_ens_at_place": 22.683760683760685,
+    "template_day": 3
+   },
+   {
+    "cell": 257,
+    "g": 1,
+    "place": 2,
+    "rec": 13,
+    "own": 47.0,
+    "elsewhere": 1.8333333333333333,
+    "nonplateau_ens_at_place": 22.983050847457626,
+    "template_day": 3
+   },
+   {
+    "cell": 7233,
+    "g": 1,
+    "place": 2,
+    "rec": 13,
+    "own": 52.0,
+    "elsewhere": 7.833333333333333,
+    "nonplateau_ens_at_place": 22.983050847457626,
+    "template_day": 3
+   },
+   {
+    "cell": 6198,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 8.0,
+    "elsewhere": 1.9444444444444444,
+    "nonplateau_ens_at_place": 1.9406779661016949,
+    "template_day": 4
+   },
+   {
+    "cell": 7419,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 33.0,
+    "elsewhere": 3.388888888888889,
+    "nonplateau_ens_at_place": 1.9406779661016949,
+    "template_day": 4
+   },
+   {
+    "cell": 638,
+    "g": 4,
+    "place": 12,
+    "rec": 15,
+    "own": 14.0,
+    "elsewhere": 2.2222222222222223,
+    "nonplateau_ens_at_place": 25.033898305084747,
+    "template_day": 3
+   },
+   {
+    "cell": 5001,
+    "g": 4,
+    "place": 12,
+    "rec": 15,
+    "own": 82.0,
+    "elsewhere": 2.2222222222222223,
+    "nonplateau_ens_at_place": 25.033898305084747,
+    "template_day": 3
+   },
+   {
+    "cell": 1086,
+    "g": 2,
+    "place": 19,
+    "rec": 16,
+    "own": 100.0,
+    "elsewhere": 6.333333333333333,
+    "nonplateau_ens_at_place": 4.754237288135593,
+    "template_day": 4
+   },
+   {
+    "cell": 5327,
+    "g": 2,
+    "place": 19,
+    "rec": 16,
+    "own": 98.0,
+    "elsewhere": 3.888888888888889,
+    "nonplateau_ens_at_place": 4.754237288135593,
+    "template_day": 4
+   },
+   {
+    "cell": 6892,
+    "g": 2,
+    "place": 0,
+    "rec": 17,
+    "own": 51.0,
+    "elsewhere": 6.111111111111111,
+    "nonplateau_ens_at_place": 32.79831932773109,
+    "template_day": 4
+   },
+   {
+    "cell": 3554,
+    "g": 1,
+    "place": 1,
+    "rec": 18,
+    "own": 232.0,
+    "elsewhere": 6.166666666666667,
+    "nonplateau_ens_at_place": 49.389830508474574,
+    "template_day": 4
+   },
+   {
+    "cell": 4232,
+    "g": 1,
+    "place": 1,
+    "rec": 18,
+    "own": 29.0,
+    "elsewhere": 2.9444444444444446,
+    "nonplateau_ens_at_place": 49.389830508474574,
+    "template_day": 4
+   },
+   {
+    "cell": 433,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 86.0,
+    "elsewhere": 3.1666666666666665,
+    "nonplateau_ens_at_place": 27.646551724137932,
+    "template_day": 4
+   },
+   {
+    "cell": 3535,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 33.0,
+    "elsewhere": 1.3888888888888888,
+    "nonplateau_ens_at_place": 27.646551724137932,
+    "template_day": 4
+   },
+   {
+    "cell": 4401,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 53.0,
+    "elsewhere": 1.5,
+    "nonplateau_ens_at_place": 27.646551724137932,
+    "template_day": 4
+   },
+   {
+    "cell": 4589,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 116.0,
+    "elsewhere": 3.2777777777777777,
+    "nonplateau_ens_at_place": 27.646551724137932,
+    "template_day": 4
+   },
+   {
+    "cell": 452,
+    "g": 3,
+    "place": 16,
+    "rec": 20,
+    "own": 62.0,
+    "elsewhere": 3.2777777777777777,
+    "nonplateau_ens_at_place": 28.43220338983051,
+    "template_day": 4
+   },
+   {
+    "cell": 2726,
+    "g": 3,
+    "place": 16,
+    "rec": 20,
+    "own": 154.0,
+    "elsewhere": 14.11111111111111,
+    "nonplateau_ens_at_place": 28.43220338983051,
+    "template_day": 4
+   },
+   {
+    "cell": 1184,
+    "g": 2,
+    "place": 14,
+    "rec": 21,
+    "own": 58.0,
+    "elsewhere": 2.611111111111111,
+    "nonplateau_ens_at_place": 25.142857142857142,
+    "template_day": 4
+   },
+   {
+    "cell": 1271,
+    "g": 6,
+    "place": 14,
+    "rec": 21,
+    "own": 34.0,
+    "elsewhere": 1.0,
+    "nonplateau_ens_at_place": 24.093220338983052,
+    "template_day": 4
+   },
+   {
+    "cell": 6187,
+    "g": 6,
+    "place": 14,
+    "rec": 21,
+    "own": 48.0,
+    "elsewhere": 2.888888888888889,
+    "nonplateau_ens_at_place": 24.093220338983052,
+    "template_day": 4
+   },
+   {
+    "cell": 1242,
+    "g": 7,
+    "place": 9,
+    "rec": 22,
+    "own": 117.0,
+    "elsewhere": 1.2777777777777777,
+    "nonplateau_ens_at_place": 29.194915254237287,
+    "template_day": 4
+   },
+   {
+    "cell": 5918,
+    "g": 7,
+    "place": 9,
+    "rec": 22,
+    "own": 121.0,
+    "elsewhere": 0.2222222222222222,
+    "nonplateau_ens_at_place": 29.194915254237287,
+    "template_day": 4
+   },
+   {
+    "cell": 1347,
+    "g": 2,
+    "place": 0,
+    "rec": 23,
+    "own": 33.0,
+    "elsewhere": 8.666666666666666,
+    "nonplateau_ens_at_place": 32.80508474576271,
+    "template_day": 4
+   },
+   {
+    "cell": 5686,
+    "g": 2,
+    "place": 0,
+    "rec": 23,
+    "own": 50.0,
+    "elsewhere": 4.944444444444445,
+    "nonplateau_ens_at_place": 32.80508474576271,
+    "template_day": 4
+   }
+  ]
+ },
+ "118": {
+  "n_plateau_cells": 42,
+  "own_mean": 72.9047619047619,
+  "elsewhere_mean": 5.007936507936508,
+  "nonplateau_ens_at_place_mean": 25.1612497140582,
+  "share_own_gt_elsewhere": 0.9523809523809523,
+  "share_own_gt_nonplateau": 0.8333333333333334,
+  "median_own_over_nonplateau": 2.7471701146613032,
+  "rows": [
+   {
+    "cell": 5026,
+    "g": 5,
+    "place": 8,
+    "rec": 0,
+    "own": 115.0,
+    "elsewhere": 1.7777777777777777,
+    "nonplateau_ens_at_place": 30.71186440677966,
+    "template_day": 2
+   },
+   {
+    "cell": 6985,
+    "g": 5,
+    "place": 8,
+    "rec": 0,
+    "own": 46.0,
+    "elsewhere": 0.8888888888888888,
+    "nonplateau_ens_at_place": 30.71186440677966,
+    "template_day": 2
+   },
+   {
+    "cell": 4938,
+    "g": 7,
+    "place": 6,
+    "rec": 1,
+    "own": 38.0,
+    "elsewhere": 10.222222222222221,
+    "nonplateau_ens_at_place": 2.6050420168067228,
+    "template_day": 3
+   },
+   {
+    "cell": 4804,
+    "g": 2,
+    "place": 19,
+    "rec": 2,
+    "own": 25.0,
+    "elsewhere": 13.777777777777779,
+    "nonplateau_ens_at_place": 4.016949152542373,
+    "template_day": 4
+   },
+   {
+    "cell": 7930,
+    "g": 2,
+    "place": 19,
+    "rec": 2,
+    "own": 9.0,
+    "elsewhere": 11.944444444444445,
+    "nonplateau_ens_at_place": 4.016949152542373,
+    "template_day": 4
+   },
+   {
+    "cell": 7907,
+    "g": 2,
+    "place": 19,
+    "rec": 5,
+    "own": 50.0,
+    "elsewhere": 2.7222222222222223,
+    "nonplateau_ens_at_place": 3.8487394957983194,
+    "template_day": 4
+   },
+   {
+    "cell": 3138,
+    "g": 2,
+    "place": 0,
+    "rec": 6,
+    "own": 116.0,
+    "elsewhere": 7.277777777777778,
+    "nonplateau_ens_at_place": 32.601694915254235,
+    "template_day": 4
+   },
+   {
+    "cell": 5231,
+    "g": 2,
+    "place": 0,
+    "rec": 6,
+    "own": 28.0,
+    "elsewhere": 3.7777777777777777,
+    "nonplateau_ens_at_place": 32.601694915254235,
+    "template_day": 4
+   },
+   {
+    "cell": 979,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 76.0,
+    "elsewhere": 3.611111111111111,
+    "nonplateau_ens_at_place": 52.95652173913044,
+    "template_day": 4
+   },
+   {
+    "cell": 1766,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 339.0,
+    "elsewhere": 7.555555555555555,
+    "nonplateau_ens_at_place": 52.95652173913044,
+    "template_day": 4
+   },
+   {
+    "cell": 4564,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 256.0,
+    "elsewhere": 3.4444444444444446,
+    "nonplateau_ens_at_place": 52.95652173913044,
+    "template_day": 4
+   },
+   {
+    "cell": 6478,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 192.0,
+    "elsewhere": 9.88888888888889,
+    "nonplateau_ens_at_place": 52.95652173913044,
+    "template_day": 4
+   },
+   {
+    "cell": 6842,
+    "g": 1,
+    "place": 1,
+    "rec": 7,
+    "own": 139.0,
+    "elsewhere": 2.2222222222222223,
+    "nonplateau_ens_at_place": 52.95652173913044,
+    "template_day": 4
+   },
+   {
+    "cell": 730,
+    "g": 0,
+    "place": 6,
+    "rec": 8,
+    "own": 41.0,
+    "elsewhere": 3.0,
+    "nonplateau_ens_at_place": 22.413793103448278,
+    "template_day": 3
+   },
+   {
+    "cell": 5897,
+    "g": 0,
+    "place": 6,
+    "rec": 8,
+    "own": 76.0,
+    "elsewhere": 1.7777777777777777,
+    "nonplateau_ens_at_place": 22.413793103448278,
+    "template_day": 3
+   },
+   {
+    "cell": 6924,
+    "g": 0,
+    "place": 6,
+    "rec": 8,
+    "own": 6.0,
+    "elsewhere": 3.8333333333333335,
+    "nonplateau_ens_at_place": 22.413793103448278,
+    "template_day": 3
+   },
+   {
+    "cell": 7685,
+    "g": 0,
+    "place": 6,
+    "rec": 8,
+    "own": 30.0,
+    "elsewhere": 3.111111111111111,
+    "nonplateau_ens_at_place": 22.413793103448278,
+    "template_day": 3
+   },
+   {
+    "cell": 1643,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 107.0,
+    "elsewhere": 10.555555555555555,
+    "nonplateau_ens_at_place": 1.7758620689655173,
+    "template_day": 4
+   },
+   {
+    "cell": 3870,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 18.0,
+    "elsewhere": 3.0555555555555554,
+    "nonplateau_ens_at_place": 1.7758620689655173,
+    "template_day": 4
+   },
+   {
+    "cell": 4938,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 35.0,
+    "elsewhere": 10.38888888888889,
+    "nonplateau_ens_at_place": 1.7758620689655173,
+    "template_day": 4
+   },
+   {
+    "cell": 6694,
+    "g": 7,
+    "place": 18,
+    "rec": 9,
+    "own": 26.0,
+    "elsewhere": 12.833333333333334,
+    "nonplateau_ens_at_place": 1.7758620689655173,
+    "template_day": 4
+   },
+   {
+    "cell": 1493,
+    "g": 2,
+    "place": 23,
+    "rec": 10,
+    "own": 117.0,
+    "elsewhere": 6.666666666666667,
+    "nonplateau_ens_at_place": 29.88235294117647,
+    "template_day": 3
+   },
+   {
+    "cell": 1893,
+    "g": 8,
+    "place": 9,
+    "rec": 11,
+    "own": 0.0,
+    "elsewhere": 1.1666666666666667,
+    "nonplateau_ens_at_place": 2.092436974789916,
+    "template_day": 4
+   },
+   {
+    "cell": 6877,
+    "g": 2,
+    "place": 21,
+    "rec": 12,
+    "own": 45.0,
+    "elsewhere": 10.277777777777779,
+    "nonplateau_ens_at_place": 27.932773109243698,
+    "template_day": 3
+   },
+   {
+    "cell": 1294,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 51.0,
+    "elsewhere": 7.055555555555555,
+    "nonplateau_ens_at_place": 2.0,
+    "template_day": 4
+   },
+   {
+    "cell": 2040,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 11.0,
+    "elsewhere": 0.3333333333333333,
+    "nonplateau_ens_at_place": 2.0,
+    "template_day": 4
+   },
+   {
+    "cell": 2646,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 82.0,
+    "elsewhere": 2.8333333333333335,
+    "nonplateau_ens_at_place": 2.0,
+    "template_day": 4
+   },
+   {
+    "cell": 3841,
+    "g": 3,
+    "place": 4,
+    "rec": 14,
+    "own": 42.0,
+    "elsewhere": 7.388888888888889,
+    "nonplateau_ens_at_place": 2.0,
+    "template_day": 4
+   },
+   {
+    "cell": 6633,
+    "g": 4,
+    "place": 12,
+    "rec": 15,
+    "own": 72.0,
+    "elsewhere": 4.111111111111111,
+    "nonplateau_ens_at_place": 24.907563025210084,
+    "template_day": 3
+   },
+   {
+    "cell": 7849,
+    "g": 2,
+    "place": 0,
+    "rec": 17,
+    "own": 31.0,
+    "elsewhere": 3.9444444444444446,
+    "nonplateau_ens_at_place": 33.27731092436975,
+    "template_day": 4
+   },
+   {
+    "cell": 3241,
+    "g": 1,
+    "place": 1,
+    "rec": 18,
+    "own": 123.0,
+    "elsewhere": 2.611111111111111,
+    "nonplateau_ens_at_place": 57.034188034188034,
+    "template_day": 4
+   },
+   {
+    "cell": 6278,
+    "g": 1,
+    "place": 1,
+    "rec": 18,
+    "own": 221.0,
+    "elsewhere": 5.277777777777778,
+    "nonplateau_ens_at_place": 57.034188034188034,
+    "template_day": 4
+   },
+   {
+    "cell": 6810,
+    "g": 1,
+    "place": 1,
+    "rec": 18,
+    "own": 75.0,
+    "elsewhere": 1.1111111111111112,
+    "nonplateau_ens_at_place": 57.034188034188034,
+    "template_day": 4
+   },
+   {
+    "cell": 2535,
+    "g": 8,
+    "place": 4,
+    "rec": 19,
+    "own": 79.0,
+    "elsewhere": 1.2222222222222223,
+    "nonplateau_ens_at_place": 28.647058823529413,
+    "template_day": 4
+   },
+   {
+    "cell": 83,
+    "g": 3,
+    "place": 16,
+    "rec": 20,
+    "own": 4.0,
+    "elsewhere": 1.5,
+    "nonplateau_ens_at_place": 28.854700854700855,
+    "template_day": 4
+   },
+   {
+    "cell": 2961,
+    "g": 3,
+    "place": 16,
+    "rec": 20,
+    "own": 50.0,
+    "elsewhere": 4.722222222222222,
+    "nonplateau_ens_at_place": 28.854700854700855,
+    "template_day": 4
+   },
+   {
+    "cell": 7663,
+    "g": 3,
+    "place": 16,
+    "rec": 20,
+    "own": 79.0,
+    "elsewhere": 5.444444444444445,
+    "nonplateau_ens_at_place": 28.854700854700855,
+    "template_day": 4
+   },
+   {
+    "cell": 142,
+    "g": 2,
+    "place": 14,
+    "rec": 21,
+    "own": 71.0,
+    "elsewhere": 9.722222222222221,
+    "nonplateau_ens_at_place": 26.0,
+    "template_day": 4
+   },
+   {
+    "cell": 3548,
+    "g": 2,
+    "place": 14,
+    "rec": 21,
+    "own": 54.0,
+    "elsewhere": 3.1666666666666665,
+    "nonplateau_ens_at_place": 26.0,
+    "template_day": 4
+   },
+   {
+    "cell": 3656,
+    "g": 6,
+    "place": 14,
+    "rec": 21,
+    "own": 4.0,
+    "elsewhere": 1.2777777777777777,
+    "nonplateau_ens_at_place": 26.76271186440678,
+    "template_day": 4
+   },
+   {
+    "cell": 6384,
+    "g": 6,
+    "place": 14,
+    "rec": 21,
+    "own": 14.0,
+    "elsewhere": 1.5,
+    "nonplateau_ens_at_place": 26.76271186440678,
+    "template_day": 4
+   },
+   {
+    "cell": 3936,
+    "g": 7,
+    "place": 9,
+    "rec": 22,
+    "own": 69.0,
+    "elsewhere": 1.3333333333333333,
+    "nonplateau_ens_at_place": 36.18487394957983,
+    "template_day": 4
+   }
+  ]
+ }
+}

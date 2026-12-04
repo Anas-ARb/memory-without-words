@@ -1,0 +1,36 @@
+11:15:51 [mg12] begin: expected 60 min, hard limit 120 min (until 13:15)
+preflight: smoke 1 passed in 103 s (10.4 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --noise zig --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --member-gate
+preflight: smoke 2 passed in 93 s (9.5 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --noise zig --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --member-gate
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of c5ed89e5bfa6c45a152143ed08d5a05899c75945
+11:19:16 [mg12] preflight smokes passed from a clean export of c5ed89e5bfa6c45a152143ed08d5a05899c75945
+created neura-1 138.201.189.55
+11:20:02 watchdog installed: active; token present
+11:20:04 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+11:22:00 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+11:22:00 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+11:22:03 [mg12] server up; deadline written on the server
+c5ed89e5bfa6c45a152143ed08d5a05899c75945
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+3
+11:23:50 [mg12] MG12 running (commit c5ed89e5bfa6c45a152143ed08d5a05899c75945)
+11:23:50 [mg12] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 19:15 (2.0 EUR)
+11:27:10 [mg12] projection after first units: finish about 11:42, about 0.15 EUR (cap 19:15; slowest unit 3.0 min)
+FAILED: 26 of 32 result files
+11:50:04 [mg12] MG12 home in /d/PP/cell-place-memory-a0/results/mg1212_cloud
+11:50:04 [mg12] MG12 done
+11:50:04 [mg12] exit code 0 after 34 min: bringing results home and the server down
+11:52:00 [mg12] MG12 home in /d/PP/cell-place-memory-a0/results/mg1212_cloud
+11:53:25 [mg12] full results tree home in /d/PP/cell-place-memory-a0/results/mg1212_cloud/full
+11:53:28 bringing results, audits and run copies home
+11:53:45 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+11:53:45 refreshing the snapshot
+snapshot 453187901 (1 older removed)
+deleted neura-1
+11:54:33 deleted; billing stopped (snapshot kept for the next 'up')
+11:54:33 [mg12] server gone; billing stopped
+11:54:33 [mg12] job time 0.57 h, about 0.14 EUR at 0.2452 EUR/h

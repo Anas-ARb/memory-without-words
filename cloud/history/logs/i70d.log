@@ -1,0 +1,56 @@
+09:30:38 [i70d] begin: expected 100 min, hard limit 200 min (until 12:50)
+created neura-1 159.69.125.19
+09:32:04 watchdog installed: active; token present
+09:32:06 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+09:34:14 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+09:34:15 neura-1 ready at 159.69.125.19 (about 0.25 EUR an hour until 'down')
+09:34:18 [i70d] server up; deadline written on the server
+0a0829531fd2664793472f3a99c3051bfccb5916
+manifest.json
+w1001.pkl
+w1170.pkl
+16
+0
+09:35:41 [i70d] script did not start
+09:35:42 [i70d] exit code 4 after 5 min: bringing results home and the server down
+09:35:45 [i70d] pulled i70d home into /d/PP/cell-place-memory-a0/results/i70d_cloud/results (try 1)
+09:35:48 [i70d] full results tree home in /d/PP/cell-place-memory-a0/results/i70d_cloud/full
+09:35:50 bringing results, audits and run copies home
+09:36:02 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+09:36:02 refreshing the snapshot
+snapshot 459871085 (1 older removed)
+deleted neura-1
+09:38:30 deleted; billing stopped (snapshot kept for the next 'up')
+09:38:30 [i70d] server gone; billing stopped
+09:38:30 [i70d] job time 0.08 h, about 0.02 EUR at 0.2452 EUR/h
+09:49:19 [i70d] begin: expected 100 min, hard limit 200 min (until 13:09)
+created neura-1 159.69.125.19
+09:50:41 watchdog installed: active; token present
+09:50:43 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+09:53:14 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+09:53:14 neura-1 ready at 159.69.125.19 (about 0.25 EUR an hour until 'down')
+09:53:18 [i70d] server up; deadline written on the server
+0f6938a0811c60e573d9087357646edcc92273c4
+manifest.json
+w1001.pkl
+w1170.pkl
+16
+1
+09:54:41 [i70d] i70d running (commit 0f6938a0811c60e573d9087357646edcc92273c4)
+09:54:41 [i70d] progress-aware limit on: units 4 per job, stall floor 10 min, money cap 11:36 (0.48 EUR)
+10:05:50 [i70d] projection after first units: finish about 10:42, about 0.26 EUR (cap 11:36; slowest unit 9.7 min)
+DONE: Item 70D finished (4 jobs)
+11:02:36 [i70d] pulled i70d home into /d/PP/cell-place-memory-a0/results/i70d_cloud/results (try 1)
+11:02:36 [i70d] i70d done
+11:02:36 [i70d] exit code 0 after 73 min: bringing results home and the server down
+11:02:36 [i70d] results already home; duplicate copies skipped
+11:02:39 bringing results, audits and run copies home
+11:02:54 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+11:02:54 refreshing the snapshot
+snapshot 459903097 (1 older removed)
+deleted neura-1
+11:05:00 deleted; billing stopped (snapshot kept for the next 'up')
+11:05:00 [i70d] server gone; billing stopped
+11:05:00 [i70d] job time 1.22 h, about 0.30 EUR at 0.2452 EUR/h

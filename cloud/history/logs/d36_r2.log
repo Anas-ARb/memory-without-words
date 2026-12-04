@@ -1,0 +1,26 @@
+16:21:43 [d36_r2] begin: expected 30 min, hard limit 60 min (until 17:21)
+created neura-1 2.31.43.212
+16:22:26 watchdog installed: active; token MISSING
+16:22:28 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+16:24:28 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+16:24:28 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+16:24:32 [d36_r2] server up; deadline written on the server
+3f8a481f4e3db1f2c03572f9423ef7fbf5ac6dc7
+1
+16:26:11 [d36_r2] D36 R2 running (commit 3f8a481f4e3db1f2c03572f9423ef7fbf5ac6dc7)
+17:12:05 [d36_r2] begin: expected 30 min, hard limit 60 min (until 18:12)
+17:12:07 [d36_r2] resumed waiter: server deadline moved to 18:12
+DONE: R2 ten seeds finished (evaluate exit 0)
+17:23:46 [d36_r2] R2 home in /d/PP/cell-place-memory-a0/results/d36_r2_cloud
+17:23:46 [d36_r2] D36 R2 done
+17:23:46 [d36_r2] exit code 0 after 11 min: bringing results home and the server down
+17:24:04 [d36_r2] R2 home in /d/PP/cell-place-memory-a0/results/d36_r2_cloud
+17:24:07 bringing results, audits and run copies home
+17:24:37 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+17:24:37 refreshing the snapshot
+snapshot 450809807 (1 older removed)
+deleted neura-1
+17:26:18 deleted; billing stopped (snapshot kept for the next 'up')
+17:26:19 [d36_r2] server gone; billing stopped
+17:26:19 [d36_r2] job time 0.18 h, about 0.04 EUR at 0.2452 EUR/h

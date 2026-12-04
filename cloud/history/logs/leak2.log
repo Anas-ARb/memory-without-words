@@ -1,0 +1,36 @@
+11:33:02 [leak2] begin: expected 100 min, hard limit 200 min (until 14:53)
+preflight: smoke 1 passed in 93 s (4.8 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d50 --gate-leak 0 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: smoke 2 passed in 87 s (5.2 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d50 --gate-leak 0.25 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of 3da44f87fb1caa0f31a03e5394b965eb0c551999
+11:36:11 [leak2] preflight smokes passed from a clean export of 3da44f87fb1caa0f31a03e5394b965eb0c551999
+created neura-1 138.201.189.55
+11:37:01 watchdog installed: active; token present
+11:37:03 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+11:38:55 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+11:38:56 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+11:38:59 [leak2] server up; deadline written on the server
+3da44f87fb1caa0f31a03e5394b965eb0c551999
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+11:40:46 [leak2] LEAK2 running (commit 3da44f87fb1caa0f31a03e5394b965eb0c551999)
+11:40:46 [leak2] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 19:32 (2.0 EUR)
+11:48:27 [leak2] projection after first units: finish about 12:22, about 0.24 EUR (cap 19:32; slowest unit 6.8 min)
+DONE: LEAK2 finished
+12:20:04 [leak2] LEAK2 home in /d/PP/cell-place-memory-a0/results/leak2_cloud
+12:20:04 [leak2] LEAK2 done
+12:20:04 [leak2] exit code 0 after 47 min: bringing results home and the server down
+12:20:10 [leak2] LEAK2 home in /d/PP/cell-place-memory-a0/results/leak2_cloud
+12:20:16 [leak2] full results tree home in /d/PP/cell-place-memory-a0/results/leak2_cloud/full
+12:20:19 bringing results, audits and run copies home
+12:20:36 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+12:20:36 refreshing the snapshot
+snapshot 453601712 (2 older removed)
+deleted neura-1
+12:21:40 deleted; billing stopped (snapshot kept for the next 'up')
+12:21:41 [leak2] server gone; billing stopped
+12:21:41 [leak2] job time 0.78 h, about 0.19 EUR at 0.2452 EUR/h

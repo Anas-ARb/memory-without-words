@@ -1,0 +1,41 @@
+12:50:55 [dg42] begin: expected 120 min, hard limit 240 min (until 16:50)
+12:50:55 [dg42] PC under 4 GB free (owner rule 08:31): the smoke runs on the server from the same clean export (a0/i42a_cloud.sh)
+created neura-1 138.201.189.55
+12:51:50 watchdog installed: active; token present
+12:51:52 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+12:54:07 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+12:54:07 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+12:54:11 [dg42] server up; deadline written on the server
+f47ee5139e884cc9b43d549ac72af3db90cabe5b
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+L1_119
+L1_125
+L1_126
+L1_127
+L1_128
+L1w_116
+L1w_117
+L1w_119
+L1w_120
+1
+12:55:57 [dg42] dg42 running (commit f47ee5139e884cc9b43d549ac72af3db90cabe5b)
+12:55:57 [dg42] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 20:50 (2.0 EUR)
+DONE: Item 42a finished
+14:03:40 [dg42] pulled dg42 home into /d/PP/cell-place-memory-a0/results/dg42_cloud/results (try 1)
+14:03:40 [dg42] dg42 done
+14:03:40 [dg42] exit code 0 after 72 min: bringing results home and the server down
+14:03:40 [dg42] results already home; duplicate copies skipped
+14:03:43 bringing results, audits and run copies home
+14:04:00 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+14:04:00 refreshing the snapshot
+snapshot 454907976 (1 older removed)
+deleted neura-1
+14:05:45 deleted; billing stopped (snapshot kept for the next 'up')
+14:05:46 [dg42] server gone; billing stopped
+14:05:46 [dg42] job time 1.20 h, about 0.29 EUR at 0.2452 EUR/h

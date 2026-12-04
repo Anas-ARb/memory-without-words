@@ -1,0 +1,96 @@
+19:50:54 [c2se_47b] begin: expected 80 min, hard limit 160 min (until 22:30)
+created neura-1 138.201.189.55
+ted 80 min, hard limit 160 min (until 22:31)
+19:51:40 neura-1 is already up at 138.201.189.55
+19:54:30 watchdog installed: active; token present
+19:54:30 watchdog installed: active; token present
+19:54:35 sending code, live brains and kept slots
+19:54:35 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+19:56:48 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+19:56:48 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+19:56:49 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+19:56:49 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+19:56:52 [c2se_47b] server up; deadline written on the server
+19:56:53 [c2se_47b] server up; deadline written on the server
+f3971771a7fadb5308a6407a59adc5b41e5529e6
+manifest.json
+w1001.pkl
+w1170.pkl
+f3971771a7fadb5308a6407a59adc5b41e5529e6
+manifest.json
+w1001.pkl
+w1170.pkl
+2
+19:58:18 [c2se_47b] c2se_47b running (commit f3971771a7fadb5308a6407a59adc5b41e5529e6)
+19:58:18 [c2se_47b] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 21:19 (0.40 EUR)
+2
+19:58:18 [c2se_47b] c2se_47b running (commit f3971771a7fadb5308a6407a59adc5b41e5529e6)
+19:58:18 [c2se_47b] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 21:18 (0.40 EUR)
+21:03:08 [c2se_47b] projection after first units: finish about 01:35, about 1.45 EUR (cap 21:18; slowest unit 54.4 min)
+21:19:00 [c2se_47b] money cap reached (21:18): stopping; results so far come home
+21:19:02 [c2se_47b] exit code 126 after 88 min: bringing results home and the server down
+21:19:08 [c2se_47b] pulled c2se_47b home into /d/PP/cell-place-memory-a0/results/c2se_47b_cloud/results (try 1)
+21:19:12 [c2se_47b] full results tree home in /d/PP/cell-place-memory-a0/results/c2se_47b_cloud/full
+21:19:15 bringing results, audits and run copies home
+21:19:27 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+21:19:27 refreshing the snapshot
+snapshot 455425650 (1 older removed)
+ lowest available 17987 MB
+21:20:12 [c2se_47b] pulled c2se_47b home into /d/PP/cell-place-memory-a0/results/c2se_47b_cloud/results (try 1)
+21:20:12 [c2se_47b] c2se_47b done
+21:20:12 [c2se_47b] exit code 0 after 88 min: bringing results home and the server down
+21:20:12 [c2se_47b] results already home; duplicate copies skipped
+21:20:15 bringing results, audits and run copies home
+21:20:28 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+21:20:28 refreshing the snapshot
+HTTP 423: {
+ "error": {
+  "code": "locked",
+  "message": "cannot perform operation because resource is locked",
+  "details": {}
+ }
+}
+
+21:20:33 [c2se_47b] DOWN FAILED: the PC watchdog takes it down after 10 idle min
+21:20:33 [c2se_47b] WARNING: neura-1 still exists
+21:20:33 [c2se_47b] job time 1.47 h, about 0.36 EUR at 0.2452 EUR/h
+deleted neura-1
+21:25:17 deleted; billing stopped (snapshot kept for the next 'up')
+21:25:17 [c2se_47b] server gone; billing stopped
+21:25:17 [c2se_47b] job time 1.47 h, about 0.36 EUR at 0.2452 EUR/h
+23:03:02 [c2se_47b] begin: expected 80 min, hard limit 160 min (until 01:43)
+created neura-1 138.201.189.55
+23:03:31 [c2se_47b] exit code 130 after 0 min: bringing results home and the server down
+ssh: connect to host 138.201.189.55 port 22: Connection refused
+23:03:55 [c2se_47b] pull of c2se_47b failed (try 1)
+23:07:56 [c2se_47b] begin: expected 80 min, hard limit 160 min (until 01:47)
+created neura-1 138.201.189.55
+23:09:06 watchdog installed: active; token present
+23:09:08 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+23:11:27 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+23:11:28 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+23:11:31 [c2se_47b] server up; deadline written on the server
+586f973ef8856b9c7f214f94956dc87dfa9026e6
+manifest.json
+w1001.pkl
+w1170.pkl
+1
+23:12:54 [c2se_47b] c2se_47b running (commit 586f973ef8856b9c7f214f94956dc87dfa9026e6)
+23:12:54 [c2se_47b] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 00:35 (0.40 EUR)
+23:22:57 [c2se_47b] projection after first units: finish about 00:06, about 0.28 EUR (cap 00:35; slowest unit 8.7 min)
+DONE: Item 47b wave finished (5 jobs)
+00:10:59 [c2se_47b] pulled c2se_47b home into /d/PP/cell-place-memory-a0/results/c2se_47b_cloud/results (try 1)
+00:10:59 [c2se_47b] c2se_47b done
+00:10:59 [c2se_47b] exit code 0 after 63 min: bringing results home and the server down
+00:10:59 [c2se_47b] results already home; duplicate copies skipped
+00:11:02 bringing results, audits and run copies home
+00:11:26 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+00:11:26 refreshing the snapshot
+snapshot 455474987 (1 older removed)
+deleted neura-1
+00:12:50 deleted; billing stopped (snapshot kept for the next 'up')
+00:12:50 [c2se_47b] server gone; billing stopped
+00:12:50 [c2se_47b] job time 1.05 h, about 0.26 EUR at 0.2452 EUR/h

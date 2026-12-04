@@ -1,0 +1,35 @@
+11:02:31 [rp] begin: expected 75 min, hard limit 150 min (until 13:32)
+preflight: smoke 1 passed in 121 s (12.8 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --world 1001 --days 5 --rp
+preflight: smoke 2 passed in 110 s (13.1 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --world 1001 --days 5 --rp
+preflight: all 2 smoke(s) passed from a clean export of 1cc50c7e50184830a648babdab453e85a63d0900
+11:06:25 [rp] preflight smokes passed from a clean export of 1cc50c7e50184830a648babdab453e85a63d0900
+created neura-1 138.201.189.55
+11:07:10 watchdog installed: active; token present
+11:07:12 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+11:09:17 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+11:09:18 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+11:09:21 [rp] server up; deadline written on the server
+1cc50c7e50184830a648babdab453e85a63d0900
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+11:11:07 [rp] RP test running (commit 1cc50c7e50184830a648babdab453e85a63d0900)
+11:11:07 [rp] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 19:01 (2.0 EUR)
+11:20:59 [rp] projection after first units: finish about 11:58, about 0.27 EUR (cap 19:01; slowest unit 7.4 min)
+DONE: RP test finished
+12:00:00 [rp] RP test home in /d/PP/cell-place-memory-a0/results/rp_cloud
+12:00:00 [rp] RP test done
+12:00:00 [rp] exit code 0 after 57 min: bringing results home and the server down
+12:01:00 [rp] RP test home in /d/PP/cell-place-memory-a0/results/rp_cloud
+12:02:07 [rp] full results tree home in /d/PP/cell-place-memory-a0/results/rp_cloud/full
+12:02:10 bringing results, audits and run copies home
+12:02:42 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+12:02:42 refreshing the snapshot
+snapshot 451947247 (1 older removed)
+deleted neura-1
+12:03:45 deleted; billing stopped (snapshot kept for the next 'up')
+12:03:46 [rp] server gone; billing stopped
+12:03:46 [rp] job time 0.95 h, about 0.23 EUR at 0.2452 EUR/h

@@ -1,0 +1,43 @@
+08:07:57 [a0c] begin: expected 45 min, hard limit 90 min (until 09:37)
+created neura-1 2.31.43.212
+08:08:46 watchdog installed: active; token MISSING
+08:08:48 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+08:10:47 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+08:10:47 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+08:10:51 [a0c] server up; deadline written on the server
+9f59ad708e84312a25a8bf52b36c0521d7f5dc222a7f2a0a26f4b1a4256b4ddc  w12_s101_plastoff.json
+85851667a30536546ef3c1ed3af36a96ba9af8a30ae800e5724319faad0b9b14  w14_s101_plastoff.json
+c989e97ad7d4b333f2916e31b31e8991410670b9c7ebbd4877c7b39a19929040  w18_s101_plastoff.json
+b353e9bedc3dcf4e40841075b1d3ecc20541f000dc28052fe309024358219a89  w19_s101_plastoff.json
+b6cf701744763e4327733cb621723856a3374cf2cd1a82383380007bee9722b2  w1_s101_plastoff.json
+72cc53a6a2dab9bdfc3f8aa1a4f82977dc546d19b797cc56a991b62e568b15ca  w22_s101_plastoff.json
+9f59ad708e84312a25a8bf52b36c0521d7f5dc222a7f2a0a26f4b1a4256b4ddc *w12_s101_plastoff.json
+85851667a30536546ef3c1ed3af36a96ba9af8a30ae800e5724319faad0b9b14 *w14_s101_plastoff.json
+c989e97ad7d4b333f2916e31b31e8991410670b9c7ebbd4877c7b39a19929040 *w18_s101_plastoff.json
+b353e9bedc3dcf4e40841075b1d3ecc20541f000dc28052fe309024358219a89 *w19_s101_plastoff.json
+b6cf701744763e4327733cb621723856a3374cf2cd1a82383380007bee9722b2 *w1_s101_plastoff.json
+72cc53a6a2dab9bdfc3f8aa1a4f82977dc546d19b797cc56a991b62e568b15ca *w22_s101_plastoff.json
+a0/a0c_cloud.sh:0
+a0/a0c.py:0
+e0e3bf5fd7ced2d31daee75acd571cb0db938e02
+1
+08:13:09 [a0c] A0c running (commit e0e3bf5fd7ced2d31daee75acd571cb0db938e02)
+DONE: 5 check-3b runs (equal to A0b) and 25 main runs; analysis on the PC (a0.a0c_trace), auditor review before any statement
+{"job": "w22_s103_main", "exit": 0, "status": "complete", "wall_s": 764.9}
+{"job": "w22_s104_main", "exit": 0, "status": "complete", "wall_s": 758.7}
+{"job": "w22_s105_main", "exit": 0, "status": "complete", "wall_s": 775.6}
+2026-10-31T05:44:21Z done
+2026-10-31T05:44:21Z STATUS: DONE: 5 check-3b runs (equal to A0b) and 25 main runs; analysis on the PC (a0.a0c_trace), auditor review before any statement
+08:45:26 [a0c] results/a0c home in /d/PP/cell-place-memory/results/a0c_cloud
+08:45:26 [a0c] A0c done
+08:45:26 [a0c] exit code 0 after 37 min: bringing results home and the server down
+08:45:45 [a0c] results/a0c home in /d/PP/cell-place-memory/results/a0c_cloud
+08:45:47 bringing results, audits and run copies home
+08:46:01 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+08:46:01 refreshing the snapshot
+snapshot 450238163 (1 older removed)
+deleted neura-1
+08:46:49 deleted; billing stopped (snapshot kept for the next 'up')
+08:46:50 [a0c] server gone; billing stopped
+08:46:50 [a0c] job time 0.62 h, about 0.15 EUR at 0.2452 EUR/h

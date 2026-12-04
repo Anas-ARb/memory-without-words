@@ -1,0 +1,31 @@
+10:24:27 [i22c] begin: expected 75 min, hard limit 150 min (until 12:54)
+preflight: smoke 1 passed in 118 s (6.7 GB free): --kind r6a --seed 116 --scale 0.01 --trigger d36a --cf g66d50 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.2 --w-ca3i-ca3 4.5 --memory-gate
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of c13d31118346ae7b1260d9a97bd5ca72117806a7
+10:26:35 [i22c] preflight smokes passed from a clean export of c13d31118346ae7b1260d9a97bd5ca72117806a7
+created neura-1 138.201.189.55
+10:27:35 watchdog installed: active; token present
+10:27:37 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+10:29:43 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+10:29:44 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+10:29:47 [i22c] server up; deadline written on the server
+c13d31118346ae7b1260d9a97bd5ca72117806a7
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+4
+10:31:32 [i22c] i22c running (commit c13d31118346ae7b1260d9a97bd5ca72117806a7)
+10:31:33 [i22c] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 18:23 (2.0 EUR)
+10:37:00 [i22c] projection after first units: finish about 11:09, about 0.23 EUR (cap 18:23; slowest unit 6.6 min)
+11:22:37 [i22c] PC restarted (owner); launcher lost; manual recovery: pull then down
+11:22:51 [i22c] pulled i22c home into /d/PP/cell-place-memory-a0/results/i22c_cloud/results (try 1)
+11:23:45 bringing results, audits and run copies home
+11:24:05 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+11:24:05 refreshing the snapshot
+snapshot 454015012 (1 older removed)
+deleted neura-1
+11:25:45 deleted; billing stopped (snapshot kept for the next 'up')

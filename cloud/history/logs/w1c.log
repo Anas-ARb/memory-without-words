@@ -1,0 +1,41 @@
+23:01:25 [w1c] begin: expected 100 min, hard limit 200 min (until 02:21)
+preflight: only 3.8 GB free on the PC (need 4): refusing (logs in /tmp/tmp.lvS0LPOFPQ)
+23:01:27 [w1c] preflight smoke from the clean export failed: refusing (see /d/PP/neura-cloud/w1c.log)
+23:01:28 [w1c] exit code 7 after 0 min: bringing results home and the server down
+23:01:30 [w1c] server gone; billing stopped
+23:01:30 [w1c] job time 0.00 h, about 0.00 EUR at 0.2452 EUR/h
+23:09:53 [w1c] begin: expected 100 min, hard limit 200 min (until 02:29)
+preflight: smoke 1 passed in 134 s (5.3 GB free): --kind r6a --seed 117 --scale 0.01 --trigger d36a --cf g66 --cap 12 --noise zig --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of 72d56328e75e1a880f8b36877238a489762c16ce
+23:12:19 [w1c] preflight smokes passed from a clean export of 72d56328e75e1a880f8b36877238a489762c16ce
+created neura-1 138.201.189.55
+23:13:10 watchdog installed: active; token present
+23:13:13 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+23:15:24 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+23:15:25 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+23:15:29 [w1c] server up; deadline written on the server
+72d56328e75e1a880f8b36877238a489762c16ce
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+3
+23:17:17 [w1c] W1C running (commit 72d56328e75e1a880f8b36877238a489762c16ce)
+23:17:17 [w1c] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 07:09 (2.0 EUR)
+23:21:47 [w1c] projection after first units: finish about 23:39, about 0.16 EUR (cap 07:09; slowest unit 3.6 min)
+DONE: W1C finished
+23:39:26 [w1c] W1C home in /d/PP/cell-place-memory-a0/results/w1c12_cloud
+23:39:26 [w1c] W1C done
+23:39:26 [w1c] exit code 0 after 29 min: bringing results home and the server down
+23:39:34 [w1c] W1C home in /d/PP/cell-place-memory-a0/results/w1c12_cloud
+23:39:41 [w1c] full results tree home in /d/PP/cell-place-memory-a0/results/w1c12_cloud/full
+23:39:44 bringing results, audits and run copies home
+23:39:58 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+23:39:58 refreshing the snapshot
+snapshot 453393607 (1 older removed)
+deleted neura-1
+23:40:57 deleted; billing stopped (snapshot kept for the next 'up')
+23:40:58 [w1c] server gone; billing stopped
+23:40:58 [w1c] job time 0.48 h, about 0.12 EUR at 0.2452 EUR/h

@@ -1,0 +1,103 @@
+{
+ "run": "w1170_s119",
+ "arrays_in_keep": [
+  "c*_A",
+  "c*_B",
+  "c*_base",
+  "c*_core",
+  "c*_y",
+  "ev",
+  "mf_post",
+  "mf_pre",
+  "near",
+  "s2_post",
+  "s3_id",
+  "s3_post",
+  "s3_pre",
+  "syn",
+  "up",
+  "visit_counts",
+  "visit_counts_dg",
+  "w0_s2",
+  "w1000",
+  "w142",
+  "w300",
+  "w50",
+  "w_s1",
+  "w_s2",
+  "w_s3",
+  "w_s4",
+  "w_s4_post",
+  "w_start"
+ ],
+ "recall_cells": {
+  "trial": 17,
+  "memory": "bite",
+  "n_ca3": 8000,
+  "core_size": 247,
+  "cued": 173,
+  "held_back": 74,
+  "L1": {
+   "completed": 26,
+   "wrong": 2,
+   "recall": 0.35135135135135137,
+   "strict": 0.9900497512437811
+  },
+  "gated": {
+   "completed": 40,
+   "wrong": 5,
+   "recall": 0.5405405405405406,
+   "strict": 0.9770642201834863
+  },
+  "gate_fired": true,
+  "bite_median_gated_recall": 0.5385629531970996
+ },
+ "trials": {
+  "bite": {
+   "n": 24,
+   "mean_L1": 0.42677370024754774,
+   "mean_gated": 0.4679093480905126,
+   "gate_fired": 6
+  },
+  "danger": {
+   "n": 24,
+   "mean_L1": 0.4270979391814171,
+   "mean_gated": 0.5063085632983237,
+   "gate_fired": 14
+  }
+ },
+ "synapses": {
+  "memory": "bite",
+  "core_size": 247,
+  "n_ca3": 8000,
+  "n_set3": 3647437,
+  "index_offset": 0,
+  "groups": {
+   "inside the memory (core to core)": {
+    "n": 3378,
+    "p5": 2.501049757003784,
+    "p25": 2.803736925125122,
+    "median": 2.9879543781280518,
+    "p75": 10.309796333312988,
+    "p95": 32.74556293487549
+   },
+   "into the memory (outside to core)": {
+    "n": 108828,
+    "p5": 2.555001735687256,
+    "p25": 2.667135238647461,
+    "median": 2.781763792037964,
+    "p75": 2.871061086654663,
+    "p95": 2.9823548793792725
+   },
+   "all other CA3 to CA3": {
+    "n": 3535231,
+    "p5": 2.9189229011535645,
+    "p25": 2.9824562072753906,
+    "median": 2.9824562072753906,
+    "p75": 2.9824562072753906,
+    "p95": 2.9824562072753906
+   }
+  }
+ },
+ "errors": {}
+}

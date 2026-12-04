@@ -1,0 +1,33 @@
+{
+ "model_A36_s115": {
+  "drive_before_mean_mV": 6.757448275862069,
+  "drive_own_after_mean_mV": 8.352234756625888,
+  "drive_own_after_p10_p90": [
+   5.916858953813744,
+   9.751025176156563
+  ],
+  "drive_other_after_mean_mV": 6.937952753176301,
+  "drive_other_after_p90": 8.769770751933603,
+  "own_gain_mV": 1.594786480763819,
+  "own_minus_other_mV": 1.4142820034495873,
+  "mean_rate_hz": 0.46926724137931036,
+  "share_cells_ge_3hz_at_a_place": 0.039572368421052634,
+  "share_cells_ge_7hz_at_a_place": 0.007736842105263158
+ },
+ "real_hc3_ec013.978": {
+  "drive_before_mean_mV": 7.01228509315765,
+  "drive_own_after_mean_mV": 10.266504758954655,
+  "drive_own_after_p10_p90": [
+   4.808482519191241,
+   18.271363314237984
+  ],
+  "drive_other_after_mean_mV": 7.716658826171856,
+  "drive_other_after_p90": 13.06126491508175,
+  "own_gain_mV": 3.254219665797005,
+  "own_minus_other_mV": 2.549845932782799,
+  "mean_rate_hz": 0.4869642425803924,
+  "share_cells_ge_3hz_at_a_place": 0.0312,
+  "share_cells_ge_7hz_at_a_place": 0.0164
+ },
+ "threshold_mV": 15.0
+}

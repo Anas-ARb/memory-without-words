@@ -1,0 +1,34 @@
+02:12:50 [chain27g] i27f done (rc 0 end 1794265956 start 1794264754); starting i27g on neura-1
+02:12:50 [i27g] begin: expected 130 min, hard limit 260 min (until 06:32)
+02:12:50 [i27g] state commit check passed: states saved by 48f87ad9f30655153e9b90d4d673ea8398e76159, shipping 48f87ad9f30655153e9b90d4d673ea8398e76159
+preflight: smoke 1 passed in 86 s (11 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.7 --w-ca3i-ca3 4.5 --cf g66d50 --world 1001 --seed 115 --dg-gate hard:p5:g6
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of 48f87ad9f30655153e9b90d4d673ea8398e76159
+02:14:24 [i27g] preflight smoke passed from a clean export of 48f87ad9f30655153e9b90d4d673ea8398e76159 (the i27 code); script a0/i27f_cloud.sh from 30a9bb5e784ed2cb08d4ad6f72e6659c77888ea7
+created neura-1 138.201.189.55
+02:15:18 watchdog installed: active; token present
+02:15:20 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+02:17:19 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+02:17:19 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+02:17:22 [i27g] server up; deadline written on the server
+16
+48f87ad9f30655153e9b90d4d673ea8398e76159
+0
+a0/i27f_cloud.sh
+1
+02:19:12 [i27g] i27g running (code 48f87ad9f30655153e9b90d4d673ea8398e76159)
+02:19:12 [i27g] progress-aware limit on: units 1 per job, stall floor 10 min, money cap 10:12 (2.0 EUR)
+DONE: Item 27b follow-up finished (states removed)
+03:04:45 [i27g] pulled i27f home into /d/PP/cell-place-memory-a0/results/i27g_cloud/results (try 1)
+03:04:45 [i27g] i27g done
+03:04:45 [i27g] exit code 0 after 51 min: bringing results home and the server down
+03:04:45 [i27g] results already home; duplicate copies skipped
+03:04:47 bringing results, audits and run copies home
+03:05:10 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+03:05:10 refreshing the snapshot
+snapshot 454292427 (1 older removed)
+deleted neura-1
+03:06:34 deleted; billing stopped (snapshot kept for the next 'up')
+03:06:34 [i27g] server gone; billing stopped
+03:06:35 [i27g] job time 0.85 h, about 0.21 EUR at 0.2452 EUR/h

@@ -1,0 +1,3454 @@
+{
+ "banner": [
+  "Stage A0. Mechanism only, synthetic data. Not a Stage A result.",
+  "D21 (set-1 pair STDP off from plateau onset to window end), report-only; licenses nothing (D11)"
+ ],
+ "version": "98c467467a2d1c0c3b4f072568eea9358bc8f27993052fec3e41c7ad06be6138",
+ "eci_carry_line": "ECi during read cues in D18: max 106.9 Hz over the 146 detected P cues (mean 39.4, 22 of 146 above 60 Hz; seed 101; other seeds max 50 to 62.5 Hz)",
+ "primary_mcnemar_btsp_vs_twin": {
+  "c_btsp_hit_twin_miss": 87,
+  "b_twin_hit_btsp_miss": 0,
+  "p_one_sided": 6.462348535570529e-27,
+  "n_pairs": 150
+ },
+ "primary_verdict": "detected above the twin",
+ "pooled_hit": [
+  87,
+  150
+ ],
+ "pooled_twin": [
+  0,
+  150
+ ],
+ "A1_reported": {
+  "per_seed": [
+   0.9,
+   0.43333333333333335,
+   0.5,
+   0.7666666666666667,
+   0.3
+  ],
+  "mean": 0.58,
+  "n_seeds_ok": 1,
+  "pass": false
+ },
+ "gates": [
+  {
+   "seed": 101,
+   "status": [
+    "complete",
+    "complete"
+   ],
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "C1_T_vs_D18_twin": true,
+   "day1": {
+    "eci_B": 22.28759874194669,
+    "ca3i_B": 9.884336595800983
+   },
+   "pass": true
+  },
+  {
+   "seed": 102,
+   "status": [
+    "complete",
+    "complete"
+   ],
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "C1_T_vs_D18_twin": true,
+   "day1": {
+    "eci_B": 16.112233536306103,
+    "ca3i_B": 9.364895874198785
+   },
+   "pass": true
+  },
+  {
+   "seed": 103,
+   "status": [
+    "complete",
+    "complete"
+   ],
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "C1_T_vs_D18_twin": true,
+   "day1": {
+    "eci_B": 18.071205429303657,
+    "ca3i_B": 9.688260452239602
+   },
+   "pass": true
+  },
+  {
+   "seed": 104,
+   "status": [
+    "complete",
+    "complete"
+   ],
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "C1_T_vs_D18_twin": true,
+   "day1": {
+    "eci_B": 17.235604481870634,
+    "ca3i_B": 9.701145159076704
+   },
+   "pass": true
+  },
+  {
+   "seed": 105,
+   "status": [
+    "complete",
+    "complete"
+   ],
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "C1_T_vs_D18_twin": true,
+   "day1": {
+    "eci_B": 17.976821488091016,
+    "ca3i_B": 9.55276321259782
+   },
+   "pass": true
+  }
+ ],
+ "gates_all_pass": true,
+ "C3_all": true,
+ "gate_zero_after_onset": true,
+ "eci_read_detected": {
+  "max": 50.55555555555556,
+  "mean": 15.265006385696045,
+  "n_above_60": 0,
+  "n": 87
+ },
+ "predictions": [
+  {
+   "quantity": "EC(P) W end pre-scale",
+   "value": [
+    1.9621878552502396,
+    2.013768730391413
+   ],
+   "prediction": "1.96 to 2.08",
+   "scored": "MATCHED"
+  },
+  {
+   "quantity": "EC(P) W after scaling",
+   "value": [
+    1.9059907138792895,
+    1.968737768561717
+   ],
+   "prediction": "1.87 to 1.99",
+   "scored": "MATCHED"
+  },
+  {
+   "quantity": "read level",
+   "value": [
+    1.8306279542175083,
+    1.9076186860722935
+   ],
+   "prediction": "1.74 to 1.86",
+   "scored": "MISSED"
+  },
+  {
+   "quantity": "A1",
+   "value": false,
+   "prediction": "fails",
+   "scored": "MATCHED"
+  },
+  {
+   "quantity": "twin unchanged (C1 vs D18 twin)",
+   "value": true,
+   "prediction": "bit-identical",
+   "scored": "MATCHED"
+  },
+  {
+   "quantity": "CA3i in-window lower than D20 B",
+   "value": [
+    15,
+    15
+   ],
+   "prediction": "lower in every window",
+   "scored": "MATCHED"
+  },
+  {
+   "quantity": "ECi in-window lower than D20 B",
+   "value": [
+    15,
+    15
+   ],
+   "prediction": "lower in every window",
+   "scored": "MATCHED"
+  }
+ ],
+ "windows": [
+  {
+   "seed": 101,
+   "P": 8,
+   "G": 5,
+   "W_end_pre": 2.011994591119861,
+   "W_end_post": 1.968737768561717,
+   "btsp": 1.014750548719629,
+   "stdp_net": 0.008711240758587428,
+   "accounting": 2.2895265930047673e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     19.2,
+     11.4,
+     19.2,
+     19.2,
+     19.2,
+     22.5,
+     22.5,
+     0.3333333333333333,
+     22.5,
+     22.5,
+     19.2,
+     22.5
+    ],
+    "ca3i_bins_counted": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     3,
+     4,
+     4,
+     5,
+     4
+    ],
+    "stdp_before_onset_plus_2s": 3.9984595081916323,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 464.92965583664454,
+    "btsp_after_onset_plus_2s": 0.8408460256646766,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 19.077999999999996,
+   "ca3i_win_d20": 19.516,
+   "eci_win": 112.8277777777778,
+   "eci_win_d20": 120.19999999999999
+  },
+  {
+   "seed": 101,
+   "P": 6,
+   "G": 7,
+   "W_end_pre": 2.010523798681145,
+   "W_end_post": 1.9566036561158773,
+   "btsp": 0.9991680538404778,
+   "stdp_net": 0.009806997969035895,
+   "accounting": 2.1513655054958588e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     9.5,
+     9.5,
+     0.0,
+     7.6,
+     9.5,
+     7.6,
+     7.6,
+     9.5,
+     10.4,
+     7.6,
+     9.5,
+     7.6
+    ],
+    "ca3i_bins_counted": [
+     4,
+     4,
+     2,
+     5,
+     4,
+     5,
+     5,
+     4,
+     5,
+     5,
+     4,
+     5
+    ],
+    "stdp_before_onset_plus_2s": 5.428173375861373,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 552.0413713236185,
+    "btsp_after_onset_plus_2s": 0.9981464770833774,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 17.182,
+   "ca3i_win_d20": 17.676000000000002,
+   "eci_win": 122.13888888888889,
+   "eci_win_d20": 128.03333333333333
+  },
+  {
+   "seed": 101,
+   "P": 19,
+   "G": 2,
+   "W_end_pre": 1.9621878552502396,
+   "W_end_post": 1.9059907138792895,
+   "btsp": 0.9679409646003503,
+   "stdp_net": 0.012128058039932457,
+   "accounting": 4.1250953270516926e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     4.5,
+     0.0,
+     4.5,
+     0.0,
+     0.0,
+     5.6,
+     4.5,
+     0.0,
+     4.5,
+     8.6,
+     4.5,
+     4.5
+    ],
+    "ca3i_bins_counted": [
+     4,
+     3,
+     4,
+     3,
+     3,
+     5,
+     4,
+     3,
+     4,
+     5,
+     4,
+     4
+    ],
+    "stdp_before_onset_plus_2s": 7.367795259258969,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 586.9511598330796,
+    "btsp_after_onset_plus_2s": 1.07297616162937,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 18.582608695652176,
+   "ca3i_win_d20": 21.113043478260867,
+   "eci_win": 123.91706924315616,
+   "eci_win_d20": 136.11111111111114
+  },
+  {
+   "seed": 102,
+   "P": 8,
+   "G": 5,
+   "W_end_pre": 2.0110555255015963,
+   "W_end_post": 1.9596375411354616,
+   "btsp": 1.0230582346052635,
+   "stdp_net": 0.0010405074190750273,
+   "accounting": 2.3314683517128287e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     7.2,
+     7.0,
+     7.0,
+     7.0,
+     13.4,
+     8.75,
+     7.0,
+     8.75,
+     7.0,
+     7.0,
+     8.75,
+     8.75
+    ],
+    "ca3i_bins_counted": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     4,
+     5,
+     5,
+     4,
+     4
+    ],
+    "stdp_before_onset_plus_2s": 0.4869574721271128,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 477.9752179527727,
+    "btsp_after_onset_plus_2s": 0.8160358424891818,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 15.514000000000001,
+   "ca3i_win_d20": 16.592,
+   "eci_win": 96.33888888888889,
+   "eci_win_d20": 104.48333333333332
+  },
+  {
+   "seed": 102,
+   "P": 6,
+   "G": 7,
+   "W_end_pre": 2.013768730391413,
+   "W_end_post": 1.9679169391190925,
+   "btsp": 1.022210646885706,
+   "stdp_net": 0.008133788116650238,
+   "accounting": 1.105288700071267e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     2.75,
+     4.2,
+     2.75,
+     5.2,
+     2.3333333333333335,
+     6.8,
+     2.3333333333333335,
+     2.75,
+     6.8,
+     19.4,
+     2.75,
+     2.3333333333333335
+    ],
+    "ca3i_bins_counted": [
+     4,
+     5,
+     4,
+     5,
+     3,
+     5,
+     3,
+     4,
+     5,
+     5,
+     4,
+     3
+    ],
+    "stdp_before_onset_plus_2s": 3.660204652492606,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 468.0813818477899,
+    "btsp_after_onset_plus_2s": -8.086590749221731,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 15.441999999999998,
+   "ca3i_win_d20": 16.7,
+   "eci_win": 79.0611111111111,
+   "eci_win_d20": 84.61111111111111
+  },
+  {
+   "seed": 102,
+   "P": 19,
+   "G": 2,
+   "W_end_pre": 1.9696029888264075,
+   "W_end_post": 1.925988498892964,
+   "btsp": 0.9704273199436473,
+   "stdp_net": 0.014778494149796678,
+   "accounting": 1.6184584536757837e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     15.2,
+     4.333333333333333,
+     7.4,
+     7.4,
+     7.4,
+     7.4,
+     4.333333333333333,
+     4.333333333333333,
+     5.25,
+     7.4,
+     4.333333333333333,
+     5.25
+    ],
+    "ca3i_bins_counted": [
+     5,
+     3,
+     5,
+     5,
+     5,
+     5,
+     3,
+     3,
+     4,
+     5,
+     3,
+     4
+    ],
+    "stdp_before_onset_plus_2s": 6.783328814756674,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 444.570178818864,
+    "btsp_after_onset_plus_2s": 0.8559610352688587,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 14.888405797101449,
+   "ca3i_win_d20": 15.962318840579712,
+   "eci_win": 83.78019323671498,
+   "eci_win_d20": 92.06924315619968
+  },
+  {
+   "seed": 103,
+   "P": 8,
+   "G": 5,
+   "W_end_pre": 2.0064871545001415,
+   "W_end_post": 1.9537860503742763,
+   "btsp": 0.9928004584293869,
+   "stdp_net": 0.011139573307650051,
+   "accounting": 1.6283271027835628e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     9.4,
+     4.333333333333333,
+     4.333333333333333,
+     0.0,
+     4.333333333333333,
+     0.0,
+     4.333333333333333,
+     11.8,
+     4.333333333333333,
+     4.333333333333333,
+     4.333333333333333,
+     4.333333333333333
+    ],
+    "ca3i_bins_counted": [
+     5,
+     3,
+     3,
+     2,
+     3,
+     2,
+     3,
+     5,
+     3,
+     3,
+     3,
+     3
+    ],
+    "stdp_before_onset_plus_2s": 5.915113426362176,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 526.1566126519426,
+    "btsp_after_onset_plus_2s": 1.0204307740598928,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 17.152,
+   "ca3i_win_d20": 17.414,
+   "eci_win": 83.63888888888889,
+   "eci_win_d20": 85.26666666666664
+  },
+  {
+   "seed": 103,
+   "P": 6,
+   "G": 7,
+   "W_end_pre": 2.0018908869559673,
+   "W_end_post": 1.9545060738685291,
+   "btsp": 1.0024562080894317,
+   "stdp_net": 0.006458590505679179,
+   "accounting": 1.815831435831367e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     25.0,
+     25.0,
+     16.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0,
+     25.0
+    ],
+    "ca3i_bins_counted": [
+     3,
+     3,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "stdp_before_onset_plus_2s": 3.02262035665785,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 468.35408027946227,
+    "btsp_after_onset_plus_2s": 0.7954251063919333,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 16.838,
+   "ca3i_win_d20": 18.386000000000003,
+   "eci_win": 93.29444444444445,
+   "eci_win_d20": 98.22222222222223
+  },
+  {
+   "seed": 103,
+   "P": 19,
+   "G": 2,
+   "W_end_pre": 1.9636189248712697,
+   "W_end_post": 1.9150004730048455,
+   "btsp": 0.9769669164748004,
+   "stdp_net": 0.004292230338297197,
+   "accounting": 3.2085445411667024e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     16.0,
+     16.0,
+     20.0,
+     20.0,
+     0.6666666666666666,
+     17.6,
+     16.0,
+     16.0,
+     16.0,
+     20.0,
+     20.0,
+     20.0
+    ],
+    "ca3i_bins_counted": [
+     5,
+     5,
+     4,
+     4,
+     3,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4
+    ],
+    "stdp_before_onset_plus_2s": 2.0667089078900958,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 469.5453447143636,
+    "btsp_after_onset_plus_2s": 0.8642255682533264,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 16.907246376811592,
+   "ca3i_win_d20": 18.468115942028987,
+   "eci_win": 110.45491143317227,
+   "eci_win_d20": 120.22141706924317
+  },
+  {
+   "seed": 104,
+   "P": 8,
+   "G": 5,
+   "W_end_pre": 2.0030921250357223,
+   "W_end_post": 1.9551359460792175,
+   "btsp": 0.9918423144975432,
+   "stdp_net": 0.012676561576872624,
+   "accounting": 1.7270135938613545e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     6.0,
+     6.0,
+     6.0,
+     0.0,
+     6.0,
+     0.0,
+     6.0,
+     0.0,
+     6.0,
+     0.0,
+     6.0,
+     0.0
+    ],
+    "ca3i_bins_counted": [
+     4,
+     4,
+     4,
+     3,
+     4,
+     3,
+     4,
+     3,
+     4,
+     3,
+     4,
+     3
+    ],
+    "stdp_before_onset_plus_2s": 6.046719872168244,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 472.3040712195204,
+    "btsp_after_onset_plus_2s": 0.8047127958079727,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 17.146,
+   "ca3i_win_d20": 19.422,
+   "eci_win": 97.60555555555557,
+   "eci_win_d20": 106.95555555555555
+  },
+  {
+   "seed": 104,
+   "P": 6,
+   "G": 7,
+   "W_end_pre": 2.0073140822449558,
+   "W_end_post": 1.9574922721302777,
+   "btsp": 0.9657359757278837,
+   "stdp_net": 0.018681387366064322,
+   "accounting": 1.875043330478042e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     0.0,
+     1.75,
+     0.0,
+     1.75,
+     8.4,
+     1.75,
+     0.0,
+     1.75,
+     0.0,
+     1.75,
+     1.75,
+     1.75
+    ],
+    "ca3i_bins_counted": [
+     3,
+     4,
+     3,
+     4,
+     5,
+     4,
+     3,
+     4,
+     3,
+     4,
+     4,
+     4
+    ],
+    "stdp_before_onset_plus_2s": 9.415419232496411,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 485.85812859742225,
+    "btsp_after_onset_plus_2s": 0.8728031694317497,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 17.262,
+   "ca3i_win_d20": 19.31,
+   "eci_win": 93.21111111111111,
+   "eci_win_d20": 101.35555555555555
+  },
+  {
+   "seed": 104,
+   "P": 19,
+   "G": 2,
+   "W_end_pre": 1.96563183022499,
+   "W_end_post": 1.9209469123727276,
+   "btsp": 0.951655707612714,
+   "stdp_net": 0.003814703629849506,
+   "accounting": 1.8947806286936004e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     16.5,
+     16.5,
+     16.5,
+     16.5,
+     16.5,
+     16.5,
+     16.5,
+     16.5,
+     16.5,
+     5.333333333333333,
+     16.5,
+     16.5
+    ],
+    "ca3i_bins_counted": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4
+    ],
+    "stdp_before_onset_plus_2s": 1.85394596410686,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 461.6510802793974,
+    "btsp_after_onset_plus_2s": 0.8535936203814671,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 15.544927536231883,
+   "ca3i_win_d20": 15.642028985507242,
+   "eci_win": 87.93478260869563,
+   "eci_win_d20": 94.89533011272142
+  },
+  {
+   "seed": 105,
+   "P": 8,
+   "G": 5,
+   "W_end_pre": 2.004152295023984,
+   "W_end_post": 1.9576832869726921,
+   "btsp": 0.9940008202384993,
+   "stdp_net": 0.0028993388280190643,
+   "accounting": 2.7040098555314922e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     9.25,
+     9.25,
+     9.25,
+     9.25,
+     11.0,
+     9.25,
+     9.25,
+     9.25,
+     9.25,
+     9.25,
+     9.25,
+     9.25
+    ],
+    "ca3i_bins_counted": [
+     4,
+     4,
+     4,
+     4,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "stdp_before_onset_plus_2s": 1.278608423156407,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 437.60395292515057,
+    "btsp_after_onset_plus_2s": 0.7504088000256726,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 17.042,
+   "ca3i_win_d20": 18.823999999999998,
+   "eci_win": 97.07222222222225,
+   "eci_win_d20": 103.88333333333333
+  },
+  {
+   "seed": 105,
+   "P": 6,
+   "G": 7,
+   "W_end_pre": 2.0080717490687907,
+   "W_end_post": 1.9632737879516933,
+   "btsp": 1.0128742328509188,
+   "stdp_net": -8.590885222908504e-05,
+   "accounting": 1.1842378929335004e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     10.6,
+     10.6,
+     10.6,
+     10.6,
+     10.6,
+     10.6,
+     10.6,
+     14.8,
+     10.6,
+     10.6,
+     10.4,
+     10.6
+    ],
+    "ca3i_bins_counted": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "stdp_before_onset_plus_2s": -0.03749921399799483,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 441.33274904961104,
+    "btsp_after_onset_plus_2s": 0.7868535898160438,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 16.029999999999998,
+   "ca3i_win_d20": 17.83,
+   "eci_win": 97.49999999999999,
+   "eci_win_d20": 111.97777777777777
+  },
+  {
+   "seed": 105,
+   "P": 19,
+   "G": 2,
+   "W_end_pre": 1.9699029683624458,
+   "W_end_post": 1.9240544055583795,
+   "btsp": 0.9721053376378609,
+   "stdp_net": 0.009809657168596555,
+   "accounting": 2.269789294789209e-14,
+   "btsp_outside": 0,
+   "btsp_nonplat": 0,
+   "d21": {
+    "ca3i_before_onset_hz_fixed": [
+     7.6,
+     6.5,
+     6.6,
+     6.6,
+     6.6,
+     6.6,
+     7.6,
+     6.6,
+     6.6,
+     6.6,
+     7.6,
+     6.6
+    ],
+    "ca3i_bins_counted": [
+     5,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "stdp_before_onset_plus_2s": 4.5467760976445035,
+    "stdp_after_onset_plus_2s": 0.0,
+    "btsp_before_onset_plus_2s": 449.7271012706802,
+    "btsp_after_onset_plus_2s": 0.8437227244683676,
+    "gate_check_set1_stdp_into_ensG_after_last_onset_bin": 0.0
+   },
+   "ca3i_win": 16.15507246376812,
+   "ca3i_win_d20": 18.098550724637676,
+   "eci_win": 94.72222222222223,
+   "eci_win_d20": 104.36392914653783
+  }
+ ],
+ "per_seed": [
+  {
+   "seed": 101,
+   "hit": 0.9,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 6,
+      "G": 7,
+      "Pc": 8,
+      "Gc": 0
+     },
+     "counts": true,
+     "hit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.9076186860722935,
+     "loop_gain": 1.3312757201646093,
+     "loop_gain_twin": 1.0612244897959184,
+     "extras": [
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 19,
+      "G": 2,
+      "Pc": 20,
+      "Gc": 5
+     },
+     "counts": true,
+     "hit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8479595924828445,
+     "loop_gain": 1.3430152143845084,
+     "loop_gain_twin": 0.8356164383561644,
+     "extras": [
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 8,
+      "G": 5,
+      "Pc": 16,
+      "Gc": 0
+     },
+     "counts": true,
+     "hit": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.834297852293397,
+     "loop_gain": 0.9345794392523364,
+     "loop_gain_twin": 0.875,
+     "extras": [
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 102,
+   "hit": 0.43333333333333335,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 0,
+      "Gc": 3
+     },
+     "counts": true,
+     "hit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8333217873570233,
+     "loop_gain": 1.0828877005347595,
+     "loop_gain_twin": 0.7499999999999999,
+     "extras": [
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 16,
+      "Gc": 5
+     },
+     "counts": true,
+     "hit": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.9003017121633934,
+     "loop_gain": 1.072992700729927,
+     "loop_gain_twin": 0.8999999999999999,
+     "extras": [
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 3,
+      "Gc": 7
+     },
+     "counts": true,
+     "hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8521980373079505,
+     "loop_gain": 1.0170940170940173,
+     "loop_gain_twin": 1.0,
+     "extras": [
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 103,
+   "hit": 0.5,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 6,
+      "Gc": 0
+     },
+     "counts": true,
+     "hit": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8306279542175083,
+     "loop_gain": 0.9530201342281879,
+     "loop_gain_twin": 0.6666666666666666,
+     "extras": [
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 4,
+      "Gc": 6
+     },
+     "counts": true,
+     "hit": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8883607403175682,
+     "loop_gain": 0.9267605633802817,
+     "loop_gain_twin": 1.1199999999999999,
+     "extras": [
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 16,
+      "Gc": 0
+     },
+     "counts": true,
+     "hit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8445321488584656,
+     "loop_gain": 1.1273209549071619,
+     "loop_gain_twin": 0.9,
+     "extras": [
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 104,
+   "hit": 0.7666666666666667,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 22,
+      "Gc": 1
+     },
+     "counts": true,
+     "hit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8356497707323003,
+     "loop_gain": 1.191891891891892,
+     "loop_gain_twin": 1.3571428571428572,
+     "extras": [
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 19,
+      "G": 2,
+      "Pc": 8,
+      "Gc": 7
+     },
+     "counts": true,
+     "hit": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8378016186328163,
+     "loop_gain": 1.071729957805907,
+     "loop_gain_twin": 0.6666666666666666,
+     "extras": [
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 6,
+      "G": 7,
+      "Pc": 0,
+      "Gc": 4
+     },
+     "counts": true,
+     "hit": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "read_level": 1.8860892975497463,
+     "loop_gain": 1.0617283950617282,
+     "loop_gain_twin": 1.1904761904761905,
+     "extras": [
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 105,
+   "hit": 0.3,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 20,
+      "Gc": 0
+     },
+     "counts": true,
+     "hit": [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8430922141608734,
+     "loop_gain": 1.0349127182044884,
+     "loop_gain_twin": 1.4545454545454546,
+     "extras": [
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": true
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 9,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 19,
+      "Gc": 6
+     },
+     "counts": true,
+     "hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8639404756166194,
+     "loop_gain": 1.0136986301369864,
+     "loop_gain_twin": 1.7499999999999996,
+     "extras": [
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 7,
+       "kinds": [
+        "similar",
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 6,
+      "Gc": 8
+     },
+     "counts": true,
+     "hit": [
+      false,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true
+     ],
+     "twin_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "control_false": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross1": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "cross2": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "read_level": 1.8333382310837436,
+     "loop_gain": 1.0067340067340065,
+     "loop_gain_twin": 0.8,
+     "extras": [
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      },
+      {
+       "place": 2,
+       "kinds": [
+        "route_prev"
+       ],
+       "hit_G": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

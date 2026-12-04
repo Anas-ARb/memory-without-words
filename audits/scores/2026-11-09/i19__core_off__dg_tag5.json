@@ -1,0 +1,78 @@
+{
+ "run": "i19/core_off/r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_s115",
+ "gated": false,
+ "check": {
+  "median_top_share": 0.003,
+  "frac_in_top10": 0.996
+ },
+ "wrong_raises": 30713,
+ "right_raises": 6917,
+ "leak_classes": {
+  "other_group_same_window": [
+   10917,
+   0.355
+  ],
+  "shared": [
+   9524,
+   0.31
+  ],
+  "never_driven": [
+   774,
+   0.025
+  ],
+  "other": [
+   9498,
+   0.309
+  ]
+ },
+ "argmax": {
+  "1": {
+   "block": 0.45,
+   "kept": 0.961,
+   "per_group_block": {
+    "same_window": 0.348,
+    "same_memory_later": 0.567,
+    "near_in_time": 0.237,
+    "shared_cell": 0.55,
+    "other_memory_far": 0.569,
+    "never_tagged": 1.0
+   }
+  },
+  "2": {
+   "block": 0.595,
+   "kept": 0.961,
+   "per_group_block": {
+    "same_window": 0.494,
+    "same_memory_later": 0.567,
+    "near_in_time": 0.443,
+    "shared_cell": 0.677,
+    "other_memory_far": 0.68,
+    "never_tagged": 1.0
+   }
+  },
+  "3": {
+   "block": 0.755,
+   "kept": 0.961,
+   "per_group_block": {
+    "same_window": 0.719,
+    "same_memory_later": 0.581,
+    "near_in_time": 0.666,
+    "shared_cell": 0.794,
+    "other_memory_far": 0.804,
+    "never_tagged": 1.0
+   }
+  },
+  "4": {
+   "block": 0.879,
+   "kept": 0.96,
+   "per_group_block": {
+    "same_window": 0.869,
+    "same_memory_later": 0.595,
+    "near_in_time": 0.84,
+    "shared_cell": 0.903,
+    "other_memory_far": 0.895,
+    "never_tagged": 1.0
+   }
+  }
+ }
+}

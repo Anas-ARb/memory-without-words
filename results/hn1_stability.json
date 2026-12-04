@@ -1,0 +1,151 @@
+{
+ "label": "HN1 per-cell stability, option A seeds 115 to 122, report only; min/median/max over seeds",
+ "reference": "Mizuseki and Buzsaki 2013: CA3 per-cell log-rate correlation across states and mazes within a day 0.57 to 0.89",
+ "chance_top1_in_top10": 0.1,
+ "summary": {
+  "spearman_wake_d1_d2": [
+   0.6903119381658481,
+   0.7058750616610183,
+   0.7218196177993007
+  ],
+  "spearman_wake_d1_d3": [
+   0.604885851930283,
+   0.6167307393986994,
+   0.6372282859821061
+  ],
+  "spearman_wake_d1_d4": [
+   0.47406047320056127,
+   0.4881201859467893,
+   0.49845821817949004
+  ],
+  "spearman_wake_d3_d4": [
+   0.5606622051381743,
+   0.5812767497807387,
+   0.6226045319334288
+  ],
+  "pearson_log_wake_d1_d4_both_pos": [
+   0.4508063533559646,
+   0.4592590326912031,
+   0.48250655724595204
+  ],
+  "top1pct_d4_in_top10pct_d1": [
+   0.6,
+   0.625,
+   0.6875
+  ]
+ },
+ "per_seed": {
+  "115": {
+   "spearman_wake_d1_d2": 0.7002865995770053,
+   "spearman_wake_d1_d3": 0.6157902679827812,
+   "spearman_wake_d1_d4": 0.4813361593049886,
+   "spearman_wake_d3_d4": 0.5606622051381743,
+   "pearson_log_wake_d1_d4_both_pos": 0.4508063533559646,
+   "top1pct_d4_in_top10pct_d1": 0.65,
+   "frac_wake_zero_by_day": [
+    0.001625,
+    0.009125,
+    0.0345,
+    0.05775
+   ]
+  },
+  "116": {
+   "spearman_wake_d1_d2": 0.7048967005696822,
+   "spearman_wake_d1_d3": 0.6159608585161335,
+   "spearman_wake_d1_d4": 0.49243981905105266,
+   "spearman_wake_d3_d4": 0.5802979265314336,
+   "pearson_log_wake_d1_d4_both_pos": 0.45903225251604024,
+   "top1pct_d4_in_top10pct_d1": 0.6875,
+   "frac_wake_zero_by_day": [
+    0.003625,
+    0.0095,
+    0.032125,
+    0.055875
+   ]
+  },
+  "117": {
+   "spearman_wake_d1_d2": 0.7068534227523545,
+   "spearman_wake_d1_d3": 0.6156833044870009,
+   "spearman_wake_d1_d4": 0.48838742975276006,
+   "spearman_wake_d3_d4": 0.6226045319334288,
+   "pearson_log_wake_d1_d4_both_pos": 0.4568054649308735,
+   "top1pct_d4_in_top10pct_d1": 0.6,
+   "frac_wake_zero_by_day": [
+    0.002875,
+    0.006125,
+    0.0,
+    0.044625
+   ]
+  },
+  "118": {
+   "spearman_wake_d1_d2": 0.6903119381658481,
+   "spearman_wake_d1_d3": 0.604885851930283,
+   "spearman_wake_d1_d4": 0.47406047320056127,
+   "spearman_wake_d3_d4": 0.5882718766875125,
+   "pearson_log_wake_d1_d4_both_pos": 0.4520410213247222,
+   "top1pct_d4_in_top10pct_d1": 0.65,
+   "frac_wake_zero_by_day": [
+    0.003875,
+    0.00825,
+    0.0,
+    0.053625
+   ]
+  },
+  "119": {
+   "spearman_wake_d1_d2": 0.7218196177993007,
+   "spearman_wake_d1_d3": 0.6279951063421187,
+   "spearman_wake_d1_d4": 0.49845821817949004,
+   "spearman_wake_d3_d4": 0.5903699784305821,
+   "pearson_log_wake_d1_d4_both_pos": 0.4641565406392116,
+   "top1pct_d4_in_top10pct_d1": 0.6625,
+   "frac_wake_zero_by_day": [
+    0.00175,
+    0.0,
+    0.03825,
+    0.04475
+   ]
+  },
+  "120": {
+   "spearman_wake_d1_d2": 0.6989753457665019,
+   "spearman_wake_d1_d3": 0.6372282859821061,
+   "spearman_wake_d1_d4": 0.4878529421408185,
+   "spearman_wake_d3_d4": 0.5807728098060606,
+   "pearson_log_wake_d1_d4_both_pos": 0.459485812866366,
+   "top1pct_d4_in_top10pct_d1": 0.6,
+   "frac_wake_zero_by_day": [
+    0.00425,
+    0.006875,
+    0.031125,
+    0.057125
+   ]
+  },
+  "121": {
+   "spearman_wake_d1_d2": 0.716050846374695,
+   "spearman_wake_d1_d3": 0.6175006202812653,
+   "spearman_wake_d1_d4": 0.4895749025973348,
+   "spearman_wake_d3_d4": 0.5817806897554169,
+   "pearson_log_wake_d1_d4_both_pos": 0.48250655724595204,
+   "top1pct_d4_in_top10pct_d1": 0.6,
+   "frac_wake_zero_by_day": [
+    0.0,
+    0.00925,
+    0.029125,
+    0.064125
+   ]
+  },
+  "122": {
+   "spearman_wake_d1_d2": 0.7142372756867641,
+   "spearman_wake_d1_d3": 0.6218602331722538,
+   "spearman_wake_d1_d4": 0.4877068423024741,
+   "spearman_wake_d3_d4": 0.5793176036938864,
+   "pearson_log_wake_d1_d4_both_pos": 0.47870650674582604,
+   "top1pct_d4_in_top10pct_d1": 0.6,
+   "frac_wake_zero_by_day": [
+    0.0,
+    0.0,
+    0.023,
+    0.052875
+   ]
+  }
+ }
+}

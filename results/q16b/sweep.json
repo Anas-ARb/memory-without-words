@@ -1,0 +1,26 @@
+{
+ "seed": 101,
+ "arms": {
+  "-0%": {
+   "cut": 0.0,
+   "runaway": false,
+   "stop": null,
+   "ca3_peak_1s_hz": 0.5875,
+   "sim_s": 171.27661584250106
+  },
+  "-9.52%": {
+   "cut": 0.0951626,
+   "runaway": true,
+   "stop": {
+    "layer": "ca3",
+    "max1s_hz": 397.46275,
+    "sim_s": 171.27661584250106
+   },
+   "ca3_peak_1s_hz": 397.46275,
+   "sim_s": 171.27661584250106
+  }
+ },
+ "version": "1a182cb0315530c58e82609a8b57cc9e7c0616a947d00801b521c531d9e383c7",
+ "q6": true,
+ "label": "D46 margin sweep, report-only"
+}

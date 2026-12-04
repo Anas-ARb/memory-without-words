@@ -1,0 +1,65 @@
+21:22:13 [tc2] begin: expected 120 min, hard limit 240 min (until 01:22)
+preflight: smoke 1 passed in 231 s (11 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --world 1001 --days 5 --rp --iltd --tc s34 --pc1
+preflight: smoke 2 passed in 215 s (11.2 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --s3norm-off --world 1001 --days 5 --rp --iltd --tc s3 --pc1
+preflight: all 2 smoke(s) passed from a clean export of 700612e17215a86440e61ce59a63284556107b32
+21:29:41 [tc2] preflight smokes passed from a clean export of 700612e17215a86440e61ce59a63284556107b32
+created neura-1 138.201.189.55
+21:30:42 watchdog installed: active; token present
+21:30:44 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+21:32:47 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+21:32:48 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+21:32:52 [tc2] server up; deadline written on the server
+700612e17215a86440e61ce59a63284556107b32
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+21:34:38 [tc2] TC test running (commit 700612e17215a86440e61ce59a63284556107b32)
+21:34:39 [tc2] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 03:19 (1.5 EUR)
+21:48:53 [tc2] projection after first units: finish about 22:25, about 0.30 EUR (cap 03:19; slowest unit 7.3 min)
+22:34:40 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:35:46 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:36:51 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:37:57 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:39:02 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:40:08 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:41:14 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:42:19 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:43:24 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:44:30 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:45:35 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:46:41 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:47:47 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:48:52 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:49:58 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:51:03 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:52:08 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:53:14 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:54:19 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:55:24 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:56:29 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:57:35 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:58:41 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+22:59:47 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+23:00:52 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+23:01:58 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+23:03:03 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+23:04:09 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+23:05:14 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+23:06:19 [tc2] stalled job(s) ['job_f_s115.log'] (others still progressing)
+FAILED: 30 of 32 result files
+23:08:20 [tc2] TC g1 rerun home in /d/PP/cell-place-memory-a0/results/tc_cloud2
+23:08:20 [tc2] TC test done
+23:08:20 [tc2] exit code 0 after 106 min: bringing results home and the server down
+23:10:31 [tc2] TC g1 rerun home in /d/PP/cell-place-memory-a0/results/tc_cloud2
+23:11:06 [tc2] full results tree home in /d/PP/cell-place-memory-a0/results/tc_cloud2/full
+23:11:09 bringing results, audits and run copies home
+23:11:26 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+23:11:26 refreshing the snapshot
+snapshot 452154780 (1 older removed)
+deleted neura-1
+23:12:36 deleted; billing stopped (snapshot kept for the next 'up')
+23:12:37 [tc2] server gone; billing stopped
+23:12:37 [tc2] job time 1.77 h, about 0.43 EUR at 0.2452 EUR/h

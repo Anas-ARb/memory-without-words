@@ -1,0 +1,157 @@
+{
+ "seeds": {
+  "w1170_s117": {
+   "recall_48": 0.405,
+   "strict_48": 0.937,
+   "L1_recall_48": 0.395,
+   "L1_strict_48": 0.938,
+   "b_passes": false,
+   "G2_monitor_driven": {
+    "bite": 0.993,
+    "danger": 1.039
+   },
+   "G2_ordinary_equals_L1": true,
+   "G2_ordinary": {
+    "bite": 0.993,
+    "danger": 1.039
+   },
+   "cue_fire_rate_after_warmup": 0.105,
+   "place_fire_rate": 0.042,
+   "places_fired": [
+    "11"
+   ],
+   "arrays_different_other_than_cue_trials": [],
+   "false_alarm_rate": 0.0
+  },
+  "w1170_s119": {
+   "recall_48": 0.452,
+   "strict_48": 0.932,
+   "L1_recall_48": 0.427,
+   "L1_strict_48": 0.934,
+   "b_passes": false,
+   "G2_monitor_driven": {
+    "bite": 0.891,
+    "danger": 0.81
+   },
+   "G2_ordinary_equals_L1": true,
+   "G2_ordinary": {
+    "bite": 0.891,
+    "danger": 0.81
+   },
+   "cue_fire_rate_after_warmup": 0.263,
+   "place_fire_rate": 0.167,
+   "places_fired": [
+    "5",
+    "7",
+    "17",
+    "19"
+   ],
+   "arrays_different_other_than_cue_trials": [],
+   "false_alarm_rate": 0.0
+  },
+  "w1001_s128": {
+   "recall_48": 0.597,
+   "strict_48": 0.916,
+   "L1_recall_48": 0.551,
+   "L1_strict_48": 0.923,
+   "b_passes": false,
+   "G2_monitor_driven": {
+    "bite": 0.67,
+    "danger": 0.996
+   },
+   "G2_ordinary_equals_L1": true,
+   "G2_ordinary": {
+    "bite": 0.67,
+    "danger": 0.976
+   },
+   "cue_fire_rate_after_warmup": 0.368,
+   "place_fire_rate": 0.417,
+   "places_fired": [
+    "0",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "13",
+    "14",
+    "15",
+    "19"
+   ],
+   "arrays_different_other_than_cue_trials": [],
+   "false_alarm_rate": 0.129
+  },
+  "w1001_s127": {
+   "recall_48": 0.426,
+   "strict_48": 0.923,
+   "L1_recall_48": 0.419,
+   "L1_strict_48": 0.925,
+   "b_passes": false,
+   "G2_monitor_driven": {
+    "bite": 0.815,
+    "danger": 0.819
+   },
+   "G2_ordinary_equals_L1": true,
+   "G2_ordinary": {
+    "bite": 0.815,
+    "danger": 0.871
+   },
+   "cue_fire_rate_after_warmup": 0.105,
+   "place_fire_rate": 0.25,
+   "places_fired": [
+    "0",
+    "2",
+    "3",
+    "6",
+    "14",
+    "19"
+   ],
+   "arrays_different_other_than_cue_trials": [],
+   "false_alarm_rate": 0.0
+  },
+  "w1170_s120": {
+   "recall_48": 0.418,
+   "strict_48": 0.949,
+   "L1_recall_48": 0.388,
+   "L1_strict_48": 0.951,
+   "b_passes": false,
+   "G2_monitor_driven": {
+    "bite": 0.836,
+    "danger": 0.941
+   },
+   "G2_ordinary_equals_L1": true,
+   "G2_ordinary": {
+    "bite": 0.836,
+    "danger": 0.909
+   },
+   "cue_fire_rate_after_warmup": 0.263,
+   "place_fire_rate": 0.083,
+   "places_fired": [
+    "0",
+    "11"
+   ],
+   "arrays_different_other_than_cue_trials": [],
+   "false_alarm_rate": 0.0
+  }
+ },
+ "a": {
+  "memory_seeds_within_1.25": 10,
+  "of": 10,
+  "pass": true,
+  "fallback_ge_9_of_10": true
+ },
+ "b": {
+  "seeds_passing": 0,
+  "of": 5,
+  "pass": false
+ },
+ "median_stage1_recall": 0.43855,
+ "identity_ok": true,
+ "predictions": {
+  "P1_G2_all": true,
+  "P2_G2_fallback": true,
+  "P3_b": false,
+  "P4_s128_misses_b": true,
+  "P5_place_fire_gt_0.10_some_seed": true
+ }
+}

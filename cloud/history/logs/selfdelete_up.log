@@ -1,0 +1,6 @@
+created neura-1 138.201.189.55
+09:18:36 watchdog installed: active; token present
+09:18:38 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+09:20:37 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+09:20:38 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')

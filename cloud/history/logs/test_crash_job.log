@@ -1,0 +1,10 @@
+00:07:47 [test_trap] begin: expected 2 min, hard limit 4 min (until 00:11)
+created neura-wdtest 2.31.140.178
+watchdog installed: active; token MISSING
+00:08:31 [test_trap] server up; deadline written on the server
+00:08:32 [test_trap] running a test process, then crashing on purpose
+00:09:03 [test_trap] crashed on purpose (rc 3)
+00:09:03 [test_trap] exit code 3 after 1 min: bringing results home and the server down
+deleted neura-wdtest
+00:09:15 [test_trap] server gone; billing stopped
+00:09:15 [test_trap] job time 0.02 h, about 0.00 EUR at 0.0096 EUR/h

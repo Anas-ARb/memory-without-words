@@ -1,0 +1,33 @@
+13:07:58 [dgtlog_47a] begin: expected 80 min, hard limit 160 min (until 15:47)
+created neura-1 138.201.189.55
+13:09:30 watchdog installed: active; token present
+13:09:32 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: cannot create regular file '/srv/PP/neura-runs/neura-proof-shared/': Not a directory
+13:11:33 [dgtlog_47a] up failed
+13:11:33 [dgtlog_47a] exit code 2 after 3 min: bringing results home and the server down
+tar: dgtlog_47a: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+13:11:37 [dgtlog_47a] pull of dgtlog_47a failed (try 1)
+tar: dgtlog_47a: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+13:12:11 [dgtlog_47a] pull of dgtlog_47a failed (try 2)
+tar: dgtlog_47a: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+13:12:44 [dgtlog_47a] pull of dgtlog_47a failed (try 3)
+13:13:14 [dgtlog_47a] job_fetch failed
+13:13:17 [dgtlog_47a] full results tree home in /d/PP/cell-place-memory-a0/results/dgtlog_47a_cloud/full
+13:13:19 bringing results, audits and run copies home
+13:13:48 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+13:13:48 refreshing the snapshot
+HTTP 423: {
+ "error": {
+  "code": "locked",
+  "message": "cannot perform operation because resource is locked",
+  "details": {}
+ }
+}
+
+13:13:52 [dgtlog_47a] DOWN FAILED: the PC watchdog takes it down after 10 idle min
+13:13:53 [dgtlog_47a] WARNING: neura-1 still exists
+13:13:53 [dgtlog_47a] job time 0.05 h, about 0.01 EUR at 0.2452 EUR/h

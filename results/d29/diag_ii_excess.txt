@@ -1,0 +1,4 @@
+ensemble Y+X 4.077 | uncorrelated expectation (rate/r0 x |Al|) 3.261 | correlation excess 0.817 | net 1.554 mV/syn/day
+non_ens_low_r0 Y+X 0.957 | uncorrelated expectation (rate/r0 x |Al|) 0.120 | correlation excess 0.837 | net 0.820 mV/syn/day
+non_ens_mid_r0 Y+X 1.413 | uncorrelated expectation (rate/r0 x |Al|) 0.329 | correlation excess 1.084 | net 0.950 mV/syn/day
+non_ens_high_r0 Y+X 2.717 | uncorrelated expectation (rate/r0 x |Al|) 1.220 | correlation excess 1.496 | net 1.231 mV/syn/day

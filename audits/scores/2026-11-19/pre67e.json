@@ -1,0 +1,98 @@
+{
+ "median_stage1_recall_pw_4seeds": 0.47366621067031467,
+ "seeds": {
+  "w1170_s117": {
+   "c_cross": 1.8775,
+   "decisions_differ": 0,
+   "own_history": {
+    "gain_pw": 0.056,
+    "strict_pw": 0.926,
+    "fire_rate_pw": 0.474,
+    "false_alarm_rate_pw": 0.125
+   },
+   "cross_seed_67d": {
+    "gain_pw": 0.056,
+    "strict_pw": 0.926,
+    "fire_rate_pw": 0.474,
+    "false_alarm_rate_pw": 0.125
+   },
+   "F4_only": {
+    "gain_pw": 0.056,
+    "strict_pw": 0.926,
+    "fire_rate_pw": 0.474,
+    "false_alarm_rate_pw": 0.125
+   }
+  },
+  "w1170_s119": {
+   "c_cross": 1.8462,
+   "decisions_differ": 0,
+   "own_history": {
+    "gain_pw": 0.075,
+    "strict_pw": 0.93,
+    "fire_rate_pw": 0.526,
+    "false_alarm_rate_pw": 0.158
+   },
+   "cross_seed_67d": {
+    "gain_pw": 0.075,
+    "strict_pw": 0.93,
+    "fire_rate_pw": 0.526,
+    "false_alarm_rate_pw": 0.158
+   },
+   "F4_only": {
+    "gain_pw": 0.086,
+    "strict_pw": 0.922,
+    "fire_rate_pw": 0.632,
+    "false_alarm_rate_pw": 0.263
+   }
+  },
+  "w1001_s128": {
+   "c_cross": 1.828,
+   "decisions_differ": 4,
+   "own_history": {
+    "gain_pw": 0.075,
+    "strict_pw": 0.869,
+    "fire_rate_pw": 0.605,
+    "false_alarm_rate_pw": 0.417
+   },
+   "cross_seed_67d": {
+    "gain_pw": 0.063,
+    "strict_pw": 0.884,
+    "fire_rate_pw": 0.5,
+    "false_alarm_rate_pw": 0.333
+   },
+   "F4_only": {
+    "gain_pw": 0.088,
+    "strict_pw": 0.846,
+    "fire_rate_pw": 0.737,
+    "false_alarm_rate_pw": 0.625
+   }
+  },
+  "w1001_s127": {
+   "c_cross": 1.8328,
+   "decisions_differ": 1,
+   "own_history": {
+    "gain_pw": 0.069,
+    "strict_pw": 0.912,
+    "fire_rate_pw": 0.395,
+    "false_alarm_rate_pw": 0.059
+   },
+   "cross_seed_67d": {
+    "gain_pw": 0.073,
+    "strict_pw": 0.911,
+    "fire_rate_pw": 0.421,
+    "false_alarm_rate_pw": 0.059
+   },
+   "F4_only": {
+    "gain_pw": 0.076,
+    "strict_pw": 0.91,
+    "fire_rate_pw": 0.447,
+    "false_alarm_rate_pw": 0.059
+   }
+  }
+ },
+ "stop": {
+  "s128_fa_gt_0.45": false,
+  "s117_gain_pw_lt_0.03": false
+ },
+ "launch": true
+}

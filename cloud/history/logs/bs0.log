@@ -1,0 +1,35 @@
+07:18:45 [bs0] begin: expected 70 min, hard limit 140 min (until 09:38)
+preflight: smoke 1 passed in 113 s (12.6 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --world 1001 --days 5 --bs0
+preflight: smoke 2 passed in 109 s (12.7 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --world 1001 --days 5 --bs0
+preflight: all 2 smoke(s) passed from a clean export of 73482fd5250546425e659cef8b1de02c1018f070
+07:22:28 [bs0] preflight smokes passed from a clean export of 73482fd5250546425e659cef8b1de02c1018f070
+created neura-1 138.201.189.55
+07:23:12 watchdog installed: active; token present
+07:23:14 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+07:25:13 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+07:25:14 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+07:25:17 [bs0] server up; deadline written on the server
+73482fd5250546425e659cef8b1de02c1018f070
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+07:27:02 [bs0] BS0 test running (commit 73482fd5250546425e659cef8b1de02c1018f070)
+07:27:02 [bs0] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 15:18 (2.0 EUR)
+07:36:51 [bs0] projection after first units: finish about 08:13, about 0.26 EUR (cap 15:18; slowest unit 7.3 min)
+DONE: BS0 test finished
+08:12:54 [bs0] BS0 test home in /d/PP/cell-place-memory-a0/results/bs0_cloud
+08:12:54 [bs0] BS0 test done
+08:12:54 [bs0] exit code 0 after 54 min: bringing results home and the server down
+08:13:20 [bs0] BS0 test home in /d/PP/cell-place-memory-a0/results/bs0_cloud
+08:13:41 [bs0] full results tree home in /d/PP/cell-place-memory-a0/results/bs0_cloud/full
+08:13:44 bringing results, audits and run copies home
+08:14:01 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+08:14:01 refreshing the snapshot
+snapshot 451879279 (1 older removed)
+deleted neura-1
+08:14:43 deleted; billing stopped (snapshot kept for the next 'up')
+08:14:44 [bs0] server gone; billing stopped
+08:14:44 [bs0] job time 0.90 h, about 0.22 EUR at 0.2452 EUR/h

@@ -1,0 +1,39 @@
+08:11:51 [d27r] begin: expected 45 min, hard limit 90 min (until 09:41)
+created neura-1 2.31.43.212
+08:12:40 watchdog installed: active; token MISSING
+08:12:42 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+08:14:41 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+08:14:41 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+08:14:45 [d27r] server up; deadline written on the server
+a0/d27r_cloud.sh:0
+a0/d27r.py:0
+80c7ae472c2214d53106f67a7dd6ffc2d6910778
+16
+               total        used        free      shared  buff/cache   available
+Mem:              30           0          29           0           0          29
+cython-cache-d5
+d5_stdp_standalone
+venv-a0
+venv-d5
+venv-s10c
+1
+08:16:26 [d27r] D27r running (commit 80c7ae472c2214d53106f67a7dd6ffc2d6910778)
+DONE: ten D27r jobs finished (evaluate at home)
+2026-11-01T05:14:56Z 1. D21 single-cell check
+2026-11-01T05:15:01Z 2. T against BTSP-off at S10c
+T vs BTSP-off at S10c: identical
+2026-11-01T05:20:41Z 3. the ten counted jobs
+2026-11-01T05:42:22Z STATUS: DONE: ten D27r jobs finished (evaluate at home)
+08:43:47 [d27r] results/d27r home in /d/PP/cell-place-memory/results/d27r_cloud
+08:43:47 [d27r] D27r done
+08:43:47 [d27r] exit code 0 after 31 min: bringing results home and the server down
+08:44:09 [d27r] results/d27r home in /d/PP/cell-place-memory/results/d27r_cloud
+08:44:11 bringing results, audits and run copies home
+08:44:29 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+08:44:29 refreshing the snapshot
+snapshot 450647923 (1 older removed)
+deleted neura-1
+08:45:17 deleted; billing stopped (snapshot kept for the next 'up')
+08:45:17 [d27r] server gone; billing stopped
+08:45:17 [d27r] job time 0.52 h, about 0.13 EUR at 0.2452 EUR/h

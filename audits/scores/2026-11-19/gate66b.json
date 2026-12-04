@@ -1,0 +1,78 @@
+{
+ "median_low_state_recall": 0.439,
+ "G1.5": {
+  "per_seed": {
+   "w1170_s117": {
+    "L1_recall_48": 0.395,
+    "L1_strict_48": 0.938,
+    "recall_48": 0.504,
+    "strict_48": 0.913,
+    "passes": true,
+    "fired": 21,
+    "of": 48,
+    "false_alarm_rate": 0.0,
+    "above_median_trials": 21,
+    "recall_4": 0.558,
+    "strict_4": 0.918
+   },
+   "w1170_s119": {
+    "L1_recall_48": 0.427,
+    "L1_strict_48": 0.934,
+    "recall_48": 0.559,
+    "strict_48": 0.91,
+    "passes": true,
+    "fired": 24,
+    "of": 48,
+    "false_alarm_rate": 0.042,
+    "above_median_trials": 24,
+    "recall_4": 0.596,
+    "strict_4": 0.92
+   },
+   "w1001_s128": {
+    "L1_recall_48": 0.551,
+    "L1_strict_48": 0.923,
+    "recall_48": 0.593,
+    "strict_48": 0.915,
+    "passes": false,
+    "fired": 7,
+    "of": 48,
+    "false_alarm_rate": 0.0,
+    "above_median_trials": 31,
+    "recall_4": 0.658,
+    "strict_4": 0.926
+   },
+   "w1001_s127": {
+    "L1_recall_48": 0.419,
+    "L1_strict_48": 0.925,
+    "recall_48": 0.552,
+    "strict_48": 0.886,
+    "passes": true,
+    "fired": 24,
+    "of": 48,
+    "false_alarm_rate": 0.174,
+    "above_median_trials": 23,
+    "recall_4": 0.642,
+    "strict_4": 0.866
+   },
+   "w1170_s120": {
+    "L1_recall_48": 0.388,
+    "L1_strict_48": 0.951,
+    "recall_48": 0.555,
+    "strict_48": 0.864,
+    "passes": false,
+    "fired": 33,
+    "of": 48,
+    "false_alarm_rate": 0.476,
+    "above_median_trials": 21,
+    "recall_4": 0.596,
+    "strict_4": 0.908
+   }
+  },
+  "seeds_passing": 3,
+  "pass": false
+ },
+ "predictions": {
+  "P1_GATE48": false,
+  "P2_no_seed_false_alarm_above_0.15": false
+ }
+}

@@ -1,0 +1,39 @@
+Read from remote host 138.201.189.55: Software caused connection abort
+client_loop: send disconnect: Broken pipe
+tar: Unexpected EOF in archive
+tar: Unexpected EOF in archive
+tar: Error is not recoverable: exiting now
+ssh: connect to host 138.201.189.55 port 22: Connection timed out
+tar: This does not look like a tar archive
+tar: Exiting with failure status due to previous errors
+smoke(s) passed from a clean export of b4a29066dc6bb96a35e5cd4d7c1557cfd204b30e
+13:36:06 [rcu] preflight smokes passed from a clean export of b4a29066dc6bb96a35e5cd4d7c1557cfd204b30e
+created neura-1 138.201.189.55
+13:37:07 watchdog installed: active; token present
+13:37:09 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+13:39:09 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+13:39:09 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+13:39:13 [rcu] server up; deadline written on the server
+b4a29066dc6bb96a35e5cd4d7c1557cfd204b30e
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+1
+13:40:59 [rcu] RCU running (commit b4a29066dc6bb96a35e5cd4d7c1557cfd204b30e)
+13:40:59 [rcu] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 21:33 (2.0 EUR)
+13:48:44 [rcu] projection after first units: finish about 14:22, about 0.24 EUR (cap 21:33; slowest unit 6.7 min)
+DONE: RCU finished
+15:00:40 [rcu] command failed at line 32 (rc 2)
+15:00:40 [rcu] RCU done
+15:00:40 [rcu] exit code 0 after 86 min: bringing results home and the server down
+ssh: connect to host 138.201.189.55 port 22: Connection timed out
+tar: This does not look like a tar archive
+tar: Exiting with failure status due to previous errors
+15:01:01 [rcu] job_fetch failed
+15:01:22 [rcu] full results fetch FAILED
+15:01:22 [rcu] server gone; billing stopped
+15:01:22 [rcu] job time 1.43 h, about 0.35 EUR at 0.2452 EUR/h

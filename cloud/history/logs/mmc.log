@@ -1,0 +1,30 @@
+14:44:41 [mmc] begin: expected 60 min, hard limit 120 min (until 16:44)
+preflight: smoke 1 passed in 94 s (10.4 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d34 --noise zig --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: smoke 2 passed in 94 s (10.8 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --ref-arm g66d34 --noise zig --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of f85fc19936e019c1998579e6f9b0fc4b4fc68517
+14:47:57 [mmc] preflight smokes passed from a clean export of f85fc19936e019c1998579e6f9b0fc4b4fc68517
+created neura-1 138.201.189.55
+14:48:50 watchdog installed: active; token present
+14:48:52 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+14:50:50 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+14:50:51 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+14:50:55 [mmc] server up; deadline written on the server
+f85fc19936e019c1998579e6f9b0fc4b4fc68517
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+3
+14:52:41 [mmc] MMC running (commit f85fc19936e019c1998579e6f9b0fc4b4fc68517)
+14:52:41 [mmc] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 22:44 (2.0 EUR)
+14:56:03 [mmc] projection after first units: finish about 15:11, about 0.15 EUR (cap 22:44; slowest unit 3.0 min)
+DONE: MMC finished
+15:18:00 [mmc] MMC home in /d/PP/cell-place-memory-a0/results/mmc12_cloud
+15:18:00 [mmc] MMC done
+15:18:00 [mmc] exit code 0 after 33 min: bringing results home and the server down
+15:21:12 [mmc] MMC home in /d/PP/cell-place-memory-a0/results/mmc12_cloud
+15:22:53 [mmc] full results fetch FAILED
+15:22:54 [mmc] server gone; billing stopped
+15:22:54 [mmc] job time 0.55 h, about 0.13 EUR at 0.2452 EUR/h

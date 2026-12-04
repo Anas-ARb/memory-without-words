@@ -1,0 +1,1440 @@
+{
+ "label": "resource ledger; MEASURED rows from the built circuit, ESTIMATE rows are assumptions",
+ "ledger": {
+  "seed": 115,
+  "n_syn": 10735163,
+  "n_cells": 23912,
+  "per_cell_bytes": 271.0,
+  "bytes_per_synapse": {
+   "live": 70,
+   "research": 8,
+   "total": 78
+  },
+  "synapse_arrays_live": {
+   "pre": 4,
+   "post": 4,
+   "w": 8,
+   "plastic": 1,
+   "kind": 1,
+   "w0": 8,
+   "wcap": 8,
+   "enabled": 1,
+   "inh4": 1,
+   "is_route": 1,
+   "wstep": 8,
+   "sc_mask": 1,
+   "w0_orig": 8,
+   "wcap_orig": 8,
+   "wstep_orig": 8
+  },
+  "synapse_arrays_research": {
+   "cls": 1,
+   "_pm": 1,
+   "in_cohort": 1,
+   "_s1": 1,
+   "_s2": 1,
+   "_s3": 1,
+   "cap": 1,
+   "fast": 1
+  },
+  "synapse_arrays_unclassified": {},
+  "live_reasons": {
+   "w0_orig": "pkg rescale base (pkg.py reads it; per set in value)",
+   "wcap_orig": "pkg rescale base",
+   "wstep_orig": "pkg rescale base",
+   "pre": "rules, CSR build",
+   "post": "kernel",
+   "w": "kernel",
+   "w0": "kernel, decay (one per set today in value)",
+   "wcap": "kernel (per set in value)",
+   "wstep": "kernel BTSP (per set in value)",
+   "plastic": "kernel",
+   "kind": "kernel",
+   "enabled": "lesions",
+   "inh4": "kernel",
+   "is_route": "reads",
+   "sc_mask": "normalisation"
+  },
+  "research_reasons": {
+   "cls": "D20 class accounting (lean kernel does not read it)",
+   "_pm": "report mask",
+   "in_cohort": "report mask",
+   "_s1": "report mask",
+   "_s2": "report mask",
+   "_s3": "report mask",
+   "cap": "TC harness mark",
+   "fast": "TC harness mark"
+  },
+  "cells": {
+   "ec": {
+    "region": "EC",
+    "n": 1284,
+    "type": "input",
+    "mb": 0.33
+   },
+   "dg": {
+    "region": "DG",
+    "n": 1600,
+    "type": "E",
+    "mb": 0.41
+   },
+   "dgi": {
+    "region": "DG",
+    "n": 80,
+    "type": "I",
+    "mb": 0.02
+   },
+   "ca3": {
+    "region": "CA3",
+    "n": 8000,
+    "type": "E",
+    "mb": 2.07
+   },
+   "ca3i": {
+    "region": "CA3",
+    "n": 1000,
+    "type": "I",
+    "mb": 0.26
+   },
+   "ca1": {
+    "region": "CA1",
+    "n": 400,
+    "type": "E",
+    "mb": 0.1
+   },
+   "ca1i": {
+    "region": "CA1",
+    "n": 50,
+    "type": "I",
+    "mb": 0.01
+   },
+   "ev": {
+    "region": "event input",
+    "n": 180,
+    "type": "E",
+    "mb": 0.05
+   },
+   "ca1r": {
+    "region": "CA1",
+    "n": 1080,
+    "type": "E",
+    "mb": 0.28
+   },
+   "ec5": {
+    "region": "EC",
+    "n": 1080,
+    "type": "E",
+    "mb": 0.28
+   },
+   "eci": {
+    "region": "EC",
+    "n": 158,
+    "type": "I",
+    "mb": 0.04
+   },
+   "eli": {
+    "region": "event input",
+    "n": 9000,
+    "type": "E",
+    "mb": 2.33
+   }
+  },
+  "sets": [
+   {
+    "set": "ca3->ca3",
+    "region": "CA3",
+    "n_syn": 3645721,
+    "in_degree": 455.7,
+    "p": 0.05696,
+    "plastic_codes": [
+     3
+    ],
+    "plastic": true,
+    "w0_distinct": 1,
+    "mb_current": 271.2,
+    "mb_live_current": 243.4,
+    "mb_research": 27.8,
+    "mb_lean_identical": 62.6,
+    "mb_lean_f32": 48.7,
+    "scaling": "p changed by a stage (0.1 in the candidate, 0.057 now): treat as set per stage; at fixed p, N_pre x N_post"
+   },
+   {
+    "set": "ec->ca3",
+    "region": "CA3",
+    "n_syn": 1541076,
+    "in_degree": 192.6,
+    "p": 0.15003,
+    "plastic_codes": [
+     1
+    ],
+    "plastic": true,
+    "w0_distinct": 1,
+    "mb_current": 114.6,
+    "mb_live_current": 102.9,
+    "mb_research": 11.8,
+    "mb_lean_identical": 26.5,
+    "mb_lean_f32": 20.6,
+    "scaling": "fixed p 0.15: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ca3->ca1r",
+    "region": "CA1",
+    "n_syn": 1468899,
+    "in_degree": 1360.1,
+    "p": 0.17001,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 2,
+    "mb_current": 109.3,
+    "mb_live_current": 98.1,
+    "mb_research": 11.2,
+    "mb_lean_identical": 7.0,
+    "mb_lean_f32": 7.0,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "eli->ca3",
+    "region": "CA3",
+    "n_syn": 1260081,
+    "in_degree": 157.5,
+    "p": 0.0175,
+    "plastic_codes": [
+     2
+    ],
+    "plastic": true,
+    "w0_distinct": 1,
+    "mb_current": 93.7,
+    "mb_live_current": 84.1,
+    "mb_research": 9.6,
+    "mb_lean_identical": 21.6,
+    "mb_lean_f32": 16.8,
+    "scaling": "fixed p 0.25: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ca3i->ca3",
+    "region": "CA3",
+    "n_syn": 959307,
+    "in_degree": 119.9,
+    "p": 0.11991,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": true,
+    "w0_distinct": 1,
+    "mb_current": 71.4,
+    "mb_live_current": 64.0,
+    "mb_research": 7.3,
+    "mb_lean_identical": 16.5,
+    "mb_lean_f32": 12.8,
+    "scaling": "fixed p 0.12: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ec->dg",
+    "region": "DG",
+    "n_syn": 409907,
+    "in_degree": 256.2,
+    "p": 0.19953,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 30.5,
+    "mb_live_current": 27.4,
+    "mb_research": 3.1,
+    "mb_lean_identical": 2.0,
+    "mb_lean_f32": 2.0,
+    "scaling": "fixed p 0.2: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ca3->ca3i",
+    "region": "CA3",
+    "n_syn": 320437,
+    "in_degree": 320.4,
+    "p": 0.04005,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 23.8,
+    "mb_live_current": 21.4,
+    "mb_research": 2.4,
+    "mb_lean_identical": 1.5,
+    "mb_lean_f32": 1.5,
+    "scaling": "fixed p 0.04: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ca3->ca1",
+    "region": "CA1",
+    "n_syn": 320148,
+    "in_degree": 800.4,
+    "p": 0.10005,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 23.8,
+    "mb_live_current": 21.4,
+    "mb_research": 2.4,
+    "mb_lean_identical": 1.5,
+    "mb_lean_f32": 1.5,
+    "scaling": "fixed p 0.1: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "dg->ca3",
+    "region": "CA3",
+    "n_syn": 159875,
+    "in_degree": 20.0,
+    "p": 0.01249,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 11.9,
+    "mb_live_current": 10.7,
+    "mb_research": 1.2,
+    "mb_lean_identical": 0.8,
+    "mb_lean_f32": 0.8,
+    "scaling": "fixed p 0.0125: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ca1r->ec5",
+    "region": "EC",
+    "n_syn": 129600,
+    "in_degree": 120.0,
+    "p": 0.11111,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 9.6,
+    "mb_live_current": 8.7,
+    "mb_research": 1.0,
+    "mb_lean_identical": 0.6,
+    "mb_lean_f32": 0.6,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "ec->ca1r",
+    "region": "CA1",
+    "n_syn": 111258,
+    "in_degree": 103.0,
+    "p": 0.08023,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 8.3,
+    "mb_live_current": 7.4,
+    "mb_research": 0.8,
+    "mb_lean_identical": 0.5,
+    "mb_lean_f32": 0.5,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "ec->ec5",
+    "region": "EC",
+    "n_syn": 110771,
+    "in_degree": 102.6,
+    "p": 0.07988,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 8.2,
+    "mb_live_current": 7.4,
+    "mb_research": 0.8,
+    "mb_lean_identical": 0.5,
+    "mb_lean_f32": 0.5,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "ev->ca3",
+    "region": "CA3",
+    "n_syn": 75615,
+    "in_degree": 9.5,
+    "p": 0.05251,
+    "plastic_codes": [
+     2
+    ],
+    "plastic": true,
+    "w0_distinct": 1,
+    "mb_current": 5.6,
+    "mb_live_current": 5.0,
+    "mb_research": 0.6,
+    "mb_lean_identical": 1.3,
+    "mb_lean_f32": 1.0,
+    "scaling": "fixed p 0.75: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ec->ca1",
+    "region": "CA1",
+    "n_syn": 41244,
+    "in_degree": 103.1,
+    "p": 0.0803,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 3.1,
+    "mb_live_current": 2.8,
+    "mb_research": 0.3,
+    "mb_lean_identical": 0.2,
+    "mb_lean_f32": 0.2,
+    "scaling": "fixed p 0.08: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ec->eci",
+    "region": "EC",
+    "n_syn": 40659,
+    "in_degree": 257.3,
+    "p": 0.20042,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 3.0,
+    "mb_live_current": 2.7,
+    "mb_research": 0.3,
+    "mb_lean_identical": 0.2,
+    "mb_lean_f32": 0.2,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "dgi->dg",
+    "region": "DG",
+    "n_syn": 38076,
+    "in_degree": 23.8,
+    "p": 0.29747,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 2.8,
+    "mb_live_current": 2.5,
+    "mb_research": 0.3,
+    "mb_lean_identical": 0.2,
+    "mb_lean_f32": 0.2,
+    "scaling": "fixed p 0.3: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ec5->ev",
+    "region": "event input",
+    "n_syn": 21600,
+    "in_degree": 120.0,
+    "p": 0.11111,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 1.6,
+    "mb_live_current": 1.4,
+    "mb_research": 0.2,
+    "mb_lean_identical": 0.1,
+    "mb_lean_f32": 0.1,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "ec->dgi",
+    "region": "DG",
+    "n_syn": 20429,
+    "in_degree": 255.4,
+    "p": 0.19888,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 1.5,
+    "mb_live_current": 1.4,
+    "mb_research": 0.2,
+    "mb_lean_identical": 0.1,
+    "mb_lean_f32": 0.1,
+    "scaling": "fixed p 0.2: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ca1i->ca1r",
+    "region": "CA1",
+    "n_syn": 16153,
+    "in_degree": 15.0,
+    "p": 0.29913,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 1.2,
+    "mb_live_current": 1.1,
+    "mb_research": 0.1,
+    "mb_lean_identical": 0.1,
+    "mb_lean_f32": 0.1,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "dg->dgi",
+    "region": "DG",
+    "n_syn": 12733,
+    "in_degree": 159.2,
+    "p": 0.09948,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 0.9,
+    "mb_live_current": 0.9,
+    "mb_research": 0.1,
+    "mb_lean_identical": 0.1,
+    "mb_lean_f32": 0.1,
+    "scaling": "fixed p 0.1: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "eci->ec5",
+    "region": "EC",
+    "n_syn": 11604,
+    "in_degree": 10.7,
+    "p": 0.068,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 0.9,
+    "mb_live_current": 0.8,
+    "mb_research": 0.1,
+    "mb_lean_identical": 0.1,
+    "mb_lean_f32": 0.1,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "ec5->eci",
+    "region": "EC",
+    "n_syn": 7676,
+    "in_degree": 48.6,
+    "p": 0.04498,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 0.6,
+    "mb_live_current": 0.5,
+    "mb_research": 0.1,
+    "mb_lean_identical": 0.0,
+    "mb_lean_f32": 0.0,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "ca1i->ca1",
+    "region": "CA1",
+    "n_syn": 5987,
+    "in_degree": 15.0,
+    "p": 0.29935,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 0.4,
+    "mb_live_current": 0.4,
+    "mb_research": 0.0,
+    "mb_lean_identical": 0.0,
+    "mb_lean_f32": 0.0,
+    "scaling": "fixed p 0.3: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ca1->ca1i",
+    "region": "CA1",
+    "n_syn": 3979,
+    "in_degree": 79.6,
+    "p": 0.19895,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 0.3,
+    "mb_live_current": 0.3,
+    "mb_research": 0.0,
+    "mb_lean_identical": 0.0,
+    "mb_lean_f32": 0.0,
+    "scaling": "fixed p 0.2: synapses grow as N_pre x N_post, so in-degree grows with N_pre"
+   },
+   {
+    "set": "ev->eci",
+    "region": "EC",
+    "n_syn": 1288,
+    "in_degree": 8.2,
+    "p": 0.04529,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 0.1,
+    "mb_live_current": 0.1,
+    "mb_research": 0.0,
+    "mb_lean_identical": 0.0,
+    "mb_lean_f32": 0.0,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   },
+   {
+    "set": "ca1r->ca1i",
+    "region": "CA1",
+    "n_syn": 1040,
+    "in_degree": 20.8,
+    "p": 0.01926,
+    "plastic_codes": [
+     0
+    ],
+    "plastic": false,
+    "w0_distinct": 1,
+    "mb_current": 0.1,
+    "mb_live_current": 0.1,
+    "mb_research": 0.0,
+    "mb_lean_identical": 0.0,
+    "mb_lean_f32": 0.0,
+    "scaling": "fixed construction (labelled line or block): not a p rule; check by hand when the set grows"
+   }
+  ],
+  "non_synapse_arrays_mb": {
+   "r.c.pl_idx": 49.8,
+   "r.c.rec_ca3": 27.8,
+   "r.q6b['s3']": 27.8,
+   "r.q6b['w_start']": 27.8,
+   "r.c.s1_idx": 11.8,
+   "r.s1_sorted": 11.8,
+   "r.c.eli_set2": 9.6,
+   "r.c.i4_idx": 7.3,
+   "r.i4": 7.3,
+   "r.wstar": 7.3,
+   "r._w4_build": 7.3,
+   "r.iltd['i4']": 7.3,
+   "r.iltd['w_start']": 7.3,
+   "r.c.ring": 6.1
+  },
+  "non_synapse_total_mb": 236.0,
+  "totals_mb": {
+   "synapses_live": 716.6,
+   "synapses_research": 81.9,
+   "cells": 6.2,
+   "non_synapse_all": 236.0
+  }
+ },
+ "speed": [
+  {
+   "source": "TC wave, cpx62, 8 at a time",
+   "n_runs": 4,
+   "s_per_lived_day": 563,
+   "wall_over_sim_s": 5.12,
+   "sim_s_per_lived_day": 110.1,
+   "cpu_cores": 1,
+   "peak_rss_mb": 4379,
+   "eur_per_lived_day": 0.0048,
+   "gpu": null,
+   "vram_mb": null
+  },
+  {
+   "source": "memory wave control, cpx62, 4 at a time",
+   "n_runs": 1,
+   "s_per_lived_day": 489,
+   "wall_over_sim_s": 4.45,
+   "sim_s_per_lived_day": 110.1,
+   "cpu_cores": 1,
+   "peak_rss_mb": 4373,
+   "eur_per_lived_day": 0.00833,
+   "gpu": null,
+   "vram_mb": null
+  },
+  {
+   "source": "PC (game running part of the time), 1 job",
+   "n_runs": 1,
+   "s_per_lived_day": 1445,
+   "wall_over_sim_s": 13.13,
+   "sim_s_per_lived_day": 110.1,
+   "cpu_cores": 1,
+   "peak_rss_mb": 4349,
+   "eur_per_lived_day": null,
+   "gpu": null,
+   "vram_mb": null
+  }
+ ],
+ "speed_and_memory_measured": {
+  "modes": {
+   "sim_ms": 5000.0,
+   "n_syn": 10735163,
+   "n_cells": 23912,
+   "dt_ms": 0.25,
+   "modes": {
+    "a_learning_window": {
+     "study": {
+      "wall_s": 16.93,
+      "x_slower_than_real_time": 3.385,
+      "spikes": 143917.0,
+      "mean_hz": 1.204
+     },
+     "lean": {
+      "wall_s": 15.86,
+      "x_slower_than_real_time": 3.172,
+      "spikes": 154327.0,
+      "mean_hz": 1.291
+     }
+    },
+    "b_recall_only": {
+     "study": {
+      "wall_s": 13.32,
+      "x_slower_than_real_time": 2.664,
+      "spikes": 160614.0,
+      "mean_hz": 1.343
+     },
+     "lean": {
+      "wall_s": 14.37,
+      "x_slower_than_real_time": 2.874,
+      "spikes": 152815.0,
+      "mean_hz": 1.278
+     }
+    },
+    "c_idle": {
+     "study": {
+      "wall_s": 17.68,
+      "x_slower_than_real_time": 3.537,
+      "spikes": 3149.0,
+      "mean_hz": 0.026
+     },
+     "lean": {
+      "wall_s": 58.86,
+      "x_slower_than_real_time": 11.773,
+      "spikes": 3298.0,
+      "mean_hz": 0.028
+     }
+    }
+   },
+   "profile": {
+    "a_learning_window": {
+     "wall_s": 20.7,
+     "kernel_s": 20.71,
+     "python_outside_kernel_s": -0.01,
+     "top": [
+      {
+       "section": "for i in range(N):",
+       "s": 7.138,
+       "share": 0.345
+      },
+      {
+       "section": "for i in range(N):",
+       "s": 5.51,
+       "share": 0.266
+      },
+      {
+       "section": "for i in range(N):",
+       "s": 5.413,
+       "share": 0.262
+      },
+      {
+       "section": "spike: if plastic_on:",
+       "s": 0.945,
+       "share": 0.046
+      },
+      {
+       "section": "if plastic_on:                                ",
+       "s": 0.731,
+       "share": 0.035
+      },
+      {
+       "section": "spike: for k in range(ptr[i], ptr[i + 1]):",
+       "s": 0.71,
+       "share": 0.034
+      },
+      {
+       "section": "for i in range(N):",
+       "s": 0.231,
+       "share": 0.011
+      },
+      {
+       "section": "spike: if rec.shape[0] > 0 and i >= ca3_0 and i",
+       "s": 0.009,
+       "share": 0.0
+      },
+      {
+       "section": "spike: counts[i] += 1",
+       "s": 0.007,
+       "share": 0.0
+      },
+      {
+       "section": "spike: if layer[i] >= 0:",
+       "s": 0.006,
+       "share": 0.0
+      },
+      {
+       "section": "spike: if n_bins > 0 and i >= ca3_0 and i - ca3",
+       "s": 0.004,
+       "share": 0.0
+      },
+      {
+       "section": "spike: if not spk[i]:",
+       "s": 0.002,
+       "share": 0.0
+      }
+     ]
+    },
+    "b_recall_only": {
+     "wall_s": 18.26,
+     "kernel_s": 18.26,
+     "python_outside_kernel_s": -0.0,
+     "top": [
+      {
+       "section": "for i in range(N):",
+       "s": 7.048,
+       "share": 0.386
+      },
+      {
+       "section": "for i in range(N):",
+       "s": 5.504,
+       "share": 0.301
+      },
+      {
+       "section": "for i in range(N):",
+       "s": 5.084,
+       "share": 0.278
+      },
+      {
+       "section": "spike: for k in range(ptr[i], ptr[i + 1]):",
+       "s": 0.376,
+       "share": 0.021
+      },
+      {
+       "section": "for i in range(N):",
+       "s": 0.228,
+       "share": 0.012
+      },
+      {
+       "section": "spike: counts[i] += 1",
+       "s": 0.007,
+       "share": 0.0
+      },
+      {
+       "section": "spike: if layer[i] >= 0:",
+       "s": 0.005,
+       "share": 0.0
+      },
+      {
+       "section": "spike: if plastic_on:",
+       "s": 0.003,
+       "share": 0.0
+      },
+      {
+       "section": "if plastic_on:                                ",
+       "s": 0.002,
+       "share": 0.0
+      },
+      {
+       "section": "spike: if rec.shape[0] > 0 and i >= ca3_0 and i",
+       "s": 0.002,
+       "share": 0.0
+      },
+      {
+       "section": "spike: if not spk[i]:",
+       "s": 0.002,
+       "share": 0.0
+      },
+      {
+       "section": "spike: if n_bins > 0 and i >= ca3_0 and i - ca3",
+       "s": 0.002,
+       "share": 0.0
+      }
+     ]
+    }
+   }
+  },
+  "recall": {
+   "sim_ms": 3000.0,
+   "note": "median of 3; spikes must equal the lean kernel from the same state and seed",
+   "modes": {
+    "recall": {
+     "lean": {
+      "wall_s": 8.1,
+      "x_slower_than_real_time": 2.701,
+      "repeats": [
+       8.1,
+       8.4,
+       8.01
+      ],
+      "spikes": 107407,
+      "identical_spikes": true
+     },
+     "V1 no traces": {
+      "wall_s": 7.6,
+      "x_slower_than_real_time": 2.532,
+      "repeats": [
+       7.6,
+       7.59,
+       7.63
+      ],
+      "spikes": 107407,
+      "identical_spikes": true
+     },
+     "V2 + active cells": {
+      "wall_s": 8.03,
+      "x_slower_than_real_time": 2.676,
+      "repeats": [
+       7.97,
+       8.03,
+       8.21
+      ],
+      "spikes": 107407,
+      "identical_spikes": true
+     },
+     "V3 + spiker list": {
+      "wall_s": 7.8,
+      "x_slower_than_real_time": 2.601,
+      "repeats": [
+       7.76,
+       7.81,
+       7.8
+      ],
+      "spikes": 107407,
+      "identical_spikes": true
+     }
+    },
+    "idle": {
+     "lean": {
+      "wall_s": 7.65,
+      "x_slower_than_real_time": 2.551,
+      "repeats": [
+       7.64,
+       7.65,
+       7.68
+      ],
+      "spikes": 1940,
+      "identical_spikes": true
+     },
+     "V1 no traces": {
+      "wall_s": 7.31,
+      "x_slower_than_real_time": 2.435,
+      "repeats": [
+       7.25,
+       7.31,
+       7.36
+      ],
+      "spikes": 1940,
+      "identical_spikes": true
+     },
+     "V2 + active cells": {
+      "wall_s": 7.71,
+      "x_slower_than_real_time": 2.57,
+      "repeats": [
+       7.66,
+       7.71,
+       7.76
+      ],
+      "spikes": 1940,
+      "identical_spikes": true
+     },
+     "V3 + spiker list": {
+      "wall_s": 7.53,
+      "x_slower_than_real_time": 2.512,
+      "repeats": [
+       7.53,
+       7.52,
+       7.54
+      ],
+      "spikes": 1940,
+      "identical_spikes": true
+     }
+    }
+   }
+  },
+  "rng": {
+   "ns_per_normal": 17.3,
+   "ns_per_uniform": 4.8,
+   "ns_per_float_update": 0.12,
+   "cells": {
+    "N": 23912,
+    "skip": 9000,
+    "input": 1284,
+    "updated": 13628,
+    "nf_nonzero": 23912,
+    "r1_on": false,
+    "r1_mask": 0
+   },
+   "timing": {
+    "lean": {
+     "x_slower_than_real_time": 2.669
+    },
+    "D1 no normal": {
+     "x_slower_than_real_time": 0.599
+    },
+    "D2 + no uniform": {
+     "x_slower_than_real_time": 2.78
+    },
+    "D3 + no poisson": {
+     "x_slower_than_real_time": 21.09
+    }
+   }
+  },
+  "idle": {
+   "plain": [
+    {
+     "t_s": 2,
+     "x_slower": 1.56,
+     "spikes": 1281,
+     "denormal_share": 0.0
+    },
+    {
+     "t_s": 4,
+     "x_slower": 1.82,
+     "spikes": 1311,
+     "denormal_share": 0.0
+    },
+    {
+     "t_s": 6,
+     "x_slower": 1.84,
+     "spikes": 1366,
+     "denormal_share": 0.002
+    },
+    {
+     "t_s": 8,
+     "x_slower": 1.73,
+     "spikes": 1292,
+     "denormal_share": 0.002
+    },
+    {
+     "t_s": 10,
+     "x_slower": 1.81,
+     "spikes": 1296,
+     "denormal_share": 0.002
+    },
+    {
+     "t_s": 12,
+     "x_slower": 1.83,
+     "spikes": 1343,
+     "denormal_share": 0.006
+    },
+    {
+     "t_s": 14,
+     "x_slower": 1.8,
+     "spikes": 1370,
+     "denormal_share": 0.002
+    },
+    {
+     "t_s": 16,
+     "x_slower": 1.75,
+     "spikes": 1312,
+     "denormal_share": 0.002
+    }
+   ],
+   "flush": [
+    {
+     "t_s": 2,
+     "x_slower": 1.79,
+     "spikes": 1281,
+     "denormal_share": 0.0
+    },
+    {
+     "t_s": 4,
+     "x_slower": 1.76,
+     "spikes": 1311,
+     "denormal_share": 0.0
+    },
+    {
+     "t_s": 6,
+     "x_slower": 1.82,
+     "spikes": 1366,
+     "denormal_share": 0.0
+    },
+    {
+     "t_s": 8,
+     "x_slower": 1.75,
+     "spikes": 1292,
+     "denormal_share": 0.0
+    },
+    {
+     "t_s": 10,
+     "x_slower": 1.76,
+     "spikes": 1296,
+     "denormal_share": 0.0
+    },
+    {
+     "t_s": 12,
+     "x_slower": 1.76,
+     "spikes": 1343,
+     "denormal_share": 0.0
+    },
+    {
+     "t_s": 14,
+     "x_slower": 1.72,
+     "spikes": 1370,
+     "denormal_share": 0.0
+    },
+    {
+     "t_s": 16,
+     "x_slower": 1.66,
+     "spikes": 1312,
+     "denormal_share": 0.0
+    }
+   ]
+  },
+  "job_memory": {
+   "control (server)": {
+    "peak_mb": 4373,
+    "peak_after_build_mb": 4046,
+    "rss_end_day5_mb": 3442,
+    "wall_s": 2454
+   },
+   "trim (server)": {
+    "peak_mb": 4350,
+    "peak_after_build_mb": 3978,
+    "rss_end_day5_mb": 3366,
+    "wall_s": 2628
+   },
+   "env (server)": {
+    "peak_mb": 4208,
+    "peak_after_build_mb": 3870,
+    "rss_end_day5_mb": 3280,
+    "wall_s": 2780
+   },
+   "masks dropped (PC)": {
+    "peak_mb": 2678,
+    "peak_after_build_mb": 1919,
+    "rss_end_day5_mb": 1054,
+    "wall_s": 5502
+   },
+   "lean2 (PC)": {
+    "peak_mb": 1736,
+    "peak_after_build_mb": 1553,
+    "rss_end_day5_mb": 1069,
+    "wall_s": 4819
+   },
+   "lean3 (PC)": {
+    "peak_mb": 1680,
+    "peak_after_build_mb": 1429,
+    "rss_end_day5_mb": 1017,
+    "wall_s": 3908
+   }
+  }
+ },
+ "projection": {
+  "rows": [
+   {
+    "region": "CA3",
+    "status": "MEASURED",
+    "cells": 9000,
+    "n_syn": 7962112,
+    "plastic_share": 0.94,
+    "note": "built, this ledger",
+    "in_full_brain": true,
+    "mb_current": 769.6,
+    "mb_live_only_current_format": 708.9,
+    "mb_lean_identical": 220.6,
+    "mb_lean_f32": 192.1
+   },
+   {
+    "region": "CA1",
+    "status": "MEASURED",
+    "cells": 1530,
+    "n_syn": 1968708,
+    "plastic_share": 0.0,
+    "note": "built, this ledger",
+    "in_full_brain": false,
+    "mb_current": 190.1,
+    "mb_live_only_current_format": 175.1,
+    "mb_lean_identical": 31.4,
+    "mb_lean_f32": 31.4
+   },
+   {
+    "region": "DG",
+    "status": "MEASURED",
+    "cells": 1680,
+    "n_syn": 481145,
+    "plastic_share": 0.0,
+    "note": "built, this ledger",
+    "in_full_brain": false,
+    "mb_current": 46.8,
+    "mb_live_only_current_format": 43.1,
+    "mb_lean_identical": 8.0,
+    "mb_lean_f32": 8.0
+   },
+   {
+    "region": "EC",
+    "status": "MEASURED",
+    "cells": 2522,
+    "n_syn": 301598,
+    "plastic_share": 0.0,
+    "note": "built, this ledger",
+    "in_full_brain": true,
+    "mb_current": 29.7,
+    "mb_live_only_current_format": 27.4,
+    "mb_lean_identical": 5.4,
+    "mb_lean_f32": 5.4
+   },
+   {
+    "region": "event input",
+    "status": "MEASURED",
+    "cells": 9180,
+    "n_syn": 21600,
+    "plastic_share": 0.0,
+    "note": "built, this ledger",
+    "in_full_brain": true,
+    "mb_current": 4.5,
+    "mb_live_only_current_format": 4.3,
+    "mb_lean_identical": 2.7,
+    "mb_lean_f32": 2.7
+   },
+   {
+    "region": "CA1 at function size",
+    "status": "ESTIMATE",
+    "cells": 10153,
+    "n_syn": 9698240,
+    "plastic_share": 0.697,
+    "note": "CA3 cells x rat CA1/CA3 (F0588, F0006), + 10% I; in-degree = measured CA3 mean; K 955",
+    "replaces": "CA1",
+    "in_full_brain": true,
+    "mb_current": 937.2,
+    "mb_live_only_current_format": 863.3,
+    "mb_lean_identical": 239.3,
+    "mb_lean_f32": 213.5
+   },
+   {
+    "region": "DG at 10 x EC",
+    "status": "ESTIMATE",
+    "cells": 13000,
+    "n_syn": 3330600,
+    "plastic_share": 0.697,
+    "note": "expansion at least 5 to 10 x EC II (roadmap size rule); K = measured EC->DG; K 256",
+    "replaces": "DG",
+    "in_full_brain": true,
+    "mb_current": 324.3,
+    "mb_live_only_current_format": 298.9,
+    "mb_lean_identical": 84.6,
+    "mb_lean_f32": 75.8
+   },
+   {
+    "region": "CA2",
+    "status": "ESTIMATE",
+    "cells": 900,
+    "n_syn": 859688,
+    "plastic_share": 0.697,
+    "note": "MINE: 10% of CA3; no source yet; K 955",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 83.1,
+    "mb_live_only_current_format": 76.5,
+    "mb_lean_identical": 21.2,
+    "mb_lean_f32": 18.9
+   },
+   {
+    "region": "Fear and threat (amygdala)",
+    "status": "ROADMAP",
+    "cells": 7300,
+    "n_syn": 1210000,
+    "plastic_share": 0.697,
+    "note": "roadmap: built elsewhere, 7,300 cells, 1.21 M synapses; K 166",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 118.5,
+    "mb_live_only_current_format": 109.3,
+    "mb_lean_identical": 31.4,
+    "mb_lean_f32": 28.2
+   },
+   {
+    "region": "Hearing",
+    "status": "ROADMAP",
+    "cells": 32684,
+    "n_syn": 5700000,
+    "plastic_share": 0.697,
+    "note": "roadmap: auditory spec v2.1, 5.7 M synapses; K 174",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 557.8,
+    "mb_live_only_current_format": 514.3,
+    "mb_lean_identical": 147.5,
+    "mb_lean_f32": 132.4
+   },
+   {
+    "region": "Touch, pain, body sense",
+    "status": "ESTIMATE",
+    "cells": 20000,
+    "n_syn": 6000000,
+    "plastic_share": 0.697,
+    "note": "default: roadmap not sized; K 300",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 583.4,
+    "mb_live_only_current_format": 537.6,
+    "mb_lean_identical": 151.6,
+    "mb_lean_f32": 135.6
+   },
+   {
+    "region": "Vision",
+    "status": "ESTIMATE",
+    "cells": 20000,
+    "n_syn": 6000000,
+    "plastic_share": 0.697,
+    "note": "default: roadmap not sized; K 300",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 583.4,
+    "mb_live_only_current_format": 537.6,
+    "mb_lean_identical": 151.6,
+    "mb_lean_f32": 135.6
+   },
+   {
+    "region": "Basal ganglia",
+    "status": "ESTIMATE",
+    "cells": 20000,
+    "n_syn": 6000000,
+    "plastic_share": 0.697,
+    "note": "default: roadmap not sized; K 300",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 583.4,
+    "mb_live_only_current_format": 537.6,
+    "mb_lean_identical": 151.6,
+    "mb_lean_f32": 135.6
+   },
+   {
+    "region": "Motor and body",
+    "status": "ESTIMATE",
+    "cells": 20000,
+    "n_syn": 6000000,
+    "plastic_share": 0.697,
+    "note": "default: roadmap not sized; K 300",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 583.4,
+    "mb_live_only_current_format": 537.6,
+    "mb_lean_identical": 151.6,
+    "mb_lean_f32": 135.6
+   },
+   {
+    "region": "Prefrontal, social, self",
+    "status": "ESTIMATE",
+    "cells": 20000,
+    "n_syn": 6000000,
+    "plastic_share": 0.697,
+    "note": "default: roadmap not sized; K 300",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 583.4,
+    "mb_live_only_current_format": 537.6,
+    "mb_lean_identical": 151.6,
+    "mb_lean_f32": 135.6
+   },
+   {
+    "region": "Language",
+    "status": "ESTIMATE",
+    "cells": 20000,
+    "n_syn": 6000000,
+    "plastic_share": 0.697,
+    "note": "default: roadmap not sized; K 300",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 583.4,
+    "mb_live_only_current_format": 537.6,
+    "mb_lean_identical": 151.6,
+    "mb_lean_f32": 135.6
+   },
+   {
+    "region": "Drives, sleep, body state",
+    "status": "ESTIMATE",
+    "cells": 20000,
+    "n_syn": 6000000,
+    "plastic_share": 0.697,
+    "note": "default: roadmap not sized; K 300",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 583.4,
+    "mb_live_only_current_format": 537.6,
+    "mb_lean_identical": 151.6,
+    "mb_lean_f32": 135.6
+   },
+   {
+    "region": "Smell and taste",
+    "status": "ESTIMATE",
+    "cells": 20000,
+    "n_syn": 6000000,
+    "plastic_share": 0.697,
+    "note": "default: roadmap not sized; K 300",
+    "replaces": null,
+    "in_full_brain": true,
+    "mb_current": 583.4,
+    "mb_live_only_current_format": 537.6,
+    "mb_lean_identical": 151.6,
+    "mb_lean_f32": 135.6
+   }
+  ],
+  "formats": {
+   "current": {
+    "measured_rows_mb": 1040.7,
+    "full_brain_mb": 7491.9,
+    "live_characters_32gb": 3,
+    "live_characters_64gb": 8,
+    "live_characters_32gb_built_regions_only": 22
+   },
+   "live_only_current_format": {
+    "measured_rows_mb": 958.8,
+    "full_brain_mb": 6903.8,
+    "live_characters_32gb": 4,
+    "live_characters_64gb": 8,
+    "live_characters_32gb_built_regions_only": 24
+   },
+   "lean_identical": {
+    "measured_rows_mb": 268.2,
+    "full_brain_mb": 1965.4,
+    "live_characters_32gb": 13,
+    "live_characters_64gb": 28,
+    "live_characters_32gb_built_regions_only": 54
+   },
+   "lean_f32": {
+    "measured_rows_mb": 239.6,
+    "full_brain_mb": 1753.9,
+    "live_characters_32gb": 14,
+    "live_characters_64gb": 30,
+    "live_characters_32gb_built_regions_only": 56
+   }
+  },
+  "assumptions": {
+   "process_overhead_mb": 300.0,
+   "os_reserve_gb": 2.0,
+   "ca3_mean_in_degree": 955,
+   "default_unsized_system": [
+    20000,
+    300
+   ],
+   "sleeping": "saved to disk, 0 GB RAM while asleep; the count fitting in RAM is then limited by how many are awake",
+   "disk_mb_per_sleeping_character": 222.7,
+   "disk_formula": "plastic synapses x 4 bytes + cells x 48 bytes (float32 weights and 6 state values; ESTIMATE, lossless float64 is about 2 x)"
+  },
+  "speed_estimate": {
+   "total_synapses": 77083838,
+   "updated_cells_now": 14732,
+   "updated_cells_full_brain": 235559,
+   "cells_ratio": 16.0,
+   "measured_built_circuit": {
+    "recall_exact": 2.71,
+    "recall_live_noise": 0.96,
+    "whole_job_exact_16_at_once": 3.99,
+    "whole_job_live_noise_16_at_once": 2.06
+   },
+   "full_brain_recall_one_core_exact": 43.3,
+   "full_brain_recall_one_core_live": 15.4,
+   "full_brain_recall_16_cores_live_ideal": 0.96,
+   "full_brain_job_one_core_exact": 63.8,
+   "full_brain_job_one_core_live": 32.9,
+   "full_brain_job_16_cores_live_ideal": 2.06,
+   "note": "ESTIMATE: scales with updated cells; assumes rates and noise like CA3 today in every region, and ideal parallel for the 16-core rows (no parallel code exists). Recall may need only the hippocampal cells, already 0.96 x. No GPU figure until measured. The 37 x and the 43 x figures are withdrawn"
+  }
+ }
+}

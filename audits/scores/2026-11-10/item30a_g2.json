@@ -1,0 +1,1745 @@
+{
+ "cases": [
+  {
+   "set": "K6",
+   "seed": 115,
+   "memory": "danger",
+   "g2": 0.99,
+   "high": false,
+   "core": 315,
+   "places": {
+    "n": 20,
+    "n_positive": 10,
+    "top3_share": 0.66,
+    "top3": [
+     {
+      "Q": 13,
+      "excess": 2.961,
+      "share": 0.369,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 11,
+      "excess": 1.654,
+      "share": 0.206,
+      "cores_at_Q": [
+       "bite",
+       "talk:mara"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 4,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 8,
+      "excess": 0.688,
+      "share": 0.086,
+      "cores_at_Q": [
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 4,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": 0.262,
+    "excess_median_q_with_shared": -0.09,
+    "excess_median_q_without": 0.159
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.333,
+    "excess_hz_per_cell": 2.053,
+    "shared_share_of_core": 0.492,
+    "shared_share_of_excess": 0.815,
+    "set3_top3rd_share_of_excess": 0.41,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 7.79,
+    "strong_from_other_cores_per_cell_not": 5.22
+   },
+   "overlap": null,
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 0.88,
+    "core_P_vs_il": 1.435,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.743,
+    "core_later_only_share": 0.257,
+    "overlap_other_test_core": 12
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 115,
+   "memory": "bite",
+   "g2": 0.945,
+   "high": false,
+   "core": 211,
+   "places": {
+    "n": 21,
+    "n_positive": 9,
+    "top3_share": 0.906,
+    "top3": [
+     {
+      "Q": 7,
+      "excess": 2.997,
+      "share": 0.599,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 5,
+      "excess": 1.312,
+      "share": 0.262,
+      "cores_at_Q": [
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 21,
+      "excess": 0.223,
+      "share": 0.045,
+      "cores_at_Q": [
+       "meal"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.131,
+    "excess_median_q_with_shared": -0.006,
+    "excess_median_q_without": -0.003
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.035,
+    "excess_hz_per_cell": 1.886,
+    "shared_share_of_core": 0.583,
+    "shared_share_of_excess": 0.82,
+    "set3_top3rd_share_of_excess": 0.53,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 7.55,
+    "strong_from_other_cores_per_cell_not": 4.95
+   },
+   "overlap": null,
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 0.963,
+    "core_P_vs_il": 1.384,
+    "n_mem_places": 3,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.848,
+    "core_later_only_share": 0.152,
+    "overlap_other_test_core": 11
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 116,
+   "memory": "danger",
+   "g2": 1.002,
+   "high": false,
+   "core": 275,
+   "places": {
+    "n": 20,
+    "n_positive": 12,
+    "top3_share": 0.81,
+    "top3": [
+     {
+      "Q": 11,
+      "excess": 3.148,
+      "share": 0.457,
+      "cores_at_Q": [
+       "bite",
+       "talk:mara"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 6,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 13,
+      "excess": 1.708,
+      "share": 0.248,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 3,
+      "excess": 0.721,
+      "share": 0.105,
+      "cores_at_Q": [
+       "sale",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 2,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": 0.053,
+    "excess_median_q_with_shared": 0.005,
+    "excess_median_q_without": 0.064
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.517,
+    "excess_hz_per_cell": 2.275,
+    "shared_share_of_core": 0.491,
+    "shared_share_of_excess": 0.815,
+    "set3_top3rd_share_of_excess": 0.452,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 6.21,
+    "strong_from_other_cores_per_cell_not": 4.28
+   },
+   "overlap": null,
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 0.821,
+    "core_P_vs_il": 1.604,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.796,
+    "core_later_only_share": 0.204,
+    "overlap_other_test_core": 9
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 116,
+   "memory": "bite",
+   "g2": 1.189,
+   "high": false,
+   "core": 227,
+   "places": {
+    "n": 21,
+    "n_positive": 15,
+    "top3_share": 0.613,
+    "top3": [
+     {
+      "Q": 7,
+      "excess": 1.989,
+      "share": 0.356,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 5,
+      "excess": 0.884,
+      "share": 0.158,
+      "cores_at_Q": [
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 19,
+      "excess": 0.557,
+      "share": 0.1,
+      "cores_at_Q": [
+       "meal"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 2,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.058,
+    "excess_median_q_with_shared": 0.104,
+    "excess_median_q_without": 0.072
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.497,
+    "excess_hz_per_cell": 2.088,
+    "shared_share_of_core": 0.568,
+    "shared_share_of_excess": 0.859,
+    "set3_top3rd_share_of_excess": 0.618,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 5.37,
+    "strong_from_other_cores_per_cell_not": 3.43
+   },
+   "overlap": null,
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 0.974,
+    "core_P_vs_il": 1.373,
+    "n_mem_places": 3,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.89,
+    "core_later_only_share": 0.11,
+    "overlap_other_test_core": 9
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 117,
+   "memory": "danger",
+   "g2": 1.186,
+   "high": false,
+   "core": 284,
+   "places": {
+    "n": 20,
+    "n_positive": 14,
+    "top3_share": 0.668,
+    "top3": [
+     {
+      "Q": 11,
+      "excess": 2.242,
+      "share": 0.246,
+      "cores_at_Q": [
+       "bite",
+       "talk:mara"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 7,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 13,
+      "excess": 2.162,
+      "share": 0.237,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 2,
+      "excess": 1.684,
+      "share": 0.185,
+      "cores_at_Q": [
+       "sale"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.162,
+    "excess_median_q_with_shared": 0.096,
+    "excess_median_q_without": 0.197
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.149,
+    "excess_hz_per_cell": 2.171,
+    "shared_share_of_core": 0.542,
+    "shared_share_of_excess": 0.848,
+    "set3_top3rd_share_of_excess": 0.417,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 6.12,
+    "strong_from_other_cores_per_cell_not": 3.9
+   },
+   "overlap": null,
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 0.833,
+    "core_P_vs_il": 1.556,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.831,
+    "core_later_only_share": 0.169,
+    "overlap_other_test_core": 12
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 117,
+   "memory": "bite",
+   "g2": 0.975,
+   "high": false,
+   "core": 240,
+   "places": {
+    "n": 21,
+    "n_positive": 12,
+    "top3_share": 0.843,
+    "top3": [
+     {
+      "Q": 7,
+      "excess": 1.932,
+      "share": 0.462,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 5,
+      "excess": 1.367,
+      "share": 0.327,
+      "cores_at_Q": [
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 16,
+      "excess": 0.224,
+      "share": 0.054,
+      "cores_at_Q": [
+       "sleep"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.273,
+    "excess_median_q_with_shared": 0.037,
+    "excess_median_q_without": 0.069
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.699,
+    "excess_hz_per_cell": 1.885,
+    "shared_share_of_core": 0.533,
+    "shared_share_of_excess": 0.772,
+    "set3_top3rd_share_of_excess": 0.51,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 6.35,
+    "strong_from_other_cores_per_cell_not": 4.47
+   },
+   "overlap": null,
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 1.081,
+    "core_P_vs_il": 1.563,
+    "n_mem_places": 3,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.8,
+    "core_later_only_share": 0.2,
+    "overlap_other_test_core": 10
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 118,
+   "memory": "danger",
+   "g2": 1.067,
+   "high": false,
+   "core": 272,
+   "places": {
+    "n": 20,
+    "n_positive": 14,
+    "top3_share": 0.748,
+    "top3": [
+     {
+      "Q": 13,
+      "excess": 2.94,
+      "share": 0.358,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 11,
+      "excess": 2.448,
+      "share": 0.298,
+      "cores_at_Q": [
+       "bite",
+       "talk:mara"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 7,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 20,
+      "excess": 0.749,
+      "share": 0.091,
+      "cores_at_Q": [
+       "talk:gerd"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.2,
+    "excess_median_q_with_shared": -0.002,
+    "excess_median_q_without": 0.12
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.498,
+    "excess_hz_per_cell": 2.517,
+    "shared_share_of_core": 0.566,
+    "shared_share_of_excess": 0.807,
+    "set3_top3rd_share_of_excess": 0.364,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 8.12,
+    "strong_from_other_cores_per_cell_not": 5.87
+   },
+   "overlap": null,
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 0.85,
+    "core_P_vs_il": 1.384,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.816,
+    "core_later_only_share": 0.184,
+    "overlap_other_test_core": 14
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 118,
+   "memory": "bite",
+   "g2": 1.059,
+   "high": false,
+   "core": 230,
+   "places": {
+    "n": 21,
+    "n_positive": 16,
+    "top3_share": 0.81,
+    "top3": [
+     {
+      "Q": 7,
+      "excess": 3.724,
+      "share": 0.465,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 5,
+      "excess": 2.358,
+      "share": 0.294,
+      "cores_at_Q": [
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 2,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 3,
+      "excess": 0.405,
+      "share": 0.051,
+      "cores_at_Q": [
+       "sale",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 2,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": 0.122,
+    "excess_median_q_with_shared": 0.122,
+    "excess_median_q_without": 0.046
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.092,
+    "excess_hz_per_cell": 1.916,
+    "shared_share_of_core": 0.548,
+    "shared_share_of_excess": 0.75,
+    "set3_top3rd_share_of_excess": 0.451,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 7.19,
+    "strong_from_other_cores_per_cell_not": 4.85
+   },
+   "overlap": null,
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 1.027,
+    "core_P_vs_il": 1.375,
+    "n_mem_places": 3,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.857,
+    "core_later_only_share": 0.143,
+    "overlap_other_test_core": 14
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 119,
+   "memory": "danger",
+   "g2": 0.993,
+   "high": false,
+   "core": 271,
+   "places": {
+    "n": 20,
+    "n_positive": 11,
+    "top3_share": 0.776,
+    "top3": [
+     {
+      "Q": 11,
+      "excess": 1.754,
+      "share": 0.364,
+      "cores_at_Q": [
+       "bite",
+       "talk:mara"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 9,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 13,
+      "excess": 1.621,
+      "share": 0.336,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 22,
+      "excess": 0.367,
+      "share": 0.076,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.218,
+    "excess_median_q_with_shared": -0.016,
+    "excess_median_q_without": 0.126
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 2.691,
+    "excess_hz_per_cell": 1.572,
+    "shared_share_of_core": 0.528,
+    "shared_share_of_excess": 0.85,
+    "set3_top3rd_share_of_excess": 0.4,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 5.17,
+    "strong_from_other_cores_per_cell_not": 3.32
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": 0.189,
+    "top3_overlap": [
+     0.324,
+     NaN,
+     0.352
+    ],
+    "median_overlap": 0.304
+   },
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 0.826,
+    "core_P_vs_il": 1.36,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.897,
+    "core_later_only_share": 0.1,
+    "overlap_other_test_core": 15
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 119,
+   "memory": "bite",
+   "g2": 1.355,
+   "high": true,
+   "core": 252,
+   "places": {
+    "n": 21,
+    "n_positive": 14,
+    "top3_share": 0.687,
+    "top3": [
+     {
+      "Q": 7,
+      "excess": 2.101,
+      "share": 0.326,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 5,
+      "excess": 1.872,
+      "share": 0.29,
+      "cores_at_Q": [
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 16,
+      "excess": 0.457,
+      "share": 0.071,
+      "cores_at_Q": [
+       "sleep"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.031,
+    "excess_median_q_with_shared": 0.114,
+    "excess_median_q_without": 0.13
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.923,
+    "excess_hz_per_cell": 2.404,
+    "shared_share_of_core": 0.528,
+    "shared_share_of_excess": 0.744,
+    "set3_top3rd_share_of_excess": 0.487,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 6.21,
+    "strong_from_other_cores_per_cell_not": 4.6
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": 0.3,
+    "top3_overlap": [
+     NaN,
+     0.598,
+     0.285
+    ],
+    "median_overlap": 0.252
+   },
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 1.072,
+    "core_P_vs_il": 1.515,
+    "n_mem_places": 3,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.877,
+    "core_later_only_share": 0.123,
+    "overlap_other_test_core": 13
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 120,
+   "memory": "danger",
+   "g2": 0.569,
+   "high": false,
+   "core": 301,
+   "places": {
+    "n": 20,
+    "n_positive": 4,
+    "top3_share": 0.983,
+    "top3": [
+     {
+      "Q": 13,
+      "excess": 1.57,
+      "share": 0.442,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 11,
+      "excess": 1.434,
+      "share": 0.403,
+      "cores_at_Q": [
+       "bite",
+       "talk:mara"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 7,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 9,
+      "excess": 0.491,
+      "share": 0.138,
+      "cores_at_Q": [
+       "talk:mara",
+       "talk:osric"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.021,
+    "excess_median_q_with_shared": -0.121,
+    "excess_median_q_without": -0.073
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 2.664,
+    "excess_hz_per_cell": 1.441,
+    "shared_share_of_core": 0.492,
+    "shared_share_of_excess": 0.868,
+    "set3_top3rd_share_of_excess": 0.354,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 5.09,
+    "strong_from_other_cores_per_cell_not": 3.12
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": -0.24,
+    "top3_overlap": [
+     NaN,
+     0.307,
+     0.309
+    ],
+    "median_overlap": 0.269
+   },
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 0.923,
+    "core_P_vs_il": 1.224,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.774,
+    "core_later_only_share": 0.226,
+    "overlap_other_test_core": 9
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 120,
+   "memory": "bite",
+   "g2": 0.953,
+   "high": false,
+   "core": 233,
+   "places": {
+    "n": 21,
+    "n_positive": 10,
+    "top3_share": 0.937,
+    "top3": [
+     {
+      "Q": 7,
+      "excess": 2.215,
+      "share": 0.473,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 5,
+      "excess": 1.955,
+      "share": 0.418,
+      "cores_at_Q": [
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 2,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 16,
+      "excess": 0.214,
+      "share": 0.046,
+      "cores_at_Q": [
+       "sleep"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.488,
+    "excess_median_q_with_shared": -0.055,
+    "excess_median_q_without": 0.067
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.791,
+    "excess_hz_per_cell": 2.314,
+    "shared_share_of_core": 0.609,
+    "shared_share_of_excess": 0.833,
+    "set3_top3rd_share_of_excess": 0.518,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 5.98,
+    "strong_from_other_cores_per_cell_not": 4.32
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": 0.525,
+    "top3_overlap": [
+     NaN,
+     0.657,
+     0.279
+    ],
+    "median_overlap": 0.244
+   },
+   "world": 1001,
+   "extra": {
+    "core_vs_il": 0.943,
+    "core_P_vs_il": 1.716,
+    "n_mem_places": 3,
+    "main_place_visit_share": 0.556,
+    "n_mem_visits": 9,
+    "core_first_visit_share": 0.867,
+    "core_later_only_share": 0.133,
+    "overlap_other_test_core": 8
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 115,
+   "memory": "danger",
+   "g2": 1.255,
+   "high": true,
+   "core": 267,
+   "places": {
+    "n": 20,
+    "n_positive": 10,
+    "top3_share": 0.696,
+    "top3": [
+     {
+      "Q": 8,
+      "excess": 3.649,
+      "share": 0.342,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 7,
+      "excess": 2.511,
+      "share": 0.235,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 14,
+      "excess": 1.274,
+      "share": 0.119,
+      "cores_at_Q": [
+       "sleep"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.517,
+    "excess_median_q_with_shared": -0.086,
+    "excess_median_q_without": 0.516
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 1.82,
+    "excess_hz_per_cell": 0.737,
+    "shared_share_of_core": 0.524,
+    "shared_share_of_excess": 0.791,
+    "set3_top3rd_share_of_excess": 0.382,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 7.33,
+    "strong_from_other_cores_per_cell_not": 4.24
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": 0.285,
+    "top3_overlap": [
+     0.261,
+     NaN,
+     0.284
+    ],
+    "median_overlap": 0.257
+   },
+   "world": 1170,
+   "extra": {
+    "core_vs_il": 0.827,
+    "core_P_vs_il": 1.646,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.5,
+    "n_mem_visits": 10,
+    "core_first_visit_share": 0.843,
+    "core_later_only_share": 0.157,
+    "overlap_other_test_core": 6
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 115,
+   "memory": "bite",
+   "g2": 1.245,
+   "high": false,
+   "core": 221,
+   "places": {
+    "n": 22,
+    "n_positive": 16,
+    "top3_share": 0.76,
+    "top3": [
+     {
+      "Q": 5,
+      "excess": 1.878,
+      "share": 0.514,
+      "cores_at_Q": [
+       "meal",
+       "sleep",
+       "talk:mara",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 12,
+      "excess": 0.452,
+      "share": 0.124,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 13,
+      "excess": 0.443,
+      "share": 0.121,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.33,
+    "excess_median_q_with_shared": 0.012,
+    "excess_median_q_without": 0.061
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.575,
+    "excess_hz_per_cell": 1.732,
+    "shared_share_of_core": 0.317,
+    "shared_share_of_excess": 0.521,
+    "set3_top3rd_share_of_excess": 0.282,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 4.49,
+    "strong_from_other_cores_per_cell_not": 2.65
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": 0.36,
+    "top3_overlap": [
+     0.526,
+     NaN,
+     NaN
+    ],
+    "median_overlap": 0.241
+   },
+   "world": 1170,
+   "extra": {
+    "core_vs_il": 0.906,
+    "core_P_vs_il": 1.492,
+    "n_mem_places": 2,
+    "main_place_visit_share": 0.667,
+    "n_mem_visits": 6,
+    "core_first_visit_share": 0.76,
+    "core_later_only_share": 0.235,
+    "overlap_other_test_core": 6
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 116,
+   "memory": "danger",
+   "g2": 1.891,
+   "high": true,
+   "core": 260,
+   "places": {
+    "n": 20,
+    "n_positive": 16,
+    "top3_share": 0.654,
+    "top3": [
+     {
+      "Q": 7,
+      "excess": 3.745,
+      "share": 0.314,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 8,
+      "excess": 2.411,
+      "share": 0.202,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 14,
+      "excess": 1.633,
+      "share": 0.137,
+      "cores_at_Q": [
+       "sleep"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.504,
+    "excess_median_q_with_shared": 0.111,
+    "excess_median_q_without": 0.473
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 2.705,
+    "excess_hz_per_cell": 1.9,
+    "shared_share_of_core": 0.562,
+    "shared_share_of_excess": 0.935,
+    "set3_top3rd_share_of_excess": 0.237,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 6.81,
+    "strong_from_other_cores_per_cell_not": 3.59
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": 0.606,
+    "top3_overlap": [
+     NaN,
+     0.276,
+     0.276
+    ],
+    "median_overlap": 0.243
+   },
+   "world": 1170,
+   "extra": {
+    "core_vs_il": 0.867,
+    "core_P_vs_il": 1.633,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.5,
+    "n_mem_visits": 10,
+    "core_first_visit_share": 0.877,
+    "core_later_only_share": 0.123,
+    "overlap_other_test_core": 11
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 116,
+   "memory": "bite",
+   "g2": 1.023,
+   "high": false,
+   "core": 222,
+   "places": {
+    "n": 22,
+    "n_positive": 15,
+    "top3_share": 0.689,
+    "top3": [
+     {
+      "Q": 5,
+      "excess": 1.164,
+      "share": 0.549,
+      "cores_at_Q": [
+       "meal",
+       "sleep",
+       "talk:mara",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 4,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 1,
+      "excess": 0.176,
+      "share": 0.083,
+      "cores_at_Q": [
+       "danger",
+       "sale",
+       "sleep",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 11,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 14,
+      "excess": 0.122,
+      "share": 0.057,
+      "cores_at_Q": [
+       "sleep"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": 0.31,
+    "excess_median_q_with_shared": 0.051,
+    "excess_median_q_without": 0.027
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 2.77,
+    "excess_hz_per_cell": 1.325,
+    "shared_share_of_core": 0.405,
+    "shared_share_of_excess": 0.66,
+    "set3_top3rd_share_of_excess": 0.361,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 3.48,
+    "strong_from_other_cores_per_cell_not": 1.79
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": -0.141,
+    "top3_overlap": [
+     0.503,
+     0.11,
+     0.333
+    ],
+    "median_overlap": 0.235
+   },
+   "world": 1170,
+   "extra": {
+    "core_vs_il": 0.961,
+    "core_P_vs_il": 1.137,
+    "n_mem_places": 2,
+    "main_place_visit_share": 0.667,
+    "n_mem_visits": 6,
+    "core_first_visit_share": 0.743,
+    "core_later_only_share": 0.252,
+    "overlap_other_test_core": 10
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 117,
+   "memory": "danger",
+   "g2": 1.569,
+   "high": true,
+   "core": 285,
+   "places": {
+    "n": 20,
+    "n_positive": 15,
+    "top3_share": 0.628,
+    "top3": [
+     {
+      "Q": 8,
+      "excess": 3.136,
+      "share": 0.296,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 7,
+      "excess": 2.38,
+      "share": 0.224,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 14,
+      "excess": 1.146,
+      "share": 0.108,
+      "cores_at_Q": [
+       "sleep"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.537,
+    "excess_median_q_with_shared": -0.01,
+    "excess_median_q_without": 0.27
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 2.14,
+    "excess_hz_per_cell": 1.033,
+    "shared_share_of_core": 0.544,
+    "shared_share_of_excess": 0.907,
+    "set3_top3rd_share_of_excess": 0.133,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 6.19,
+    "strong_from_other_cores_per_cell_not": 3.48
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": 0.232,
+    "top3_overlap": [
+     0.248,
+     NaN,
+     0.315
+    ],
+    "median_overlap": 0.254
+   },
+   "world": 1170,
+   "extra": {
+    "core_vs_il": 0.836,
+    "core_P_vs_il": 1.394,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.5,
+    "n_mem_visits": 10,
+    "core_first_visit_share": 0.898,
+    "core_later_only_share": 0.102,
+    "overlap_other_test_core": 9
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 117,
+   "memory": "bite",
+   "g2": 1.127,
+   "high": false,
+   "core": 230,
+   "places": {
+    "n": 22,
+    "n_positive": 14,
+    "top3_share": 0.691,
+    "top3": [
+     {
+      "Q": 5,
+      "excess": 0.84,
+      "share": 0.439,
+      "cores_at_Q": [
+       "meal",
+       "sleep",
+       "talk:mara",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 3,
+      "excess": 0.25,
+      "share": 0.131,
+      "cores_at_Q": [
+       "talk:osric"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 22,
+      "excess": 0.23,
+      "share": 0.12,
+      "cores_at_Q": [
+       "sale",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": 0.08,
+    "excess_median_q_with_shared": 0.029,
+    "excess_median_q_without": 0.011
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.151,
+    "excess_hz_per_cell": 1.236,
+    "shared_share_of_core": 0.37,
+    "shared_share_of_excess": 0.587,
+    "set3_top3rd_share_of_excess": 0.31,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 3.47,
+    "strong_from_other_cores_per_cell_not": 1.99
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": 0.187,
+    "top3_overlap": [
+     0.487,
+     0.338,
+     0.246
+    ],
+    "median_overlap": 0.233
+   },
+   "world": 1170,
+   "extra": {
+    "core_vs_il": 1.027,
+    "core_P_vs_il": 1.232,
+    "n_mem_places": 2,
+    "main_place_visit_share": 0.667,
+    "n_mem_visits": 6,
+    "core_first_visit_share": 0.739,
+    "core_later_only_share": 0.257,
+    "overlap_other_test_core": 8
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 118,
+   "memory": "danger",
+   "g2": 1.395,
+   "high": true,
+   "core": 244,
+   "places": {
+    "n": 20,
+    "n_positive": 15,
+    "top3_share": 0.545,
+    "top3": [
+     {
+      "Q": 8,
+      "excess": 4.725,
+      "share": 0.266,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 7,
+      "excess": 2.55,
+      "share": 0.144,
+      "cores_at_Q": [],
+      "danger_cells_shared_with_cores_at_Q": 0,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 17,
+      "excess": 2.4,
+      "share": 0.135,
+      "cores_at_Q": [
+       "talk:mara"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 2,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": -0.235,
+    "excess_median_q_with_shared": 0.106,
+    "excess_median_q_without": 0.373
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 2.613,
+    "excess_hz_per_cell": 1.714,
+    "shared_share_of_core": 0.611,
+    "shared_share_of_excess": 0.855,
+    "set3_top3rd_share_of_excess": 0.426,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 7.67,
+    "strong_from_other_cores_per_cell_not": 4.48
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": 0.076,
+    "top3_overlap": [
+     0.259,
+     NaN,
+     0.157
+    ],
+    "median_overlap": 0.24
+   },
+   "world": 1170,
+   "extra": {
+    "core_vs_il": 0.753,
+    "core_P_vs_il": 2.074,
+    "n_mem_places": 4,
+    "main_place_visit_share": 0.5,
+    "n_mem_visits": 10,
+    "core_first_visit_share": 0.873,
+    "core_later_only_share": 0.127,
+    "overlap_other_test_core": 10
+   }
+  },
+  {
+   "set": "K6",
+   "seed": 118,
+   "memory": "bite",
+   "g2": 1.319,
+   "high": true,
+   "core": 238,
+   "places": {
+    "n": 22,
+    "n_positive": 19,
+    "top3_share": 0.369,
+    "top3": [
+     {
+      "Q": 5,
+      "excess": 0.495,
+      "share": 0.223,
+      "cores_at_Q": [
+       "meal",
+       "sleep",
+       "talk:mara",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 1,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 19,
+      "excess": 0.169,
+      "share": 0.076,
+      "cores_at_Q": [
+       "meal",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 7,
+      "same_memory_core_at_Q": false
+     },
+     {
+      "Q": 11,
+      "excess": 0.156,
+      "share": 0.07,
+      "cores_at_Q": [
+       "meal",
+       "talk:nell"
+      ],
+      "danger_cells_shared_with_cores_at_Q": 3,
+      "same_memory_core_at_Q": false
+     }
+    ],
+    "spearman_excess_vs_shared": 0.135,
+    "excess_median_q_with_shared": 0.135,
+    "excess_median_q_without": 0.064
+   },
+   "cells": {
+    "proxy_ratio_d5_d1": 3.193,
+    "excess_hz_per_cell": 1.771,
+    "shared_share_of_core": 0.357,
+    "shared_share_of_excess": 0.656,
+    "set3_top3rd_share_of_excess": 0.431,
+    "set3_gain_median": 1.0,
+    "strong_from_other_cores_per_cell_shared": 5.05,
+    "strong_from_other_cores_per_cell_not": 2.31
+   },
+   "overlap": {
+    "spearman_excess_vs_overlap": -0.259,
+    "top3_overlap": [
+     0.506,
+     0.131,
+     0.224
+    ],
+    "median_overlap": 0.227
+   },
+   "world": 1170,
+   "extra": {
+    "core_vs_il": 0.996,
+    "core_P_vs_il": 1.508,
+    "n_mem_places": 2,
+    "main_place_visit_share": 0.667,
+    "n_mem_visits": 6,
+    "core_first_visit_share": 0.739,
+    "core_later_only_share": 0.252,
+    "overlap_other_test_core": 7
+   }
+  }
+ ],
+ "separation": {
+  "core_vs_il": {
+   "fail": [
+    0.753,
+    0.827,
+    0.836,
+    0.867,
+    0.996,
+    1.072
+   ],
+   "pass_median": 0.933,
+   "pass_range": [
+    0.821,
+    1.081
+   ],
+   "best_split": {
+    "exceptions": 5,
+    "threshold": 0.753,
+    "rule": "high when <="
+   }
+  },
+  "core_P_vs_il": {
+   "fail": [
+    1.394,
+    1.508,
+    1.515,
+    1.633,
+    1.646,
+    2.074
+   ],
+   "pass_median": 1.384,
+   "pass_range": [
+    1.137,
+    1.716
+   ],
+   "best_split": {
+    "exceptions": 4,
+    "threshold": 1.633,
+    "rule": "high when >="
+   }
+  },
+  "n_mem_places": {
+   "fail": [
+    2,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "pass_median": 3.0,
+   "pass_range": [
+    2,
+    4
+   ],
+   "best_split": {
+    "exceptions": 8,
+    "threshold": 2,
+    "rule": "high when <="
+   }
+  },
+  "main_place_visit_share": {
+   "fail": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.556,
+    0.667
+   ],
+   "pass_median": 0.556,
+   "pass_range": [
+    0.556,
+    0.667
+   ],
+   "best_split": {
+    "exceptions": 2,
+    "threshold": 0.5,
+    "rule": "high when <="
+   }
+  },
+  "core_later_only_share": {
+   "fail": [
+    0.102,
+    0.123,
+    0.123,
+    0.127,
+    0.157,
+    0.252
+   ],
+   "pass_median": 0.192,
+   "pass_range": [
+    0.1,
+    0.257
+   ],
+   "best_split": {
+    "exceptions": 4,
+    "threshold": 0.127,
+    "rule": "high when <="
+   }
+  },
+  "core_first_visit_share": {
+   "fail": [
+    0.739,
+    0.843,
+    0.873,
+    0.877,
+    0.877,
+    0.898
+   ],
+   "pass_median": 0.808,
+   "pass_range": [
+    0.739,
+    0.897
+   ],
+   "best_split": {
+    "exceptions": 4,
+    "threshold": 0.873,
+    "rule": "high when >="
+   }
+  },
+  "overlap_other_test_core": {
+   "fail": [
+    6,
+    7,
+    9,
+    10,
+    11,
+    13
+   ],
+   "pass_median": 10.0,
+   "pass_range": [
+    6,
+    15
+   ],
+   "best_split": {
+    "exceptions": 5,
+    "threshold": 7,
+    "rule": "high when <="
+   }
+  },
+  "shared_share_of_core": {
+   "fail": [
+    0.357,
+    0.524,
+    0.528,
+    0.544,
+    0.562,
+    0.611
+   ],
+   "pass_median": 0.53,
+   "pass_range": [
+    0.317,
+    0.609
+   ],
+   "best_split": {
+    "exceptions": 5,
+    "threshold": 0.611,
+    "rule": "high when >="
+   }
+  },
+  "shared_share_of_excess": {
+   "fail": [
+    0.656,
+    0.744,
+    0.791,
+    0.855,
+    0.907,
+    0.935
+   ],
+   "pass_median": 0.815,
+   "pass_range": [
+    0.521,
+    0.868
+   ],
+   "best_split": {
+    "exceptions": 4,
+    "threshold": 0.907,
+    "rule": "high when >="
+   }
+  },
+  "proxy_ratio_d5_d1": {
+   "fail": [
+    1.82,
+    2.14,
+    2.613,
+    2.705,
+    3.193,
+    3.923
+   ],
+   "pass_median": 3.242,
+   "pass_range": [
+    2.664,
+    3.791
+   ],
+   "best_split": {
+    "exceptions": 3,
+    "threshold": 2.613,
+    "rule": "high when <="
+   }
+  },
+  "set3_gain_median": {
+   "fail": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pass_median": 1.0,
+   "pass_range": [
+    1.0,
+    1.0
+   ],
+   "best_split": {
+    "exceptions": 14,
+    "threshold": 1.0,
+    "rule": "high when >="
+   }
+  },
+  "top3_share": {
+   "fail": [
+    0.369,
+    0.545,
+    0.628,
+    0.654,
+    0.687,
+    0.696
+   ],
+   "pass_median": 0.768,
+   "pass_range": [
+    0.613,
+    0.983
+   ],
+   "best_split": {
+    "exceptions": 3,
+    "threshold": 0.654,
+    "rule": "high when <="
+   }
+  },
+  "median_overlap": {
+   "fail": [
+    0.227,
+    0.24,
+    0.243,
+    0.252,
+    0.254,
+    0.257
+   ],
+   "pass_median": 0.242,
+   "pass_range": [
+    0.233,
+    0.304
+   ],
+   "best_split": {
+    "exceptions": 4,
+    "threshold": 0.257,
+    "rule": "high when <="
+   }
+  }
+ },
+ "n_fail": 6,
+ "n_pass": 14
+}

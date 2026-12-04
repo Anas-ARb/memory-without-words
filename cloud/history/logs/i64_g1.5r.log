@@ -1,0 +1,30 @@
+09:06:42 [i64_g1.5r] begin: expected 100 min, hard limit 200 min (until 12:26)
+created neura-1 159.69.125.19
+09:07:40 watchdog installed: active; token present
+09:07:42 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+09:09:36 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+09:09:37 neura-1 ready at 159.69.125.19 (about 0.25 EUR an hour until 'down')
+09:09:40 [i64_g1.5r] server up; deadline written on the server
+83a16e4c770f6ec617fa006c88991eb6194911a8
+manifest.json
+w1001.pkl
+w1170.pkl
+16
+1
+09:11:03 [i64_g1.5r] i64_g1.5r running (commit 83a16e4c770f6ec617fa006c88991eb6194911a8)
+09:11:03 [i64_g1.5r] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 10:59 (0.50 EUR)
+09:20:00 [i64_g1.5r] projection after first units: finish about 10:01, about 0.27 EUR (cap 10:59; slowest unit 8.3 min)
+DONE: Item 64 rerun G=1.5 finished (4 jobs)
+10:09:59 [i64_g1.5r] pulled i64_g1.5r home into /d/PP/cell-place-memory-a0/results/i64_g1.5r_cloud/results (try 1)
+10:09:59 [i64_g1.5r] i64_g1.5r done
+10:09:59 [i64_g1.5r] exit code 0 after 63 min: bringing results home and the server down
+10:09:59 [i64_g1.5r] results already home; duplicate copies skipped
+10:10:01 bringing results, audits and run copies home
+10:10:17 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+10:10:17 refreshing the snapshot
+snapshot 458201803 (1 older removed)
+deleted neura-1
+10:11:41 deleted; billing stopped (snapshot kept for the next 'up')
+10:11:41 [i64_g1.5r] server gone; billing stopped
+10:11:41 [i64_g1.5r] job time 1.05 h, about 0.26 EUR at 0.2452 EUR/h

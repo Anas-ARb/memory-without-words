@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "upload_type": "dataset",
+    "title": "Memory Without Words: a spiking hippocampus model. Progress report (December 2026) and proof pack",
+    "creators": [{"name": "Albearoti, Anas M"}],
+    "description": "<p><b>Experimental work in progress, not a finished result.</b> Progress report and proof pack for a spiking model of the hippocampus (EC, dentate gyrus, CA3 with interneurons, CA1) that lives simulated days, forms memory traces with no labels, and is asked to recall them from a place cue.</p><p>The pack holds every test declaration (written and committed before the run), every report and score file, git evidence of their order, the raw saved outputs behind the headline results table, and a stand-alone script (Python and numpy) that recomputes that table and prints MATCH or DIFFERENT for each number. SHA-256 fingerprints cover every file.</p><p>These are results from a computer model, not from a brain. Small samples: 2 simulated worlds, 3 to 9 seeds per test. The model code is not included in this version. Contact: <a href=\"https://www.linkedin.com/in/anas-albearoti\">linkedin.com/in/anas-albearoti</a>.</p><p><b>Use of AI.</b> Claude (Anthropic; Opus and Sonnet models via Claude Code) wrote the model code, ran the simulations, scored them and drafted the reports; a separate Claude session reviewed each report; Gemini (Google) and Claude agents searched the literature, with each value logged against its source in the fact table. The author chose the questions, targets, budget and scope, approved each test, and takes full responsibility. No AI is listed as an author. No number is written by an AI from memory: each is computed from a saved simulation run by a script fixed before the data existed.</p>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["hippocampus", "CA3", "spiking neural network", "episodic memory", "pattern completion", "preregistration", "computational neuroscience"],
+    "prereserve_doi": true
+  }
+}

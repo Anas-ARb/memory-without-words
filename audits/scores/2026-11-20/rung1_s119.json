@@ -1,0 +1,132 @@
+{
+ "day": 5,
+ "core_sizes": {
+  "danger@1": 287,
+  "meal@19": 103,
+  "talk:nell@19": 33,
+  "bite@4": 247,
+  "talk:gerd@4": 36,
+  "talk:mara@17": 15,
+  "meal@0": 60,
+  "talk:nell@1": 46,
+  "meal@5": 39,
+  "talk:nell@5": 33,
+  "talk:mara@5": 32,
+  "bite@23": 92,
+  "talk:mara@23": 12,
+  "sale@22": 65,
+  "meal@11": 46,
+  "sale@1": 56,
+  "talk:nell@20": 24,
+  "talk:nell@16": 14,
+  "danger@6": 80,
+  "talk:nell@22": 7,
+  "sale@9": 27,
+  "talk:osric@3": 14,
+  "sleep@2": 15,
+  "sleep@1": 31,
+  "sleep@14": 14,
+  "sleep@5": 24,
+  "talk:nell@11": 19,
+  "danger@9": 85,
+  "danger@21": 109
+ },
+ "variants": {
+  "A_kicks": {
+   "adapt_path": [
+    {
+     "step": 0,
+     "inh": 0.3,
+     "v_shift": 0.0,
+     "max_bin_frac": 0.0254
+    },
+    {
+     "step": 1,
+     "inh": 0.24,
+     "v_shift": 0.5,
+     "max_bin_frac": 0.0296
+    },
+    {
+     "step": 2,
+     "inh": 0.192,
+     "v_shift": 1.0,
+     "max_bin_frac": 0.0274
+    },
+    {
+     "step": 3,
+     "inh": 0.1536,
+     "v_shift": 1.5,
+     "max_bin_frac": 0.0389
+    },
+    {
+     "step": 4,
+     "inh": 0.1229,
+     "v_shift": 2.0,
+     "max_bin_frac": 0.0413
+    }
+   ],
+   "in_band": true,
+   "final_inh": 0.1229,
+   "final_v_shift": 2.0,
+   "n_bins": 1000,
+   "bins_over_10pct": 0,
+   "bins_over_30pct": 0,
+   "bin_frac_q50_90_99_max": [
+    0.0168,
+    0.017,
+    0.0173,
+    0.0475
+   ],
+   "replay_bins": {
+    "bite": 0,
+    "danger": 0
+   },
+   "ignites": {},
+   "neutral_ignites": {},
+   "core_share_active_of_core_mean": null,
+   "core_share_of_burst_cells_mean": null
+  },
+  "B_synaptic": {
+   "adapt_path": [
+    {
+     "step": 0,
+     "inh": 0.3,
+     "v_shift": 0.0,
+     "max_bin_frac": 0.0227
+    },
+    {
+     "step": 1,
+     "inh": 0.24,
+     "v_shift": 0.5,
+     "max_bin_frac": 0.0356
+    },
+    {
+     "step": 2,
+     "inh": 0.192,
+     "v_shift": 1.0,
+     "max_bin_frac": 0.0454
+    }
+   ],
+   "in_band": true,
+   "final_inh": 0.192,
+   "final_v_shift": 1.0,
+   "n_bins": 1000,
+   "bins_over_10pct": 0,
+   "bins_over_30pct": 0,
+   "bin_frac_q50_90_99_max": [
+    0.014,
+    0.0144,
+    0.0213,
+    0.0454
+   ],
+   "replay_bins": {
+    "bite": 0,
+    "danger": 0
+   },
+   "ignites": {},
+   "neutral_ignites": {},
+   "core_share_active_of_core_mean": null,
+   "core_share_of_burst_cells_mean": null
+  }
+ }
+}

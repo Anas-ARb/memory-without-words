@@ -1,0 +1,38 @@
+12:27:40 [i32] begin: expected 360 min, hard limit 720 min (until 00:27)
+12:27:40 [i32] stage-a0 has uncommitted changes: refusing
+12:27:40 [i32] exit code 3 after 0 min: bringing results home and the server down
+12:27:41 [i32] server gone; billing stopped
+12:27:41 [i32] job time 0.00 h, about 0.00 EUR at 0.2452 EUR/h
+12:29:19 [i32] begin: expected 400 min, hard limit 800 min (until 01:49)
+preflight: only 2.8 GB free on the PC (need 4): refusing (logs in /tmp/tmp.2ZefGHbZH7)
+12:29:21 [i32] preflight smoke from the clean export failed: refusing (see /d/PP/neura-cloud/i32.log)
+12:29:21 [i32] exit code 7 after 0 min: bringing results home and the server down
+12:29:22 [i32] server gone; billing stopped
+12:29:22 [i32] job time 0.00 h, about 0.00 EUR at 0.2452 EUR/h
+12:30:30 [i32] begin: expected 400 min, hard limit 800 min (until 01:50)
+12:30:31 [i32] PC has only 3.2 GB free (owner rule 08:31: do not load the PC): the 1% smokes run on the server from the same clean export, before the wave (a0/i32_cloud.sh)
+created neura-1 138.201.189.55
+12:31:25 watchdog installed: active; token present
+12:31:27 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+12:35:58 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+12:35:59 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+12:36:02 [i32] server up; deadline written on the server
+b0b51eee79ed18cba703f01cd1b724aa6b399537
+1
+12:38:07 [i32] i32 running (commit b0b51eee79ed18cba703f01cd1b724aa6b399537)
+12:38:07 [i32] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 20:29 (2.0 EUR)
+12:50:03 [i32] projection after first units: finish about 13:37, about 0.32 EUR (cap 20:29; slowest unit 9.6 min)
+DONE: Item 32 finished (states removed)
+14:41:27 [i32] pulled i32 home without states (try 1)
+14:41:27 [i32] i32 done
+14:41:27 [i32] exit code 0 after 130 min: bringing results home and the server down
+14:41:27 [i32] results already home; duplicate copies skipped
+14:41:30 bringing results, audits and run copies home
+14:41:54 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+14:41:54 refreshing the snapshot
+snapshot 454497974 (1 older removed)
+deleted neura-1
+14:44:07 deleted; billing stopped (snapshot kept for the next 'up')
+14:44:07 [i32] server gone; billing stopped
+14:44:07 [i32] job time 2.17 h, about 0.53 EUR at 0.2452 EUR/h

@@ -1,0 +1,11 @@
+{
+ "mode": "plain",
+ "state_hash": "8b6770d7b3cefe5c72cf0ed16e0cd4c130acd33605d6250dab90216081f67751",
+ "V_hash": "7c3cdb9083b85362bb9bdc5f3f96dc4c77e98d04c6e2fb2904b0b6fada377739",
+ "n_spikes": 1081660,
+ "n_synapses": 843590,
+ "w_hash": "391db4d52a10311527c93e568d21b01c3a9a2ba1bf704eb29e84cf7a709274b5",
+ "wall_s": 96.3,
+ "peak_rss_mb": 194.4921875,
+ "d13_version": "80c1c1fa44d820842d13d451916d834f78c1cfe545e550807dfb4360df584a1e"
+}

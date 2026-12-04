@@ -1,0 +1,39 @@
+17:43:13 [w2] begin: expected 100 min, hard limit 200 min (until 21:03)
+preflight: smoke 1 passed in 132 s (6.6 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d50 --cap 12 --world 1170 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: smoke 2 passed in 127 s (6.5 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --ref-arm g66d50 --cap 12 --world 1170 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: smoke 3 passed in 120 s (6.9 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --world 1170 --days 5 --rp --iltd --pc1
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 3 smoke(s) passed from a clean export of 3d827bf0b63e30f0f79f6b36ecab6d09a201325b
+17:49:46 [w2] preflight smokes passed from a clean export of 3d827bf0b63e30f0f79f6b36ecab6d09a201325b
+created neura-1 138.201.189.55
+17:50:58 watchdog installed: active; token present
+17:51:00 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+17:52:58 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+17:52:59 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+17:53:02 [w2] server up; deadline written on the server
+3d827bf0b63e30f0f79f6b36ecab6d09a201325b
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+1
+17:54:49 [w2] W2 running (commit 3d827bf0b63e30f0f79f6b36ecab6d09a201325b)
+17:54:49 [w2] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 01:42 (2.0 EUR)
+18:03:38 [w2] projection after first units: finish about 18:42, about 0.28 EUR (cap 01:42; slowest unit 7.8 min)
+DONE: W2 finished
+18:42:26 [w2] W2 home in /d/PP/cell-place-memory-a0/results/w2_cloud
+18:42:26 [w2] W2 done
+18:42:26 [w2] exit code 0 after 59 min: bringing results home and the server down
+18:44:12 [w2] W2 home in /d/PP/cell-place-memory-a0/results/w2_cloud
+18:46:28 [w2] full results tree home in /d/PP/cell-place-memory-a0/results/w2_cloud/full
+18:46:31 bringing results, audits and run copies home
+18:46:41 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+18:46:41 refreshing the snapshot
+snapshot 453736611 (1 older removed)
+deleted neura-1
+18:49:41 deleted; billing stopped (snapshot kept for the next 'up')
+18:49:42 [w2] server gone; billing stopped
+18:49:42 [w2] job time 0.98 h, about 0.24 EUR at 0.2452 EUR/h

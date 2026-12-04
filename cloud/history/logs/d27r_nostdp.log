@@ -1,0 +1,25 @@
+00:05:51 [d27r_nostdp] begin: expected 45 min, hard limit 90 min (until 01:35)
+created neura-1 138.201.189.55
+00:06:34 watchdog installed: active; token MISSING
+00:06:36 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+00:08:39 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+00:08:39 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+00:08:43 [d27r_nostdp] server up; deadline written on the server
+8f927e61961c1cdce788624436b81eca749c77d0
+1
+00:10:27 [d27r_nostdp] D27r no-STDP re-run running (commit 8f927e61961c1cdce788624436b81eca749c77d0)
+DONE: ten runs and the evaluation (exit 0)
+00:35:25 [d27r_nostdp] re-run home in /d/PP/cell-place-memory-a0/results/d27r_nostdp_cloud
+00:35:25 [d27r_nostdp] D27r no-STDP re-run done
+00:35:25 [d27r_nostdp] exit code 0 after 29 min: bringing results home and the server down
+00:35:59 [d27r_nostdp] re-run home in /d/PP/cell-place-memory-a0/results/d27r_nostdp_cloud
+00:42:22 [d27r_nostdp] full results tree home in /d/PP/cell-place-memory-a0/results/d27r_nostdp_cloud/full
+00:42:25 bringing results, audits and run copies home
+00:44:33 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+00:44:33 refreshing the snapshot
+snapshot 450919904 (1 older removed)
+deleted neura-1
+00:45:16 deleted; billing stopped (snapshot kept for the next 'up')
+00:45:16 [d27r_nostdp] server gone; billing stopped
+00:45:16 [d27r_nostdp] job time 0.48 h, about 0.12 EUR at 0.2452 EUR/h

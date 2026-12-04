@@ -1,0 +1,12 @@
+{
+ "frozen_hash": true,
+ "levels": true,
+ "day1_rates": true,
+ "windows": true,
+ "n_probes": [
+  252,
+  252
+ ],
+ "probes": true,
+ "pass": true
+}

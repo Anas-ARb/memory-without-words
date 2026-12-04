@@ -1,0 +1,14 @@
+# D5 standalone check only (tune/d5_check.py, vendor/ca3net/): Brian2 2.9.0 in runtime mode with the Cython target,
+# Python 3.11 (plan audits/2026-10-30_d5_plan.md section 3.6). Needs a C++ compiler (g++ on Linux).
+# numpy is held below 2.4: Brian2 2.9.0 wraps numpy.ndarray.ptp, which numpy 2.4 removed (import fails).
+Brian2==2.9.0
+numpy==2.3.5
+Cython==3.3.0
+sympy==1.14.0
+mpmath==1.3.0
+Jinja2==3.1.6
+MarkupSafe==3.0.4
+packaging==26.3
+pyparsing==3.3.3
+py-cpuinfo==9.0.0 ; platform_system == "Windows"
+setuptools>=61

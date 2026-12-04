@@ -1,0 +1,29 @@
+14:51:04 [dgtlog_47a] begin: expected 80 min, hard limit 160 min (until 17:31)
+created neura-1 138.201.189.55
+14:52:14 watchdog installed: active; token present
+14:52:16 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+14:54:13 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+14:54:13 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+14:54:17 [dgtlog_47a] server up; deadline written on the server
+f4e198ad7b22f8c32c66e32a91cda292ed47566d
+manifest.json
+w1001.pkl
+w1170.pkl
+1
+14:55:33 [dgtlog_47a] dgtlog_47a running (commit f4e198ad7b22f8c32c66e32a91cda292ed47566d)
+14:55:33 [dgtlog_47a] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 16:01 (0.33 EUR)
+15:05:35 [dgtlog_47a] projection after first units: finish about 15:48, about 0.28 EUR (cap 16:01; slowest unit 8.7 min)
+DONE: Item 47a log wave finished (3 jobs)
+15:53:31 [dgtlog_47a] pulled dgtlog_47a home into /d/PP/cell-place-memory-a0/results/dgtlog_47a_cloud/results (try 1)
+15:53:31 [dgtlog_47a] dgtlog_47a done
+15:53:31 [dgtlog_47a] exit code 0 after 62 min: bringing results home and the server down
+15:53:31 [dgtlog_47a] results already home; duplicate copies skipped
+15:53:33 bringing results, audits and run copies home
+15:53:48 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+15:53:48 refreshing the snapshot
+snapshot 455334460 (1 older removed)
+deleted neura-1
+15:55:23 deleted; billing stopped (snapshot kept for the next 'up')
+15:55:23 [dgtlog_47a] server gone; billing stopped
+15:55:23 [dgtlog_47a] job time 1.03 h, about 0.25 EUR at 0.2452 EUR/h

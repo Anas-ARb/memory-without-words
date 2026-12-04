@@ -1,0 +1,29 @@
+02:11:14 [c2sd_47d] begin: expected 85 min, hard limit 170 min (until 05:01)
+created neura-1 138.201.189.55
+02:12:24 watchdog installed: active; token present
+02:12:26 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+02:14:24 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+02:14:24 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+02:14:27 [c2sd_47d] server up; deadline written on the server
+6cdd2ae5f583a948049cee69a9ff3798942cdbed
+manifest.json
+w1001.pkl
+w1170.pkl
+1
+02:16:22 [c2sd_47d] c2sd_47d running (commit 6cdd2ae5f583a948049cee69a9ff3798942cdbed)
+02:16:23 [c2sd_47d] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 03:39 (0.40 EUR)
+02:26:22 [c2sd_47d] projection after first units: finish about 03:09, about 0.28 EUR (cap 03:39; slowest unit 8.5 min)
+DONE: Item 47d wave finished (8 jobs)
+03:12:35 [c2sd_47d] pulled c2sd_47d home into /d/PP/cell-place-memory-a0/results/c2sd_47d_cloud/results (try 1)
+03:12:35 [c2sd_47d] c2sd_47d done
+03:12:35 [c2sd_47d] exit code 0 after 61 min: bringing results home and the server down
+03:12:35 [c2sd_47d] results already home; duplicate copies skipped
+03:12:37 bringing results, audits and run copies home
+03:12:55 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+03:12:55 refreshing the snapshot
+snapshot 455544764 (1 older removed)
+deleted neura-1
+03:14:24 deleted; billing stopped (snapshot kept for the next 'up')
+03:14:25 [c2sd_47d] server gone; billing stopped
+03:14:25 [c2sd_47d] job time 1.02 h, about 0.25 EUR at 0.2452 EUR/h

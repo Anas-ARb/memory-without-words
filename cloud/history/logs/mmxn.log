@@ -1,0 +1,38 @@
+17:15:48 [mmxn] begin: expected 90 min, hard limit 180 min (until 20:15)
+preflight: smoke 1 passed in 100 s (10.4 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --noise-seed 1 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: smoke 2 passed in 91 s (10.3 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --noise-seed 2 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of 6d6bccf05e298017f68d8eb4eb2c1c7108881826
+17:19:07 [mmxn] preflight smokes passed from a clean export of 6d6bccf05e298017f68d8eb4eb2c1c7108881826
+created neura-1 138.201.189.55
+17:20:08 watchdog installed: active; token present
+17:20:10 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+17:22:14 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+17:22:15 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+17:22:19 [mmxn] server up; deadline written on the server
+6d6bccf05e298017f68d8eb4eb2c1c7108881826
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+17:24:05 [mmxn] MMXN running (commit 6d6bccf05e298017f68d8eb4eb2c1c7108881826)
+17:24:05 [mmxn] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 01:15 (2.0 EUR)
+17:31:47 [mmxn] projection after first units: finish about 18:07, about 0.25 EUR (cap 01:15; slowest unit 7.0 min)
+17:59:13 [mmxn rescue] monitor restarted by hand: waiting for STATUS
+18:07:43 [mmxn rescue] STATUS: DONE: MMXN finished
+DONE: MMXN finished
+18:08:27 [mmxn] MMXN home in /d/PP/cell-place-memory-a0/results/mmxn12_cloud
+18:08:27 [mmxn] MMXN done
+18:08:28 [mmxn] exit code 0 after 52 min: bringing results home and the server down
+18:08:50 [mmxn rescue] home in /d/PP/cell-place-memory-a0/results/mmxn12_cloud/full/mmxn
+18:08:50 [mmxn rescue] files home: 8 keep files
+18:10:11 [mmxn] MMXN home in /d/PP/cell-place-memory-a0/results/mmxn12_cloud
+snapshot 453317368 (1 older removed)
+deleted neura-1
+18:10:45 deleted; billing stopped (snapshot kept for the next 'up')
+18:10:45 [mmxn rescue] down step finished
+18:10:55 [mmxn] full results fetch FAILED
+18:10:56 [mmxn] server gone; billing stopped
+18:10:56 [mmxn] job time 0.87 h, about 0.21 EUR at 0.2452 EUR/h

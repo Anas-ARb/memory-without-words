@@ -1,0 +1,16 @@
+#!/bin/bash
+# Gemini (agy, plan mode, read-only) speed-up research, run in parallel to a Claude Sonnet agent with the same brief
+# (owner 4 Dec: "Send Gemini as well ... match your result"). Two questions in parallel. Output out_*.txt.
+cd "$(dirname "$0")"
+RULES="SEARCH-ONLY MODE: you cannot open web pages or run any commands or tools other than web search in this session; do not try. Use web search results only and mark every source SNIPPET. Never invent a tool, paper, URL or number; give only numbers that appear in the search results, word for word in quotes, with the URL. A separate agent will open and verify every source you list. Never send any personal information or email address to any service."
+COMMON="$RULES
+EXTRA RULES: web search and reading only. Do not download files, do not create accounts, do not send emails, do not create or edit any files, do not share any personal information. For every source give full title, first author or project, year, URL, and the word SNIPPET. Never invent a tool, paper or number; if unsure, say so. Plain text, no em dashes.
+
+CONTEXT: a hippocampus model of about 13,600 leaky integrate-and-fire point neurons (EC, dentate gyrus, CA3 with interneurons, CA1), Python with numba-compiled CPU kernels, fixed step 0.25 ms (4,000 steps per simulated second). Plastic synapse sets: pair STDP, a plateau-driven (BTSP-like) rule, inhibitory plasticity, weight normalisation; plasticity must stay on. Every neuron gets an independent Gaussian noise draw every step; profiling showed this draw is about 78% of kernel time (numba np.random.normal about 19 ns per value; a ziggurat on xoshiro256++ at 2.3 ns per value exists but changes the random stream). About half of each simulated day's wall time is Python work between kernel calls. One job simulates 5 or 10 days and takes 1.5 to 3 hours on one core of a 16-vCPU AMD EPYC cloud server; about 6 jobs run at once, single-threaded. Any speed change must be validated: bit-identical results, or a pre-declared statistical equivalence test across seeds.
+
+QUESTION: "
+run() { agy --mode plan --print-timeout 900s -p "$COMMON$2" > "out_$1.txt" 2>&1; echo "$1 exit $?" >> done.txt; }
+run s1_gpu_and_tools "Which simulators or frameworks (especially releases or papers from 2024 to 2026) would run a plastic spiking network of this size faster: GPU simulators (GeNN/PyGeNN, Brian2CUDA, NEST GPU, CARLsim, BrainPy/brainstate, JAX-based tools, Spyx, Norse) or new CPU simulators? For each: support for custom plasticity rules like ours, reported speed-up with network size and hardware, reproducibility from a seed, and whether 10^4 neurons is too small to gain on a GPU. Rank the top 3 for this setup." &
+run s2_cpu_methods "Which CPU-side methods would speed this up while keeping results valid: faster or counter-based random number generators (Philox, Threefry, xoshiro, ziggurat, SIMD Box-Muller), float32, multi-threading one job with reproducible streams, approximating per-step noise (Ornstein-Uhlenbeck input, noise every N steps) and its published effect on network statistics, moving the Python day loop into compiled code. And how do simulator papers prove a faster method gives statistically the same results (tests used)? Rank the top 3 for this setup with expected gains only where a source states them." &
+wait
+echo ALL DONE >> done.txt

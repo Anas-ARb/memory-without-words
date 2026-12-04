@@ -1,0 +1,30 @@
+20:02:25 [d50x] begin: expected 100 min, hard limit 200 min (until 23:22)
+preflight: smoke 1 passed in 168 s (5.4 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d50 --noise-seed 1 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: smoke 2 passed in 162 s (5.9 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d50 --noise-seed 2 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of 6e436847de80c87e5f7b092a93aed850de354ee4
+20:08:10 [d50x] preflight smokes passed from a clean export of 6e436847de80c87e5f7b092a93aed850de354ee4
+created neura-1 138.201.189.55
+20:09:00 watchdog installed: active; token present
+20:09:02 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+20:11:06 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+20:11:07 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+20:11:10 [d50x] server up; deadline written on the server
+6e436847de80c87e5f7b092a93aed850de354ee4
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+3
+20:12:58 [d50x] D50X running (commit 6e436847de80c87e5f7b092a93aed850de354ee4)
+20:12:58 [d50x] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 04:01 (2.0 EUR)
+20:19:38 [d50x] projection after first units: finish about 20:52, about 0.24 EUR (cap 04:01; slowest unit 6.5 min)
+DONE: D50X finished
+21:01:02 [d50x] D50X home in /d/PP/cell-place-memory-a0/results/d50x12_cloud
+21:01:02 [d50x] D50X done
+21:01:02 [d50x] exit code 0 after 58 min: bringing results home and the server down
+21:06:49 [d50x] D50X home in /d/PP/cell-place-memory-a0/results/d50x12_cloud
+21:07:58 [d50x] full results fetch FAILED
+21:07:59 [d50x] server gone; billing stopped
+21:07:59 [d50x] job time 0.97 h, about 0.24 EUR at 0.2452 EUR/h

@@ -1,0 +1,135 @@
+Below is a summary of 2025-2026 experimental and modelling studies (newest first, followed by two essential older classics marked OLD) explaining how CA3 and hippocampal circuits keep recall precise, prevent wrong cells from entering a recalled assembly, and stabilize replay. All sources below were obtained via web search summaries only and are therefore marked SNIPPET. Where exact figure or table numbers were not visible in the search snippet, that is explicitly stated.
+
+---
+
+2025-2026 STUDIES (NEWEST FIRST)
+
+1. The activation function of CA3 pyramidal neurons is optimal for the stable recall of memory patterns
+- First author: Uri Cohen (with Maria Magdalena Picher, Andrea Navas-Olive, Mate Lengyel)
+- Year: 2026 (posted September 20, 2026)
+- Venue: bioRxiv
+- DOI: 10.64898/2026.09.17.752025
+- Access status: SNIPPET
+- Mechanism for precision and stability: Combines recurrent neural network theory with in vivo whole-cell intracellular recordings of CA3 pyramidal neurons. Shows that stable recall of distributed memory patterns requires three coupled properties: an inhibition-dominated recurrent network, elevated intrinsic excitability, and a supralinear power-law neuronal activation function with an exponent slightly above 1.
+- Exact numbers and plasticity rules: Power-law activation exponent slightly above 1 (exact numeric value and figure/table numbers were not confirmed in the snippet). No new synaptic plasticity rule parameters were reported in the snippet.
+
+2. Inhgrams for engrams: co-active inhibitory-inhibitory plasticity shapes inhibitory assemblies that stabilize and recall embedded engrams through disinhibition
+- First author: Maciej Kania (with Basile Confavreux, Tim P. Vogels)
+- Year: 2026 (posted September 15, 2026)
+- Venue: bioRxiv
+- DOI: 10.64898/2026.09.15.751748
+- Access status: SNIPPET
+- Mechanism for precision and stability: Extends inhibitory plasticity from I-to-E alone to co-active I-to-E and I-to-I synapses. Inhibitory neurons form assembly-specific inhibitory ensembles ("inhgrams") paired with excitatory engrams. Networks lacking I-to-I plasticity show weaker recall fidelity and fail to discriminate between overlapping memories (loss of pattern separation/precision) during disinhibitory recall. Inhgrams amplify pre-existing E-to-I-to-E loops and allow targeted recall via disinhibition without recruiting wrong assemblies.
+- Exact numbers and plasticity rules: Symmetric Hebbian inhibitory synaptic plasticity (Vogels-style iSTDP) applied to both w_IE and w_II synapses, using low-pass filtered pre- and postsynaptic spike traces (x_i, x_j) with time constant tau_STDP, learning rate eta = 1e-2 (dimensionless/conductance step), and depression offset alpha = 2 * rho_0 * tau_STDP, where distinct target firing rates rho_0 are assigned separately to E targets (for w_IE) and I targets (for w_II). Exact tau_STDP in ms, rho_0 in Hz, and figure/table numbers were not confirmed in the snippet (code reported in Vogels Lab GitHub repo "inhgrams").
+
+3. Hippocampal CA3 connectomics reveals a gradient of mossy fiber inputs and selective feedforward inhibition onto pyramidal cells
+- First author: Zhihao Zheng (with Changjoo Park, Eric W. Hammerschmith, ..., H. Sebastian Seung, David W. Tank)
+- Year: 2026 (online ahead of print August 5, 2026; Vol. 29, Issue 9, September 2026; originally bioRxiv July 15, 2025, DOI 10.1101/2025.07.09.663979)
+- Venue: Nature Neuroscience
+- DOI: 10.1038/s41593-026-02388-9
+- Access status: SNIPPET
+- Mechanism for precision and stability: Dense 3D electron microscopy reconstruction of mouse CA3 shows that mossy fiber (MF) feedforward inhibition (FFI) is NOT uniform or random. MFs follow a proximodistal gradient and form structured 3-cell motifs (MF -> perisomatic interneuron -> pyramidal cell) that selectively target thorny/superficial pyramidal cells over athorny pyramidal cells, restricting which pyramidal subpopulation fires during encoding and sharp-wave ripples.
+- Exact numbers and figure/table references: Dataset reconstructs 1,815 pyramidal cells, 229 inhibitory cells, and over 55,000 mossy fibers. Normalized perisomatic inhibitory input onto individual thorny pyramidal cells is more than 2.4 times higher than onto other pyramidal populations (reported in the connectomic analysis corresponding to Figs. 6 and 7 of the bioRxiv preprint; exact Nature Neuroscience figure/table labels were not confirmed in the snippet).
+
+4. Dentate gyrus network regulation by somatostatin- and parvalbumin-expressing interneurons differentially impacts spatial memory processing
+- First author: Frank Raven (with Anna A. Vankampen, Annie He, Sara J. Aton)
+- Year: 2026 (online February 17, 2026; issue March 20, 2026; Vol. 29, Issue 3, 115067)
+- Venue: iScience
+- DOI: 10.1016/j.isci.2026.115067
+- Access status: SNIPPET
+- Mechanism for precision and stability: Chemogenetic manipulation of DG PV+ and SST+ interneurons during object-location memory separates their roles by memory stage. DG PV+ activation selectively disrupts encoding while leaving retrieval intact, whereas DG SST+ (dendrite-targeting) activation strongly suppresses granule cells and downstream CA1 activity and impairs both encoding and retrieval. This points to compartment-specific gating: dendritic SST inhibition controls throughput across both encoding and recall, whereas perisomatic PV inhibition gates initial allocation/encoding.
+- Exact numbers: Exact firing rate percentages, discrimination indices, and figure/table numbers were not confirmed in the snippet.
+
+5. Early changes in the properties of CA3 engram cells explored with a novel viral tool in mice
+- First author: Dario Cupolillo (with Noelle Grosjean, Catherine Marneffe, Julio Viotti, Celia Reynaud, Severine Deforges, Mario Carta, Christophe Mulle)
+- Year: 2025 (December 15, 2025; 14:RP105452)
+- Venue: eLife
+- DOI: 10.7554/eLife.105452
+- Access status: SNIPPET
+- Mechanism for precision and stability: Uses fast fluorescent labeling of engram neurons (FLEN, ~3-4 hours post-learning) and RAM (24 hours post-learning) to track CA3 pyramidal engram cells during consolidation. CA3 engram cells do NOT have elevated intrinsic excitability at 3 hours, but progressively acquire higher intrinsic excitability by 24 hours. Crucially, inhibitory synaptic input frequency scales up alongside excitatory input frequency by 24 hours, maintaining local E/I balance on engram cells while keeping non-engram neighbors quieter.
+- Exact numbers (specific figure/table numbers not confirmed in the snippet):
+  - Input resistance at -70 mV: FLEN+ = 253 +/- 35 MOhm (n = 19), unchanged vs FLEN-.
+  - mEPSC frequency at ~3 h: FLEN+ = 1.48 +/- 0.66 Hz (n = 9) vs FLEN- = 0.69 +/- 0.07 Hz (n = 14), p < 0.0005; IEI: 1228 +/- 186 ms vs 1722 +/- 242 ms; amplitude unchanged (20.5 +/- 2.5 pA vs 18.7 +/- 1.6 pA, p = 0.99).
+  - mEPSC frequency at 24 h: RAM+ = 1.60 +/- 0.23 Hz (n = 14) vs RAM- = 1.12 +/- 0.20 Hz (n = 13); IEI: 782 +/- 91 ms vs 1244 +/- 247 ms (p < 0.005); amplitude unchanged (29.6 +/- 4.8 pA vs 24.7 +/- 4.2 pA, p = 0.99).
+  - mIPSC frequency at 24 h: RAM+ = 3.48 +/- 0.60 Hz (n = 6) vs RAM- = 2.52 +/- 0.23 Hz (n = 11); IEI: 330.5 +/- 51.9 ms vs 437.1 +/- 47.1 ms (p < 0.005); amplitude unchanged (22.7 +/- 1.8 pA vs 26.5 +/- 5.2 pA, p = 0.89).
+
+6. Cooperative actions of interneuron families support the hippocampal spatial code
+- First author: Manuel Valero (with Pablo Abad-Perez, Andrea Gallardo, ..., Bernardo Rudy, Gyorgy Buzsaki)
+- Year: 2025 (September 4, 2025; Vol. 389, Issue 6764, eadv5638)
+- Venue: Science
+- DOI: 10.1126/science.adv5638
+- Access status: SNIPPET
+- Mechanism for precision and stability: Combines multi-shank silicon probes, opto-tagging, and optogenetic perturbation across PV, SST, CCK, and VIP interneuron families in hippocampus. Shows that spatial coding precision is maintained cooperatively: SST interneurons robustly suppress pyramidal place-field activity (dendritic gating), VIP interneurons enhance place-field amplitude via disinhibition (suppressing SST), and PV/CCK interneurons regulate perisomatic timing and state-dependent gain.
+- Exact numbers: Exact cell counts, firing rate shifts in Hz, and figure/table numbers were not confirmed in the snippet.
+
+7. Selective inhibition in CA3: A mechanism for stable pattern completion through heterosynaptic plasticity
+- First author: Gyeongtae Kim (with Pilwon Kim)
+- Year: 2025 (July 7, 2025; 21(7): e1013267)
+- Venue: PLOS Computational Biology
+- DOI: 10.1371/journal.pcbi.1013267
+- Access status: SNIPPET
+- Mechanism for precision and stability: Spiking neural network model of EC-DG-CA3-CA1 directly testing why global inhibition fails for overlapping CA3 memories. Introduces heterosynaptic plasticity at CA3 recurrent E-to-I synapses (driven by DG mossy fiber input during encoding while recurrent transmission is suppressed). Inhibitory neurons bind to specific excitatory assemblies and deliver assembly-specific selective inhibition that suppresses competing/overlapping engrams while sparing the active target engram. This markedly improves pattern completion accuracy and stability over global inhibition.
+- Exact numbers, plasticity rule, and figure/table references:
+  - Neuron model: Izhikevich regular-spiking excitatory and fast-spiking inhibitory neurons (parameters C, k, V_rest, V_th, a, b, c, d in Table 1 / Table 3; architecture and max synaptic currents W_Be, W_Bi in Tables 1 and 2, exact numeric values of W_Be/W_Bi not shown in snippet).
+  - Plasticity rule: Symmetric STDP kernel (Fig. 1B, learned matrices in Fig. 5) with time constant tau_+/- = 62.5 ms and amplitude A_+/- = 0.2 nS applied to recurrent E-to-E and heterosynaptically to E-to-I synapses. (Code reported at GitHub: kgt1220/Hippocampus_SNN.)
+
+8. Systems consolidation reorganizes hippocampal engram circuitry
+- First author: Sangyoon Y. Ko (with Yiming Rong, Adam I. Ramsaran, ..., Sheena A. Josselyn, Paul W. Frankland)
+- Year: 2025 (Vol. 643, pp. 735-743)
+- Venue: Nature
+- DOI: 10.1038/s41586-025-08993-1
+- Access status: SNIPPET
+- Mechanism for precision and stability: Explains why hippocampal memory precision degrades over days to weeks. Rather than passive decay alone, ongoing neurogenesis-driven rewiring of DG-CA3-CA1 engram circuits causes engram cells to become more promiscuously active across related contexts, shifting recall from precise episodic traces to generalized gist. Suppressing neurogenesis preserves precision; boosting it accelerates loss of precision.
+- Exact numbers: Exact day counts, freezing/precision percentages, and figure/table numbers were not confirmed in the snippet.
+
+---
+
+ESSENTIAL OLDER CLASSICS (MARKED OLD)
+
+9. [OLD] Inhibitory plasticity supports replay generalization in the hippocampus
+- First author: Zhenrui Liao (with colleagues in Attila Losonczy's group)
+- Year: 2024 (Vol. 27, pp. 2174-2185)
+- Venue: Nature Neuroscience
+- DOI: 10.1038/s41593-024-01745-w
+- Access status: SNIPPET
+- Mechanism for precision and replay stability: Spiking CA3 model showing that symmetric Hebbian iSTDP at I-to-E synapses prevents pathological runaway activity during offline sharp-wave ripple replay AND selectively increases IPSCs onto non-generalizable/salient distractor cells so they are pruned out of spontaneous replay while structured place sequences survive.
+- Exact numbers and plasticity rules (figure/table numbers not confirmed in snippet; code at GitHub losonczylab/CA3_replay):
+  - Connectivity: ~10% E-to-E and E-to-I connection probability; ~25% I-to-I and I-to-E connection probability.
+  - Place-cell peak firing rate during exploration: ~20 Hz.
+  - Symmetric iSTDP window tau controls stability: overly short or overly long tau breaks sequential replay and drives pathological high-activity (runaway) states.
+
+10. [OLD] Inhibitory Plasticity Balances Excitation and Inhibition in Sensory Pathways and Memory Networks
+- First author: Tim P. Vogels (with Henning Sprekeler, Friedemann Zenke, Claudia Clopath, Wulfram Gerstner)
+- Year: 2011 (Vol. 334, Issue 6062, pp. 1569-1573)
+- Venue: Science
+- DOI: 10.1126/science.1211095
+- Access status: SNIPPET
+- Mechanism for precision and stability: Foundational local homeostatic iSTDP rule used in both Liao et al. (2024) and Kania et al. (2026). Balances E and I per cell so embedded recurrent assemblies remain silent at rest (preventing spontaneous runaway bursts) until cued.
+- Exact numbers and plasticity rule (figure/table numbers not confirmed in snippet):
+  - Update rule: Delta w_IE = eta * (pre-post symmetric trace term - alpha), with alpha = 2 * rho_0 * tau_STDP.
+  - Standard time constant: tau_STDP = 20 ms, target rate rho_0 sets the homeostatic firing rate of each postsynaptic cell.
+
+---
+
+WHAT A SPIKING CA3 MODEL COULD TAKE FROM THIS
+
+Given your model (~8,000 CA3 cells, ~3% cores = ~240 cells, recall 0.45-0.60, precision dropping from 0.88-0.93 to 0.74-0.89 over 10 days, poor recall of new content added at a known place, and all-or-none runaway bursts during rest replay):
+
+1. Replace or augment global CA3 inhibition with assembly-specific E-to-I and I-to-E/I-to-I plasticity:
+- Add heterosynaptic E-to-I symmetric STDP (Kim & Kim 2025: tau_+/- = 62.5 ms, A_+/- = 0.2 nS) during encoding while recurrent E-to-E transmission is cholinergically attenuated. This binds subsets of CA3 interneurons to specific cores so that when core A is cued, its interneurons preferentially suppress competing cores B, C, directly addressing your precision drop from 0.88-0.93 down to 0.74-0.89 over 10 days.
+- Add Vogels-style symmetric iSTDP on both I-to-E and I-to-I synapses (Vogels 2011; Kania et al. 2026): tau_STDP = 20 ms, eta = 1e-2 (scaled to your conductance units), alpha = 2 * rho_0 * tau_STDP, with separate target rates rho_0 for pyramidal cells (e.g., 1-5 Hz baseline) and interneurons. Keep I-to-I plasticity active so overlapping memories (such as new content added at a known place) can be separated and recalled via disinhibition without merging into the old place core.
+
+2. Scale inhibition onto engram cells during consolidation to kill rest-replay runaway bursts:
+- Cupolillo et al. (2025) show that 24 h after learning, CA3 engram cells increase mEPSC frequency by ~1.4-2.1x (1.60 vs 1.12 Hz at 24 h; 1.48 vs 0.69 Hz at 3 h), AND simultaneously increase mIPSC frequency by ~1.38x (3.48 vs 2.52 Hz at 24 h), with amplitudes unchanged. If your E-to-E weights strengthen across lived days without matching per-cell I-to-E potentiation (via iSTDP), rest noise will trigger all-or-none runaway bursts.
+- Tune the iSTDP window tau carefully (Liao et al. 2024: start near 20 ms and sweep 10-60 ms) and check recurrent connectivity ratios (~10% E-to-E and E-to-I, ~25% I-to-E and I-to-I).
+- Check single-cell gain in CA3 pyramidal units: ensure an inhibition-dominated recurrent regime with a mild supralinear f-I power-law exponent slightly above 1 (Cohen et al. 2026) rather than a steep step-like threshold that promotes all-or-none explosions.
+
+3. Split inhibition into at least two compartments/populations (perisomatic PV-like vs dendritic SST-like) and add structured MF feedforward inhibition:
+- Perisomatic PV-like feedforward inhibition from DG mossy fibers should not be uniform: use selective 3-cell MF -> PV -> pyramidal motifs (Zheng et al. 2026: >2.4x higher perisomatic FFI onto thorny pyramidal cells) to cap active core size near 3% during encoding and gate allocation when adding new content at a familiar place.
+- Dendritic SST-like inhibition (Valero et al. 2025; Raven et al. 2026) should gate recurrent/EC dendritic inputs during retrieval, with VIP-like disinhibition selectively releasing the newly tagged sub-assembly when new content is linked to an existing place.
+
+4. Measurable targets for your 8,000-cell CA3 benchmark:
+- Precision stability over 10 lived days: hold core precision >= 0.88 (instead of falling to 0.74-0.89) while maintaining core recall >= 0.55 on partial place cues.
+- Per-engram E/I scaling: after 24 h / 1 simulated day, inhibitory event rate onto engram cells should rise ~1.3-1.4x relative to non-engram cells (matching Cupolillo et al. 2025: 3.48 vs 2.52 Hz) to keep resting firing rates balanced.
+- New-content-at-known-place recall: measure overlap discrimination (precision of the new-content sub-core vs the old-place core) with I-to-I plasticity ON vs OFF (Kania et al. 2026) and with selective E-to-I inhibition ON vs global inhibition (Kim & Kim 2025).
+- Rest replay regime: spontaneous offline events under Poisson background drive should recruit single sequences/cores (~3% of CA3, ~240 cells) for 50-150 ms without spreading to >10% of CA3 or entering sustained >50 Hz runaway bursts (Liao et al. 2024).

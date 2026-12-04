@@ -1,0 +1,285 @@
+{
+ "arms": {
+  "K6": {
+   "115": {
+    "recruited": 0.683,
+    "strict": 0.897,
+    "adjusted": 0.981,
+    "false_strict": 23.75,
+    "ca3_x_d50_max": 1.06,
+    "g1": [
+     0.59,
+     0.39
+    ],
+    "g2": [
+     0.95,
+     0.99
+    ]
+   },
+   "116": {
+    "recruited": 0.568,
+    "strict": 0.905,
+    "adjusted": 0.983,
+    "false_strict": 21.0,
+    "ca3_x_d50_max": 1.04,
+    "g1": [
+     0.53,
+     0.36
+    ],
+    "g2": [
+     1.19,
+     1.0
+    ]
+   },
+   "117": {
+    "recruited": 0.572,
+    "strict": 0.947,
+    "adjusted": 0.987,
+    "false_strict": 11.25,
+    "ca3_x_d50_max": 0.95,
+    "g1": [
+     0.66,
+     0.51
+    ],
+    "g2": [
+     0.97,
+     1.19
+    ]
+   },
+   "118": {
+    "recruited": 0.73,
+    "strict": 0.885,
+    "adjusted": 0.958,
+    "false_strict": 29.0,
+    "ca3_x_d50_max": 1.02,
+    "g1": [
+     0.64,
+     0.53
+    ],
+    "g2": [
+     1.06,
+     1.07
+    ]
+   },
+   "119": {
+    "recruited": 0.555,
+    "strict": 0.913,
+    "adjusted": 0.959,
+    "false_strict": 19.25,
+    "ca3_x_d50_max": 0.95,
+    "g1": null,
+    "g2": null
+   },
+   "120": {
+    "recruited": 0.543,
+    "strict": 0.903,
+    "adjusted": 0.971,
+    "false_strict": 21.75,
+    "ca3_x_d50_max": 0.94,
+    "g1": null,
+    "g2": null
+   }
+  },
+  "K6 unseen 117-120": {
+   "recruited": [
+    0.6,
+    0.087
+   ],
+   "strict": [
+    0.912,
+    0.026
+   ],
+   "adjusted": [
+    0.969,
+    0.014
+   ],
+   "false_strict": [
+    20.312,
+    7.321
+   ],
+   "g2_in": "4 of 4",
+   "g1_in": "4 of 4"
+  },
+  "K6 all": {
+   "recruited": [
+    0.609,
+    0.078
+   ],
+   "strict": [
+    0.908,
+    0.021
+   ],
+   "adjusted": [
+    0.973,
+    0.013
+   ],
+   "false_strict": [
+    21.0,
+    5.835
+   ],
+   "g2_in": "8 of 8",
+   "g1_in": "8 of 8"
+  },
+  "K7": {
+   "115": {
+    "recruited": 0.399,
+    "strict": 0.94,
+    "adjusted": 0.977,
+    "false_strict": 11.0,
+    "ca3_x_d50_max": 0.95,
+    "g1": [
+     0.35,
+     0.28
+    ],
+    "g2": [
+     0.84,
+     0.57
+    ]
+   },
+   "116": {
+    "recruited": 0.188,
+    "strict": 0.958,
+    "adjusted": 0.968,
+    "false_strict": 7.0,
+    "ca3_x_d50_max": 0.89,
+    "g1": [
+     0.5,
+     0.3
+    ],
+    "g2": [
+     0.9,
+     0.6
+    ]
+   }
+  },
+  "K7 all": {
+   "recruited": [
+    0.293,
+    0.149
+   ],
+   "strict": [
+    0.949,
+    0.013
+   ],
+   "adjusted": [
+    0.972,
+    0.006
+   ],
+   "false_strict": [
+    9.0,
+    2.828
+   ],
+   "g2_in": "4 of 4",
+   "g1_in": "4 of 4"
+  }
+ },
+ "g1": {
+  "115": {
+   "recruited": 0.049,
+   "false_strict": 0.75,
+   "quiet": true
+  },
+  "116": {
+   "recruited": 0.067,
+   "false_strict": 2.0,
+   "quiet": true
+  },
+  "117": {
+   "recruited": 0.051,
+   "false_strict": 0.75,
+   "quiet": true
+  },
+  "118": {
+   "recruited": 0.068,
+   "false_strict": 3.0,
+   "quiet": true
+  }
+ },
+ "rep_116": {
+  "keep_json_equal": true,
+  "keep_npz_equal": true,
+  "score_equal": true
+ },
+ "resources": {
+  "8-job wave (Item 25 half 2)": {
+   "g1_s115": {
+    "peak_mb": 1912,
+    "wall_min": 50.4
+   },
+   "g1_s116": {
+    "peak_mb": 1903,
+    "wall_min": 50.7
+   },
+   "g1_s117": {
+    "peak_mb": 1979,
+    "wall_min": 50.4
+   },
+   "g1_s118": {
+    "peak_mb": 1903,
+    "wall_min": 50.5
+   },
+   "g1_s119": {
+    "peak_mb": 1983,
+    "wall_min": 50.4
+   },
+   "g1_s120": {
+    "peak_mb": 1985,
+    "wall_min": 50.5
+   },
+   "k6_s115": {
+    "peak_mb": 1987,
+    "wall_min": 56.5
+   },
+   "k6_s116": {
+    "peak_mb": 1904,
+    "wall_min": 55.7
+   }
+  },
+  "11-job wave (Item 26)": {
+   "g1_s115": {
+    "peak_mb": 1919,
+    "wall_min": 50.0
+   },
+   "g1_s116": {
+    "peak_mb": 1910,
+    "wall_min": 50.5
+   },
+   "g1_s117": {
+    "peak_mb": 1978,
+    "wall_min": 50.4
+   },
+   "g1_s118": {
+    "peak_mb": 1972,
+    "wall_min": 50.4
+   },
+   "k6_s117": {
+    "peak_mb": 1913,
+    "wall_min": 55.5
+   },
+   "k6_s118": {
+    "peak_mb": 1953,
+    "wall_min": 55.2
+   },
+   "k6_s119": {
+    "peak_mb": 1971,
+    "wall_min": 55.2
+   },
+   "k6_s120": {
+    "peak_mb": 1975,
+    "wall_min": 56.0
+   },
+   "k7_s115": {
+    "peak_mb": 1914,
+    "wall_min": 56.2
+   },
+   "k7_s116": {
+    "peak_mb": 1913,
+    "wall_min": 55.5
+   },
+   "rep_s116": {
+    "peak_mb": 1886,
+    "wall_min": 55.4
+   }
+  }
+ }
+}

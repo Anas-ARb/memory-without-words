@@ -1,0 +1,30 @@
+13:32:12 [b1r] begin: expected 45 min, hard limit 90 min (until 15:02)
+created neura-1 138.201.189.55
+13:33:03 watchdog installed: active; token present
+13:33:05 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+13:35:09 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+13:35:10 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+13:35:14 [b1r] server up; deadline written on the server
+0044dcd21526dcc98c7ec44dd0e36e804c12401f
+manifest.json
+w1.pkl
+w9003.pkl
+1
+13:36:58 [b1r] B1R test running (commit 0044dcd21526dcc98c7ec44dd0e36e804c12401f)
+13:36:58 [b1r] progress-aware limit on: units 4 per job, stall floor 10 min, money cap 21:31 (2.0 EUR)
+13:44:40 [b1r] projection after first units: finish about 14:11, about 0.20 EUR (cap 21:31; slowest unit 7.2 min)
+DONE: B1R test finished
+14:07:30 [b1r] B1R test home in /d/PP/cell-place-memory-a0/results/b1r_cloud
+14:07:30 [b1r] B1R test done
+14:07:30 [b1r] exit code 0 after 35 min: bringing results home and the server down
+14:07:33 [b1r] B1R test home in /d/PP/cell-place-memory-a0/results/b1r_cloud
+14:07:45 [b1r] full results tree home in /d/PP/cell-place-memory-a0/results/b1r_cloud/full
+14:07:48 bringing results, audits and run copies home
+14:08:10 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+14:08:10 refreshing the snapshot
+snapshot 451595518 (1 older removed)
+deleted neura-1
+14:10:44 deleted; billing stopped (snapshot kept for the next 'up')
+14:10:44 [b1r] server gone; billing stopped
+14:10:45 [b1r] job time 0.58 h, about 0.14 EUR at 0.2452 EUR/h

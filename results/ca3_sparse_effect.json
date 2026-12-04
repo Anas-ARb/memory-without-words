@@ -1,0 +1,46 @@
+{
+ "model now (guard probes)": {
+  "a": 0.124,
+  "rate_hz": 4.5,
+  "W_after_one_plateau": 1.3695367334088104,
+  "drive_now_mV": 13.080960000000001,
+  "drive_own_place_mV": 16.04262834743515,
+  "drive_other_place_mV": 13.281177896368728,
+  "own_minus_other_mV": 2.7614504510664233,
+  "threshold_mV": 15.0,
+  "mean_layer_rate_hz": 0.9084000000000001
+ },
+ "intermediate": {
+  "a": 0.06,
+  "rate_hz": 7.0,
+  "W_after_one_plateau": 1.6374675117983413,
+  "drive_now_mV": 11.4624,
+  "drive_own_place_mV": 15.309612620853805,
+  "drive_other_place_mV": 11.685533320178818,
+  "own_minus_other_mV": 3.624079300674987,
+  "threshold_mV": 15.0,
+  "mean_layer_rate_hz": 0.796
+ },
+ "real-like (hc-3 ec013.978)": {
+  "a": 0.034,
+  "rate_hz": 8.7,
+  "W_after_one_plateau": 1.7004757980394283,
+  "drive_now_mV": 9.82368,
+  "drive_own_place_mV": 12.798953224216527,
+  "drive_other_place_mV": 9.916708035774628,
+  "own_minus_other_mV": 2.8822451884418996,
+  "threshold_mV": 15.0,
+  "mean_layer_rate_hz": 0.6822
+ },
+ "real-like, Mizuseki in-field 7.1 Hz": {
+  "a": 0.034,
+  "rate_hz": 7.1,
+  "W_after_one_plateau": 1.6411738815772288,
+  "drive_now_mV": 9.040320000000001,
+  "drive_own_place_mV": 11.26072555313512,
+  "drive_other_place_mV": 9.10768253495786,
+  "own_minus_other_mV": 2.153043018177261,
+  "threshold_mV": 15.0,
+  "mean_layer_rate_hz": 0.6278
+ }
+}

@@ -1,0 +1,63 @@
+11:05:25 [i71s2] begin: expected 160 min, hard limit 320 min (until 16:25)
+created neura-1 159.69.125.19
+11:07:39 watchdog installed: active; token present
+11:07:41 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+11:09:38 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+11:09:39 neura-1 ready at 159.69.125.19 (about 0.25 EUR an hour until 'down')
+11:09:42 [i71s2] server up; deadline written on the server
+549ae481cc0bf7e8b9b722cec41760ce53860cf6
+manifest.json
+w1001.pkl
+w1170.pkl
+16
+1
+11:11:05 [i71s2] i71s2 running (commit 549ae481cc0bf7e8b9b722cec41760ce53860cf6)
+11:11:05 [i71s2] progress-aware limit on: units 6 per job, stall floor 10 min, money cap 14:11 (0.80 EUR)
+FAILED: wave a0/i71s2_cloud.sh: line 69: run_wave: command not found
+11:12:20 [i71s2] pulled i71s2 home into /d/PP/cell-place-memory-a0/results/i71s2_cloud/results (try 1)
+11:12:20 [i71s2] i71s2 done
+11:12:20 [i71s2] exit code 0 after 6 min: bringing results home and the server down
+11:12:20 [i71s2] results already home; duplicate copies skipped
+11:12:23 bringing results, audits and run copies home
+11:13:25 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+11:13:25 refreshing the snapshot
+snapshot 459903158 (1 older removed)
+deleted neura-1
+11:15:25 deleted; billing stopped (snapshot kept for the next 'up')
+11:15:26 [i71s2] server gone; billing stopped
+11:15:26 [i71s2] job time 0.10 h, about 0.02 EUR at 0.2452 EUR/h
+11:15:52 [i71s2] begin: expected 160 min, hard limit 320 min (until 16:35)
+created neura-1 159.69.125.19
+11:17:13 watchdog installed: active; token present
+11:17:15 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+11:19:11 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+11:19:11 neura-1 ready at 159.69.125.19 (about 0.25 EUR an hour until 'down')
+11:19:15 [i71s2] server up; deadline written on the server
+962f1594aedc5a58fc82d77596d4deabfc8f0139
+manifest.json
+w1001.pkl
+w1170.pkl
+16
+1
+11:20:38 [i71s2] i71s2 running (commit 962f1594aedc5a58fc82d77596d4deabfc8f0139)
+11:20:38 [i71s2] progress-aware limit on: units 6 per job, stall floor 10 min, money cap 14:16 (0.78 EUR)
+11:31:47 [i71s2] projection after first units: finish about 12:35, about 0.37 EUR (cap 14:16; slowest unit 10.2 min)
+12:06:56 [i71s2] begin: expected 160 min, hard limit 320 min (until 17:26)
+12:06:58 [i71s2] takeover: attached to neura-1, money from 11:15:52, cap 0.88 EUR, server deadline 16:35
+12:07:00 [i71s2] progress-aware limit on: units 6 per job, stall floor 10 min, money cap 14:41 (0.88 EUR)
+12:07:06 [i71s2] projection after first units: finish about 13:10, about 0.51 EUR (cap 14:41; slowest unit 16.9 min)
+DONE: Item 71 Stage 2 finished (6 jobs)
+13:52:13 [i71s2] pulled i71s2 home into /d/PP/cell-place-memory-a0/results/i71s2_cloud/results (try 1)
+13:52:13 [i71s2] i71s2 done
+13:52:13 [i71s2] exit code 0 after 156 min: bringing results home and the server down
+13:52:13 [i71s2] results already home; duplicate copies skipped
+13:52:16 bringing results, audits and run copies home
+13:52:35 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+13:52:35 refreshing the snapshot
+snapshot 459958072 (1 older removed)
+deleted neura-1
+13:55:13 deleted; billing stopped (snapshot kept for the next 'up')
+13:55:13 [i71s2] server gone; billing stopped
+13:55:14 [i71s2] job time 2.60 h, about 0.64 EUR at 0.2452 EUR/h

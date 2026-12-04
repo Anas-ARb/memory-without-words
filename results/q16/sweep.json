@@ -1,0 +1,43 @@
+{
+ "seed": 105,
+ "arms": {
+  "-0%": {
+   "cut": 0.0,
+   "runaway": false,
+   "stop": null,
+   "ca3_peak_1s_hz": 0.637625,
+   "sim_s": 171.27661584250106
+  },
+  "-4.88%": {
+   "cut": 0.0487706,
+   "runaway": false,
+   "stop": null,
+   "ca3_peak_1s_hz": 0.65,
+   "sim_s": 171.27661584250106
+  },
+  "-6%": {
+   "cut": 0.06,
+   "runaway": false,
+   "stop": null,
+   "ca3_peak_1s_hz": 0.66425,
+   "sim_s": 171.27661584250106
+  },
+  "-7.5%": {
+   "cut": 0.075,
+   "runaway": false,
+   "stop": null,
+   "ca3_peak_1s_hz": 0.668375,
+   "sim_s": 171.27661584250106
+  },
+  "-9.52%": {
+   "cut": 0.0951626,
+   "runaway": false,
+   "stop": null,
+   "ca3_peak_1s_hz": 0.640125,
+   "sim_s": 171.27661584250106
+  }
+ },
+ "version": "1a182cb0315530c58e82609a8b57cc9e7c0616a947d00801b521c531d9e383c7",
+ "q6": true,
+ "label": "D46 margin sweep, report-only"
+}

@@ -1,0 +1,36 @@
+#!/bin/bash
+# Item 35 (audits/2026-11-10_item35_declared.md): first CA1 test. L1 on w1001 119/125/126/127/128 and w1170 116/117/119/120, g1 for L1 on
+# w1001 119 and w1170 116; all with the read-only CA1 recorder (NEURA_CA1REC=lesion). 11 jobs, one round. Results: results/i35/<arm>_<seed>.
+set -uo pipefail
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$REPO"
+OUT="$REPO/results/i35"
+mkdir -p "$OUT"
+[ -f "$OUT/DONE" ] && { echo "finished attempt present: refusing"; exit 1; }
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 NUMBA_NUM_THREADS=1 PYTHONHASHSEED=0
+export NEURA_WORLD_DIR="$REPO/results/worlds"
+export NEURA_CA1REC=lesion
+say() { echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) $*"; }
+STATUS="started"
+finish() { rc=$?; [ "$STATUS" = "started" ] && STATUS="FAILED: exit $rc"; echo "$STATUS" > "$OUT/STATUS"; say "STATUS: $STATUS"; date -u > "$OUT/DONE"; }
+trap finish EXIT
+VENV="$REPO/build/venv-s10c"; PY="$VENV/bin/python"
+UV="$(command -v uv || true)"; [ -z "$UV" ] && [ -x /root/.local/bin/uv ] && UV=/root/.local/bin/uv
+if [ ! -x "$PY" ]; then if [ -n "$UV" ]; then "$UV" venv --python 3.11 "$VENV"; else python3 -m venv "$VENV"; fi; fi
+if [ -n "$UV" ]; then "$UV" pip install --python "$PY" -q -r requirements.txt; else "$PY" -m pip install -q -r requirements.txt; fi
+export PY OUT
+"$PY" -m a0.d36 check-gen > "$OUT/check_gen.log" 2>&1 || { STATUS="FAILED: check-gen"; exit 3; }
+"$PY" -m a0.world_ship guard --out "$OUT/d38_guard.json" > "$OUT/guard.log" 2>&1 || { STATUS="FAILED: D38 guard"; exit 8; }
+source "$REPO/a0/wave_lib.sh"
+COM="--kind r6a --trigger d36a --cap 12 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-gate hard:p5:g6 --dg-instruct core:1.7 --w-ca3i-ca3 6.0"
+job_cmd() { case "$1" in
+  L1) echo "$PY -m a0.d47 job $COM --world 1001 --cf g66d50 --seed $2 --out $OUT/L1_$2";;
+  L1w) echo "$PY -m a0.d47 job $COM --world 1170 --cf g66d50 --seed $2 --out $OUT/L1w_$2";;
+  g1) echo "$PY -m a0.d47 job $COM --world 1001 --cf g1 --ref-arm g66d50 --seed $2 --out $OUT/g1_$2";;
+  g1w) echo "$PY -m a0.d47 job $COM --world 1170 --cf g1 --ref-arm g66d50 --seed $2 --out $OUT/g1w_$2";; esac; }
+say "guard passed; 11 jobs in one round (CA1 recorder on)"
+printf "L1 119\nL1 125\nL1 126\nL1 127\nL1 128\nL1w 116\nL1w 117\nL1w 119\nL1w 120\ng1 119\ng1w 116\n" | run_wave "$OUT" 11 20 4000 > "$OUT/wave.log" 2>&1 || { STATUS="FAILED: wave $(tail -n 1 "$OUT/wave.log")"; exit 4; }
+n=$(ls "$OUT"/*_1[12][0-9]/*_ca1rec.json 2>/dev/null | wc -l)
+[ "$n" = 11 ] || { STATUS="FAILED: $n of 11 ca1rec files"; exit 4; }
+if grep -l Traceback "$OUT"/job_*.log >/dev/null 2>&1; then STATUS="FAILED: traceback"; exit 5; fi
+STATUS="DONE: Item 35 finished"

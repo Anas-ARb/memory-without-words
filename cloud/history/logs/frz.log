@@ -1,0 +1,30 @@
+08:46:03 [frz] begin: expected 70 min, hard limit 140 min (until 11:06)
+created neura-1 138.201.189.55
+08:46:40 watchdog installed: active; token MISSING
+08:46:43 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+08:48:27 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+08:48:27 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+08:48:31 [frz] server up; deadline written on the server
+8202841a33a3a3b6cf072c6ef913a7e7020f1a91
+manifest.json
+w1.pkl
+w9003.pkl
+1
+08:50:14 [frz] freeze diagnostic running (commit 8202841a33a3a3b6cf072c6ef913a7e7020f1a91)
+08:50:14 [frz] progress-aware limit on: units 4 per job, stall floor 10 min, money cap 16:45 (2.0 EUR)
+08:59:01 [frz] projection after first units: finish about 09:32, about 0.23 EUR (cap 16:45; slowest unit 8.8 min)
+DONE: freeze diagnostic finished
+09:15:16 [frz] freeze diagnostic home in /d/PP/cell-place-memory-a0/results/frz_cloud
+09:15:16 [frz] freeze diagnostic done
+09:15:16 [frz] exit code 0 after 29 min: bringing results home and the server down
+09:15:18 [frz] freeze diagnostic home in /d/PP/cell-place-memory-a0/results/frz_cloud
+09:15:33 [frz] full results tree home in /d/PP/cell-place-memory-a0/results/frz_cloud/full
+09:15:35 bringing results, audits and run copies home
+09:15:49 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+09:15:49 refreshing the snapshot
+snapshot 451484736 (1 older removed)
+deleted neura-1
+09:16:37 deleted; billing stopped (snapshot kept for the next 'up')
+09:16:37 [frz] server gone; billing stopped
+09:16:37 [frz] job time 0.48 h, about 0.12 EUR at 0.2452 EUR/h

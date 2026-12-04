@@ -1,0 +1,35 @@
+23:12:45 [tc3] begin: expected 60 min, hard limit 120 min (until 01:12)
+preflight: smoke 1 passed in 122 s (10.9 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --world 1001 --days 5 --rp --iltd --tc s34 --pc1
+preflight: smoke 2 passed in 112 s (11 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --s3norm-off --world 1001 --days 5 --rp --iltd --tc s3 --pc1
+preflight: all 2 smoke(s) passed from a clean export of cdf5e18fb8a237cab4f10560350c23b75cf1c56b
+23:16:41 [tc3] preflight smokes passed from a clean export of cdf5e18fb8a237cab4f10560350c23b75cf1c56b
+created neura-1 138.201.189.55
+23:17:39 watchdog installed: active; token present
+23:17:41 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+23:19:39 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+23:19:39 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+23:19:43 [tc3] server up; deadline written on the server
+cdf5e18fb8a237cab4f10560350c23b75cf1c56b
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+23:21:28 [tc3] TC test running (commit cdf5e18fb8a237cab4f10560350c23b75cf1c56b)
+23:21:29 [tc3] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 03:07 (1.0 EUR)
+23:29:10 [tc3] projection after first units: finish about 00:04, about 0.25 EUR (cap 03:07; slowest unit 7.1 min)
+DONE: TC test finished
+00:02:53 [tc3] TC OOM rerun home in /d/PP/cell-place-memory-a0/results/tc_cloud3
+00:02:53 [tc3] TC test done
+00:02:53 [tc3] exit code 0 after 50 min: bringing results home and the server down
+00:02:57 [tc3] TC OOM rerun home in /d/PP/cell-place-memory-a0/results/tc_cloud3
+00:03:00 [tc3] full results tree home in /d/PP/cell-place-memory-a0/results/tc_cloud3/full
+00:03:03 bringing results, audits and run copies home
+00:03:18 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+00:03:18 refreshing the snapshot
+snapshot 452155270 (1 older removed)
+deleted neura-1
+00:04:27 deleted; billing stopped (snapshot kept for the next 'up')
+00:04:27 [tc3] server gone; billing stopped
+00:04:28 [tc3] job time 0.83 h, about 0.20 EUR at 0.2452 EUR/h

@@ -1,0 +1,6248 @@
+{
+ "banner": [
+  "Stage A0. Mechanism only, synthetic data. Not a Stage A result.",
+  "D18 (BTSP end to end), report-only; licenses nothing (D11)"
+ ],
+ "version": "b208875fe074f9097bc7fcdee79330d3cb2c02ef316dd7adee32f47c6f09894a",
+ "dry_run": false,
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "primary_mcnemar_btsp_vs_twin": {
+  "c_btsp_hit_twin_miss": 146,
+  "b_twin_hit_btsp_miss": 0,
+  "p_one_sided": 1.1210387714598537e-44,
+  "n_pairs": 150
+ },
+ "pooled_hit_btsp": [
+  146,
+  150
+ ],
+ "pooled_hit_twin": [
+  0,
+  150
+ ],
+ "A1_reported_readability_bar": {
+  "per_seed": [
+   1.0,
+   0.9666666666666667,
+   1.0,
+   1.0,
+   0.9
+  ],
+  "mean": 0.9733333333333334,
+  "n_seeds_ok": 5,
+  "pass": true
+ },
+ "gates": [
+  {
+   "seed": 101,
+   "status_B": "complete",
+   "status_T": "complete",
+   "eci_day1_B": 24.07771863002255,
+   "eci_day1_T": 15.970801942440065,
+   "ca3i_day1_B": 10.077607198357512,
+   "ca3i_day1_T": 9.000383361420127,
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "pass": true
+  },
+  {
+   "seed": 102,
+   "status_B": "complete",
+   "status_T": "complete",
+   "eci_day1_B": 17.620933416179128,
+   "eci_day1_T": 11.135861883562496,
+   "ca3i_day1_B": 9.627889366172212,
+   "ca3i_day1_T": 8.780615982706655,
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "pass": true
+  },
+  {
+   "seed": 103,
+   "status_B": "complete",
+   "status_T": "complete",
+   "eci_day1_B": 19.233542222157812,
+   "eci_day1_T": 12.731441171096089,
+   "ca3i_day1_B": 9.931719066105163,
+   "ca3i_day1_T": 8.938869277165576,
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "pass": true
+  },
+  {
+   "seed": 104,
+   "status_B": "complete",
+   "status_T": "complete",
+   "eci_day1_B": 18.975213086422908,
+   "eci_day1_T": 12.235564684847409,
+   "ca3i_day1_B": 9.910313827327398,
+   "ca3i_day1_T": 8.868938569896466,
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "pass": true
+  },
+  {
+   "seed": 105,
+   "status_B": "complete",
+   "status_T": "complete",
+   "eci_day1_B": 19.964945607579327,
+   "eci_day1_T": 12.635036778542503,
+   "ca3i_day1_B": 9.899403390086304,
+   "ca3i_day1_T": 8.95913151775618,
+   "eci_ok": true,
+   "ca3i_ok": true,
+   "loop_gain_ok": true,
+   "fields_ok": true,
+   "set4_ok": true,
+   "cap_ok": true,
+   "pass": true
+  }
+ ],
+ "gates_all_pass": true,
+ "per_seed": [
+  {
+   "seed": 101,
+   "hit": 1.0,
+   "twin_hit": 0.0,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 6,
+      "G": 7,
+      "Pc": 8,
+      "Gc": 0
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       453.33333333333337,
+       536.6666666666667,
+       443.33333333333337,
+       366.6666666666667,
+       453.33333333333337,
+       416.6666666666667,
+       450.0,
+       426.6666666666667,
+       450.0,
+       400.0
+      ],
+      "ens_cut": [
+       263.33333333333337,
+       286.6666666666667,
+       260.0,
+       260.0,
+       276.6666666666667,
+       273.33333333333337,
+       266.6666666666667,
+       240.0,
+       273.33333333333337,
+       263.33333333333337
+      ],
+      "ca3i_read": [
+       17.433333333333337,
+       17.933333333333334,
+       15.866666666666667,
+       13.200000000000001,
+       16.6,
+       14.966666666666669,
+       15.433333333333334,
+       14.066666666666666,
+       14.933333333333335,
+       14.966666666666669
+      ],
+      "eci_read": [
+       80.37037037037037,
+       92.22222222222223,
+       74.25925925925927,
+       56.48148148148148,
+       75.55555555555556,
+       69.35185185185186,
+       71.57407407407408,
+       65.46296296296296,
+       71.94444444444444,
+       71.57407407407408
+      ],
+      "extras": [
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": true,
+        "n_above": 6,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       13.333333333333334,
+       6.666666666666667,
+       16.666666666666668,
+       26.666666666666668,
+       26.666666666666668,
+       26.666666666666668,
+       20.0,
+       23.333333333333336,
+       10.0,
+       3.3333333333333335
+      ],
+      "ens_cut": [
+       16.666666666666668,
+       10.0,
+       6.666666666666667,
+       23.333333333333336,
+       16.666666666666668,
+       10.0,
+       16.666666666666668,
+       23.333333333333336,
+       20.0,
+       20.0
+      ],
+      "ca3i_read": [
+       10.666666666666668,
+       10.033333333333333,
+       13.200000000000001,
+       11.966666666666667,
+       12.033333333333333,
+       14.033333333333333,
+       12.266666666666667,
+       11.6,
+       9.633333333333335,
+       10.366666666666667
+      ],
+      "eci_read": [
+       1.2962962962962963,
+       1.2962962962962963,
+       3.7962962962962963,
+       1.0185185185185186,
+       0.6481481481481481,
+       2.6851851851851856,
+       1.6666666666666667,
+       0.925925925925926,
+       0.8333333333333334,
+       1.4814814814814814
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 1,
+      "P": 6,
+      "G": 7,
+      "Pc": 8,
+      "Gc": 0,
+      "overlap_P_Pc": 0.027942184287583112,
+      "read_level": 2.293884598882716,
+      "lived_drive": 4616.3768713768795,
+      "w0_drive": 2259.0,
+      "W_freeze": 2.293841865521296
+     },
+     "twin_level": {
+      "round": 1,
+      "P": 6,
+      "G": 7,
+      "Pc": 8,
+      "Gc": 0,
+      "overlap_P_Pc": 0.027942184287583112,
+      "read_level": 1.216525588767837,
+      "lived_drive": 2653.496089885701,
+      "w0_drive": 2259.0,
+      "W_freeze": 1.216428987188977
+     },
+     "window": {
+      "day": 1,
+      "t": 64274.87344660222,
+      "place": 6,
+      "groups": [
+       7
+      ],
+      "dwell_min": 14.991283007495246,
+      "per_group": {
+       "7": {
+        "n_syn": 123,
+        "W_post_scale": 2.343508910886021,
+        "W_pre_scale": 2.4332909021471627,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.65081351689612,
+     "loop_gain_twin": 1.0612244897959184
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 19,
+      "G": 2,
+      "Pc": 20,
+      "Gc": 5
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.1683333333333342,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       656.6666666666667,
+       570.0,
+       590.0,
+       586.6666666666667,
+       570.0,
+       513.3333333333334,
+       610.0,
+       510.0,
+       626.6666666666667,
+       520.0
+      ],
+      "ens_cut": [
+       410.0,
+       376.6666666666667,
+       386.6666666666667,
+       363.33333333333337,
+       333.33333333333337,
+       403.33333333333337,
+       376.6666666666667,
+       376.6666666666667,
+       406.6666666666667,
+       383.33333333333337
+      ],
+      "ca3i_read": [
+       22.3,
+       19.6,
+       18.96666666666667,
+       18.633333333333333,
+       17.900000000000002,
+       18.133333333333336,
+       20.76666666666667,
+       17.933333333333334,
+       22.433333333333337,
+       16.96666666666667
+      ],
+      "eci_read": [
+       106.94444444444446,
+       90.37037037037037,
+       91.01851851851853,
+       88.14814814814815,
+       85.0925925925926,
+       77.22222222222223,
+       96.94444444444444,
+       75.64814814814815,
+       100.18518518518519,
+       78.61111111111111
+      ],
+      "extras": [
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": true,
+        "n_above": 6,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       26.666666666666668,
+       36.66666666666667,
+       53.333333333333336,
+       40.0,
+       53.333333333333336,
+       43.333333333333336,
+       30.0,
+       33.333333333333336,
+       56.66666666666667,
+       33.333333333333336
+      ],
+      "ens_cut": [
+       56.66666666666667,
+       43.333333333333336,
+       80.0,
+       50.0,
+       43.333333333333336,
+       43.333333333333336,
+       43.333333333333336,
+       50.0,
+       40.0,
+       36.66666666666667
+      ],
+      "ca3i_read": [
+       9.766666666666667,
+       14.066666666666666,
+       12.566666666666666,
+       10.966666666666667,
+       10.200000000000001,
+       12.333333333333334,
+       11.6,
+       11.066666666666666,
+       10.166666666666666,
+       10.166666666666666
+      ],
+      "eci_read": [
+       0.5555555555555556,
+       4.074074074074074,
+       2.314814814814815,
+       1.851851851851852,
+       0.925925925925926,
+       2.1296296296296298,
+       1.2037037037037037,
+       0.8333333333333334,
+       1.1111111111111112,
+       1.1111111111111112
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 2,
+      "P": 19,
+      "G": 2,
+      "Pc": 20,
+      "Gc": 5,
+      "overlap_P_Pc": 0.027942184287583126,
+      "read_level": 2.283752928669177,
+      "lived_drive": 5001.979684548146,
+      "w0_drive": 2434.875,
+      "W_freeze": 2.283607405345185
+     },
+     "twin_level": {
+      "round": 2,
+      "P": 19,
+      "G": 2,
+      "Pc": 20,
+      "Gc": 5,
+      "overlap_P_Pc": 0.027942184287583126,
+      "read_level": 1.232124407888016,
+      "lived_drive": 2899.0512768985677,
+      "w0_drive": 2434.875,
+      "W_freeze": 1.2320358619642737
+     },
+     "window": {
+      "day": 1,
+      "t": 65858.65058130102,
+      "place": 19,
+      "groups": [
+       2
+      ],
+      "dwell_min": 60.0,
+      "per_group": {
+       "2": {
+        "n_syn": 135,
+        "W_post_scale": 2.3814559254884524,
+        "W_pre_scale": 2.4873222067765046,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.5074235807860261,
+     "loop_gain_twin": 0.8356164383561644
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 8,
+      "G": 5,
+      "Pc": 16,
+      "Gc": 0
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.1683333333333342,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       350.0,
+       323.33333333333337,
+       256.6666666666667,
+       370.0,
+       310.0,
+       296.6666666666667,
+       423.33333333333337,
+       376.6666666666667,
+       333.33333333333337,
+       393.33333333333337
+      ],
+      "ens_cut": [
+       200.0,
+       186.66666666666669,
+       196.66666666666669,
+       200.0,
+       180.0,
+       206.66666666666669,
+       223.33333333333334,
+       176.66666666666669,
+       186.66666666666669,
+       210.0
+      ],
+      "ca3i_read": [
+       13.700000000000001,
+       14.966666666666669,
+       10.700000000000001,
+       15.100000000000001,
+       14.700000000000001,
+       12.666666666666666,
+       15.933333333333335,
+       15.433333333333334,
+       16.76666666666667,
+       15.966666666666667
+      ],
+      "eci_read": [
+       52.592592592592595,
+       54.53703703703704,
+       36.574074074074076,
+       60.0,
+       50.092592592592595,
+       41.66666666666667,
+       64.07407407407408,
+       56.94444444444444,
+       52.03703703703704,
+       66.01851851851853
+      ],
+      "extras": [
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": true,
+        "n_above": 6,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.1683333333333342,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       3.3333333333333335,
+       10.0,
+       3.3333333333333335,
+       3.3333333333333335,
+       3.3333333333333335,
+       3.3333333333333335,
+       3.3333333333333335,
+       6.666666666666667,
+       3.3333333333333335,
+       6.666666666666667
+      ],
+      "ens_cut": [
+       0.0,
+       3.3333333333333335,
+       0.0,
+       3.3333333333333335,
+       3.3333333333333335,
+       10.0,
+       10.0,
+       10.0,
+       3.3333333333333335,
+       10.0
+      ],
+      "ca3i_read": [
+       13.133333333333333,
+       12.200000000000001,
+       10.1,
+       8.8,
+       10.266666666666667,
+       13.966666666666669,
+       12.200000000000001,
+       11.7,
+       12.733333333333333,
+       9.933333333333334
+      ],
+      "eci_read": [
+       1.0185185185185186,
+       2.037037037037037,
+       0.37037037037037035,
+       1.1111111111111112,
+       0.462962962962963,
+       0.925925925925926,
+       1.388888888888889,
+       0.925925925925926,
+       1.4814814814814814,
+       0.8333333333333334
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 3,
+      "P": 8,
+      "G": 5,
+      "Pc": 16,
+      "Gc": 0,
+      "overlap_P_Pc": 0.027942184287583098,
+      "read_level": 2.246754571725977,
+      "lived_drive": 3856.5653135564858,
+      "w0_drive": 1972.875,
+      "W_freeze": 2.246555612630693
+     },
+     "twin_level": {
+      "round": 3,
+      "P": 8,
+      "G": 5,
+      "Pc": 16,
+      "Gc": 0,
+      "overlap_P_Pc": 0.027942184287583098,
+      "read_level": 1.1820888039128299,
+      "lived_drive": 2247.9884216117975,
+      "w0_drive": 1972.875,
+      "W_freeze": 1.1819307895088236
+     },
+     "window": {
+      "day": 1,
+      "t": 41490.556274317016,
+      "place": 8,
+      "groups": [
+       5
+      ],
+      "dwell_min": 15.994686346080577,
+      "per_group": {
+       "5": {
+        "n_syn": 102,
+        "W_post_scale": 2.422730089183212,
+        "W_pre_scale": 2.5000051972069324,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.7457627118644068,
+     "loop_gain_twin": 0.875
+    }
+   ]
+  },
+  {
+   "seed": 102,
+   "hit": 0.9666666666666667,
+   "twin_hit": 0.0,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 0,
+      "Gc": 3
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.1683333333333342,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       306.6666666666667,
+       263.33333333333337,
+       233.33333333333334,
+       256.6666666666667,
+       196.66666666666669,
+       270.0,
+       260.0,
+       303.33333333333337,
+       246.66666666666669,
+       300.0
+      ],
+      "ens_cut": [
+       203.33333333333334,
+       163.33333333333334,
+       210.0,
+       196.66666666666669,
+       166.66666666666669,
+       193.33333333333334,
+       166.66666666666669,
+       176.66666666666669,
+       176.66666666666669,
+       180.0
+      ],
+      "ca3i_read": [
+       13.700000000000001,
+       10.600000000000001,
+       10.533333333333335,
+       13.133333333333333,
+       11.966666666666667,
+       15.3,
+       13.966666666666669,
+       13.700000000000001,
+       11.466666666666667,
+       12.066666666666668
+      ],
+      "eci_read": [
+       53.518518518518526,
+       35.55555555555556,
+       27.407407407407405,
+       37.407407407407405,
+       19.074074074074076,
+       43.98148148148148,
+       35.370370370370374,
+       46.2962962962963,
+       38.888888888888886,
+       39.074074074074076
+      ],
+      "extras": [
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 5,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       10.0,
+       16.666666666666668,
+       10.0,
+       23.333333333333336,
+       20.0,
+       20.0,
+       20.0,
+       10.0,
+       13.333333333333334,
+       6.666666666666667
+      ],
+      "ens_cut": [
+       20.0,
+       13.333333333333334,
+       26.666666666666668,
+       26.666666666666668,
+       23.333333333333336,
+       16.666666666666668,
+       23.333333333333336,
+       16.666666666666668,
+       20.0,
+       13.333333333333334
+      ],
+      "ca3i_read": [
+       11.266666666666667,
+       11.933333333333334,
+       11.833333333333334,
+       10.3,
+       10.5,
+       11.366666666666667,
+       12.833333333333334,
+       12.533333333333333,
+       10.733333333333334,
+       11.133333333333333
+      ],
+      "eci_read": [
+       1.5740740740740742,
+       1.1111111111111112,
+       2.314814814814815,
+       1.0185185185185186,
+       1.7592592592592593,
+       0.6481481481481481,
+       4.351851851851852,
+       1.6666666666666667,
+       1.2962962962962963,
+       1.5740740740740742
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 0,
+      "Gc": 3,
+      "overlap_P_Pc": 0.027942184287583095,
+      "read_level": 2.1880521849539045,
+      "lived_drive": 3795.19439092149,
+      "w0_drive": 1965.0,
+      "W_freeze": 2.188040560012181
+     },
+     "twin_level": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 0,
+      "Gc": 3,
+      "overlap_P_Pc": 0.027942184287583095,
+      "read_level": 1.1566903395075845,
+      "lived_drive": 2206.381468011434,
+      "w0_drive": 1965.0,
+      "W_freeze": 1.1566368261276874
+     },
+     "window": {
+      "day": 1,
+      "t": 41490.556274317016,
+      "place": 8,
+      "groups": [
+       5
+      ],
+      "dwell_min": 15.994686346080577,
+      "per_group": {
+       "5": {
+        "n_syn": 104,
+        "W_post_scale": 2.363444863746679,
+        "W_pre_scale": 2.450949780232769,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.438181818181818,
+     "loop_gain_twin": 0.7499999999999999
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 16,
+      "Gc": 5
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       163.33333333333334,
+       156.66666666666669,
+       206.66666666666669,
+       210.0,
+       220.0,
+       173.33333333333334,
+       213.33333333333334,
+       200.0,
+       180.0,
+       276.6666666666667
+      ],
+      "ens_cut": [
+       170.0,
+       170.0,
+       156.66666666666669,
+       136.66666666666669,
+       150.0,
+       180.0,
+       160.0,
+       173.33333333333334,
+       170.0,
+       166.66666666666669
+      ],
+      "ca3i_read": [
+       12.533333333333333,
+       13.100000000000001,
+       11.533333333333333,
+       14.233333333333333,
+       12.833333333333334,
+       12.266666666666667,
+       14.166666666666668,
+       11.833333333333334,
+       11.533333333333333,
+       14.633333333333333
+      ],
+      "eci_read": [
+       16.296296296296298,
+       10.462962962962964,
+       14.537037037037036,
+       22.685185185185187,
+       17.314814814814817,
+       10.925925925925926,
+       20.09259259259259,
+       18.055555555555557,
+       13.333333333333334,
+       37.22222222222222
+      ],
+      "extras": [
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 5,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       0.0,
+       3.3333333333333335,
+       0.0,
+       3.3333333333333335,
+       10.0,
+       0.0,
+       0.0,
+       0.0,
+       3.3333333333333335,
+       10.0
+      ],
+      "ens_cut": [
+       3.3333333333333335,
+       3.3333333333333335,
+       3.3333333333333335,
+       0.0,
+       3.3333333333333335,
+       6.666666666666667,
+       3.3333333333333335,
+       3.3333333333333335,
+       0.0,
+       6.666666666666667
+      ],
+      "ca3i_read": [
+       13.266666666666667,
+       12.133333333333335,
+       11.333333333333334,
+       10.233333333333333,
+       13.9,
+       12.733333333333333,
+       13.9,
+       9.333333333333334,
+       12.533333333333333,
+       11.933333333333334
+      ],
+      "eci_read": [
+       2.037037037037037,
+       1.0185185185185186,
+       1.4814814814814814,
+       0.925925925925926,
+       2.4074074074074074,
+       3.4259259259259256,
+       4.074074074074074,
+       0.5555555555555556,
+       1.1111111111111112,
+       1.6666666666666667
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 16,
+      "Gc": 5,
+      "overlap_P_Pc": 0.2223537474300655,
+      "read_level": 2.344888380188576,
+      "lived_drive": 3914.928413154328,
+      "w0_drive": 1922.8125,
+      "W_freeze": 2.344870838431255
+     },
+     "twin_level": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 16,
+      "Gc": 5,
+      "overlap_P_Pc": 0.2223537474300655,
+      "read_level": 1.1332877367780352,
+      "lived_drive": 2120.244960102465,
+      "w0_drive": 1922.8125,
+      "W_freeze": 1.133267091323625
+     },
+     "window": {
+      "day": 1,
+      "t": 64274.87344660222,
+      "place": 6,
+      "groups": [
+       7
+      ],
+      "dwell_min": 14.991283007495246,
+      "per_group": {
+       "7": {
+        "n_syn": 100,
+        "W_post_scale": 2.4591623859494187,
+        "W_pre_scale": 2.5420640684184295,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.2244897959183674,
+     "loop_gain_twin": 0.8999999999999999
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 3,
+      "Gc": 7
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       190.0,
+       180.0,
+       200.0,
+       200.0,
+       176.66666666666669,
+       176.66666666666669,
+       200.0,
+       203.33333333333334,
+       190.0,
+       206.66666666666669
+      ],
+      "ens_cut": [
+       186.66666666666669,
+       146.66666666666669,
+       180.0,
+       176.66666666666669,
+       186.66666666666669,
+       160.0,
+       166.66666666666669,
+       170.0,
+       160.0,
+       166.66666666666669
+      ],
+      "ca3i_read": [
+       12.633333333333335,
+       11.7,
+       13.933333333333334,
+       13.533333333333333,
+       12.066666666666668,
+       12.333333333333334,
+       12.0,
+       11.7,
+       11.0,
+       12.933333333333334
+      ],
+      "eci_read": [
+       12.407407407407408,
+       10.462962962962964,
+       16.296296296296298,
+       16.574074074074076,
+       13.148148148148149,
+       10.0,
+       16.75925925925926,
+       18.796296296296298,
+       14.074074074074074,
+       15.277777777777777
+      ],
+      "extras": [
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 5,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       13.333333333333334,
+       6.666666666666667,
+       13.333333333333334,
+       3.3333333333333335,
+       3.3333333333333335,
+       3.3333333333333335,
+       10.0,
+       3.3333333333333335,
+       3.3333333333333335,
+       10.0
+      ],
+      "ens_cut": [
+       10.0,
+       10.0,
+       16.666666666666668,
+       3.3333333333333335,
+       0.0,
+       6.666666666666667,
+       6.666666666666667,
+       13.333333333333334,
+       0.0,
+       3.3333333333333335
+      ],
+      "ca3i_read": [
+       11.4,
+       12.9,
+       11.6,
+       12.4,
+       10.233333333333333,
+       11.066666666666666,
+       14.100000000000001,
+       11.100000000000001,
+       12.133333333333335,
+       12.6
+      ],
+      "eci_read": [
+       1.2037037037037037,
+       3.9814814814814814,
+       3.0555555555555554,
+       2.962962962962963,
+       1.4814814814814814,
+       1.388888888888889,
+       3.4259259259259256,
+       3.1481481481481484,
+       2.962962962962963,
+       4.166666666666667
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 3,
+      "Gc": 7,
+      "overlap_P_Pc": 0.09274603866841086,
+      "read_level": 2.3582312966235577,
+      "lived_drive": 3999.1177102861184,
+      "w0_drive": 1947.0,
+      "W_freeze": 2.3581784011243103
+     },
+     "twin_level": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 3,
+      "Gc": 7,
+      "overlap_P_Pc": 0.09274603866841086,
+      "read_level": 1.2622974351389762,
+      "lived_drive": 2343.298637315601,
+      "w0_drive": 1947.0,
+      "W_freeze": 1.262222889515302
+     },
+     "window": {
+      "day": 1,
+      "t": 65858.65058130102,
+      "place": 19,
+      "groups": [
+       2
+      ],
+      "dwell_min": 60.0,
+      "per_group": {
+       "2": {
+        "n_syn": 102,
+        "W_post_scale": 2.497883086605603,
+        "W_pre_scale": 2.589223399800416,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.1313725490196078,
+     "loop_gain_twin": 1.0
+    }
+   ]
+  },
+  {
+   "seed": 103,
+   "hit": 1.0,
+   "twin_hit": 0.0,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 6,
+      "Gc": 0
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       246.66666666666669,
+       280.0,
+       283.33333333333337,
+       290.0,
+       236.66666666666669,
+       216.66666666666669,
+       233.33333333333334,
+       223.33333333333334,
+       240.0,
+       293.33333333333337
+      ],
+      "ens_cut": [
+       256.6666666666667,
+       233.33333333333334,
+       236.66666666666669,
+       213.33333333333334,
+       223.33333333333334,
+       213.33333333333334,
+       213.33333333333334,
+       220.0,
+       233.33333333333334,
+       233.33333333333334
+      ],
+      "ca3i_read": [
+       12.166666666666666,
+       13.5,
+       13.566666666666668,
+       14.966666666666669,
+       12.333333333333334,
+       12.566666666666666,
+       12.966666666666667,
+       13.066666666666666,
+       12.166666666666666,
+       12.4
+      ],
+      "eci_read": [
+       20.64814814814815,
+       28.611111111111114,
+       27.777777777777782,
+       29.35185185185185,
+       18.333333333333336,
+       11.203703703703704,
+       17.87037037037037,
+       20.27777777777778,
+       17.5,
+       28.333333333333336
+      ],
+      "extras": [
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 4,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       10.0,
+       23.333333333333336,
+       10.0,
+       6.666666666666667,
+       6.666666666666667,
+       20.0,
+       16.666666666666668,
+       6.666666666666667,
+       10.0,
+       10.0
+      ],
+      "ens_cut": [
+       16.666666666666668,
+       10.0,
+       13.333333333333334,
+       20.0,
+       30.0,
+       6.666666666666667,
+       30.0,
+       20.0,
+       23.333333333333336,
+       10.0
+      ],
+      "ca3i_read": [
+       14.066666666666666,
+       12.9,
+       11.466666666666667,
+       13.333333333333334,
+       11.566666666666668,
+       10.866666666666667,
+       11.6,
+       12.933333333333334,
+       10.466666666666667,
+       14.433333333333334
+      ],
+      "eci_read": [
+       1.388888888888889,
+       1.0185185185185186,
+       1.388888888888889,
+       2.314814814814815,
+       0.462962962962963,
+       0.09259259259259259,
+       2.1296296296296298,
+       1.5740740740740742,
+       0.37037037037037035,
+       2.1296296296296298
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 6,
+      "Gc": 0,
+      "overlap_P_Pc": 0.027942184287583112,
+      "read_level": 2.1603323902310496,
+      "lived_drive": 4213.615976575097,
+      "w0_drive": 2185.5,
+      "W_freeze": 2.1603194072900433
+     },
+     "twin_level": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 6,
+      "Gc": 0,
+      "overlap_P_Pc": 0.027942184287583112,
+      "read_level": 1.1668100971227382,
+      "lived_drive": 2477.063198508407,
+      "w0_drive": 2185.5,
+      "W_freeze": 1.1667640103464947
+     },
+     "window": {
+      "day": 1,
+      "t": 41490.556274317016,
+      "place": 8,
+      "groups": [
+       5
+      ],
+      "dwell_min": 15.994686346080577,
+      "per_group": {
+       "5": {
+        "n_syn": 118,
+        "W_post_scale": 2.3326120844297273,
+        "W_pre_scale": 2.4195669656360987,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.117130307467057,
+     "loop_gain_twin": 0.6666666666666666
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 4,
+      "Gc": 6
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.33333333333333337,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       false,
+       false,
+       false,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       173.33333333333334,
+       230.0,
+       180.0,
+       210.0,
+       256.6666666666667,
+       183.33333333333334,
+       196.66666666666669,
+       176.66666666666669,
+       166.66666666666669,
+       190.0
+      ],
+      "ens_cut": [
+       166.66666666666669,
+       170.0,
+       163.33333333333334,
+       170.0,
+       186.66666666666669,
+       153.33333333333334,
+       160.0,
+       166.66666666666669,
+       190.0,
+       210.0
+      ],
+      "ca3i_read": [
+       14.700000000000001,
+       14.233333333333333,
+       12.3,
+       14.033333333333333,
+       13.600000000000001,
+       11.766666666666666,
+       13.966666666666669,
+       12.133333333333335,
+       12.666666666666666,
+       14.033333333333333
+      ],
+      "eci_read": [
+       9.351851851851851,
+       18.24074074074074,
+       11.574074074074074,
+       16.203703703703702,
+       27.5,
+       13.425925925925926,
+       14.907407407407408,
+       12.222222222222221,
+       12.592592592592593,
+       15.648148148148149
+      ],
+      "extras": [
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 4,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       13.333333333333334,
+       13.333333333333334,
+       3.3333333333333335,
+       13.333333333333334,
+       10.0,
+       6.666666666666667,
+       3.3333333333333335,
+       6.666666666666667,
+       10.0,
+       13.333333333333334
+      ],
+      "ens_cut": [
+       6.666666666666667,
+       23.333333333333336,
+       10.0,
+       6.666666666666667,
+       6.666666666666667,
+       3.3333333333333335,
+       13.333333333333334,
+       6.666666666666667,
+       6.666666666666667,
+       0.0
+      ],
+      "ca3i_read": [
+       11.433333333333334,
+       14.800000000000002,
+       12.6,
+       11.766666666666666,
+       11.500000000000002,
+       14.133333333333335,
+       11.833333333333334,
+       13.433333333333335,
+       12.833333333333334,
+       12.266666666666667
+      ],
+      "eci_read": [
+       0.6481481481481481,
+       2.2222222222222223,
+       1.388888888888889,
+       2.1296296296296298,
+       1.1111111111111112,
+       1.4814814814814814,
+       1.851851851851852,
+       1.1111111111111112,
+       2.8703703703703707,
+       0.6481481481481481
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 4,
+      "Gc": 6,
+      "overlap_P_Pc": 0.027942184287583115,
+      "read_level": 2.2345654437014284,
+      "lived_drive": 3876.0355660220503,
+      "w0_drive": 1974.1875,
+      "W_freeze": 2.2345411946541844
+     },
+     "twin_level": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 4,
+      "Gc": 6,
+      "overlap_P_Pc": 0.027942184287583115,
+      "read_level": 1.167763319273298,
+      "lived_drive": 2232.626893340516,
+      "w0_drive": 1974.1875,
+      "W_freeze": 1.1676706974169568
+     },
+     "window": {
+      "day": 1,
+      "t": 64274.87344660222,
+      "place": 6,
+      "groups": [
+       7
+      ],
+      "dwell_min": 14.991283007495246,
+      "per_group": {
+       "7": {
+        "n_syn": 104,
+        "W_post_scale": 2.3410295360879525,
+        "W_pre_scale": 2.419782486203945,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.130518234165067,
+     "loop_gain_twin": 1.1199999999999999
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 16,
+      "Gc": 0
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       396.6666666666667,
+       296.6666666666667,
+       306.6666666666667,
+       313.33333333333337,
+       353.33333333333337,
+       363.33333333333337,
+       343.33333333333337,
+       320.0,
+       363.33333333333337,
+       323.33333333333337
+      ],
+      "ens_cut": [
+       243.33333333333334,
+       263.33333333333337,
+       253.33333333333334,
+       240.0,
+       246.66666666666669,
+       246.66666666666669,
+       246.66666666666669,
+       230.0,
+       266.6666666666667,
+       243.33333333333334
+      ],
+      "ca3i_read": [
+       15.966666666666667,
+       13.600000000000001,
+       13.066666666666666,
+       12.833333333333334,
+       15.933333333333335,
+       14.5,
+       13.633333333333333,
+       13.733333333333334,
+       14.133333333333335,
+       11.933333333333334
+      ],
+      "eci_read": [
+       58.333333333333336,
+       38.333333333333336,
+       43.333333333333336,
+       44.53703703703704,
+       58.61111111111111,
+       54.81481481481481,
+       55.0,
+       49.81481481481482,
+       55.092592592592595,
+       43.42592592592593
+      ],
+      "extras": [
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 4,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       3.3333333333333335,
+       10.0,
+       3.3333333333333335,
+       3.3333333333333335,
+       6.666666666666667,
+       20.0,
+       6.666666666666667,
+       6.666666666666667,
+       20.0,
+       10.0
+      ],
+      "ens_cut": [
+       0.0,
+       20.0,
+       16.666666666666668,
+       3.3333333333333335,
+       10.0,
+       10.0,
+       16.666666666666668,
+       3.3333333333333335,
+       3.3333333333333335,
+       16.666666666666668
+      ],
+      "ca3i_read": [
+       12.266666666666667,
+       11.2,
+       12.133333333333335,
+       10.366666666666667,
+       11.866666666666667,
+       11.3,
+       11.3,
+       11.533333333333333,
+       9.433333333333334,
+       13.066666666666666
+      ],
+      "eci_read": [
+       3.0555555555555554,
+       1.4814814814814814,
+       2.1296296296296298,
+       0.925925925925926,
+       2.5,
+       1.2037037037037037,
+       1.851851851851852,
+       2.4074074074074074,
+       0.925925925925926,
+       2.314814814814815
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 16,
+      "Gc": 0,
+      "overlap_P_Pc": 0.027942184287583098,
+      "read_level": 2.324306889523193,
+      "lived_drive": 4118.693650713666,
+      "w0_drive": 2019.75,
+      "W_freeze": 2.3242671275821754
+     },
+     "twin_level": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 16,
+      "Gc": 0,
+      "overlap_P_Pc": 0.027942184287583098,
+      "read_level": 1.2046369819157823,
+      "lived_drive": 2344.086826525145,
+      "w0_drive": 2019.75,
+      "W_freeze": 1.2045611604046427
+     },
+     "window": {
+      "day": 1,
+      "t": 65858.65058130102,
+      "place": 19,
+      "groups": [
+       2
+      ],
+      "dwell_min": 60.0,
+      "per_group": {
+       "2": {
+        "n_syn": 107,
+        "W_post_scale": 2.4492162673967375,
+        "W_pre_scale": 2.5440230366219843,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.3629032258064517,
+     "loop_gain_twin": 0.9
+    }
+   ]
+  },
+  {
+   "seed": 104,
+   "hit": 1.0,
+   "twin_hit": 0.0,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 22,
+      "Gc": 1
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       406.6666666666667,
+       350.0,
+       366.6666666666667,
+       316.6666666666667,
+       286.6666666666667,
+       330.0,
+       303.33333333333337,
+       286.6666666666667,
+       353.33333333333337,
+       320.0
+      ],
+      "ens_cut": [
+       236.66666666666669,
+       246.66666666666669,
+       253.33333333333334,
+       206.66666666666669,
+       223.33333333333334,
+       246.66666666666669,
+       263.33333333333337,
+       230.0,
+       226.66666666666669,
+       236.66666666666669
+      ],
+      "ca3i_read": [
+       17.7,
+       14.466666666666667,
+       15.433333333333334,
+       14.766666666666666,
+       13.9,
+       15.066666666666666,
+       14.833333333333334,
+       14.233333333333333,
+       18.666666666666668,
+       13.566666666666668
+      ],
+      "eci_read": [
+       62.5,
+       46.48148148148148,
+       54.907407407407405,
+       40.46296296296297,
+       29.074074074074073,
+       41.2962962962963,
+       40.92592592592593,
+       35.0,
+       57.31481481481481,
+       38.611111111111114
+      ],
+      "extras": [
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 5,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       10.0,
+       10.0,
+       16.666666666666668,
+       13.333333333333334,
+       13.333333333333334,
+       13.333333333333334,
+       10.0,
+       16.666666666666668,
+       13.333333333333334,
+       10.0
+      ],
+      "ens_cut": [
+       23.333333333333336,
+       13.333333333333334,
+       3.3333333333333335,
+       3.3333333333333335,
+       10.0,
+       3.3333333333333335,
+       10.0,
+       13.333333333333334,
+       6.666666666666667,
+       6.666666666666667
+      ],
+      "ca3i_read": [
+       13.3,
+       10.766666666666667,
+       12.533333333333333,
+       9.9,
+       11.533333333333333,
+       10.166666666666666,
+       11.6,
+       10.9,
+       11.9,
+       12.433333333333334
+      ],
+      "eci_read": [
+       3.0555555555555554,
+       0.5555555555555556,
+       3.4259259259259256,
+       2.6851851851851856,
+       2.4074074074074074,
+       1.2962962962962963,
+       0.925925925925926,
+       1.4814814814814814,
+       2.2222222222222223,
+       2.1296296296296298
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 22,
+      "Gc": 1,
+      "overlap_P_Pc": 0.02794218428758312,
+      "read_level": 2.2665628326569554,
+      "lived_drive": 3983.8494676255027,
+      "w0_drive": 1995.1875,
+      "W_freeze": 2.2665481102503446
+     },
+     "twin_level": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 22,
+      "Gc": 1,
+      "overlap_P_Pc": 0.02794218428758312,
+      "read_level": 1.232564177020599,
+      "lived_drive": 2360.342328444468,
+      "w0_drive": 1995.1875,
+      "W_freeze": 1.2325327526634167
+     },
+     "window": {
+      "day": 1,
+      "t": 41490.556274317016,
+      "place": 8,
+      "groups": [
+       5
+      ],
+      "dwell_min": 15.994686346080577,
+      "per_group": {
+       "5": {
+        "n_syn": 106,
+        "W_post_scale": 2.4106435805384026,
+        "W_pre_scale": 2.49959358088431,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.4008438818565403,
+     "loop_gain_twin": 1.3571428571428572
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 19,
+      "G": 2,
+      "Pc": 8,
+      "Gc": 7
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.1683333333333342,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       286.6666666666667,
+       230.0,
+       250.0,
+       226.66666666666669,
+       276.6666666666667,
+       250.0,
+       256.6666666666667,
+       206.66666666666669,
+       290.0,
+       273.33333333333337
+      ],
+      "ens_cut": [
+       200.0,
+       186.66666666666669,
+       200.0,
+       206.66666666666669,
+       210.0,
+       220.0,
+       193.33333333333334,
+       196.66666666666669,
+       173.33333333333334,
+       206.66666666666669
+      ],
+      "ca3i_read": [
+       11.766666666666666,
+       15.066666666666666,
+       11.9,
+       13.0,
+       14.733333333333334,
+       14.3,
+       12.966666666666667,
+       12.833333333333334,
+       14.933333333333335,
+       15.3
+      ],
+      "eci_read": [
+       41.388888888888886,
+       33.7037037037037,
+       35.370370370370374,
+       32.77777777777778,
+       43.333333333333336,
+       39.53703703703704,
+       36.01851851851852,
+       22.685185185185187,
+       48.888888888888886,
+       43.333333333333336
+      ],
+      "extras": [
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 5,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       6.666666666666667,
+       3.3333333333333335,
+       0.0,
+       3.3333333333333335,
+       6.666666666666667,
+       3.3333333333333335,
+       0.0,
+       6.666666666666667,
+       3.3333333333333335,
+       6.666666666666667
+      ],
+      "ens_cut": [
+       6.666666666666667,
+       6.666666666666667,
+       3.3333333333333335,
+       6.666666666666667,
+       3.3333333333333335,
+       0.0,
+       10.0,
+       6.666666666666667,
+       6.666666666666667,
+       10.0
+      ],
+      "ca3i_read": [
+       12.566666666666666,
+       13.133333333333333,
+       12.8,
+       15.166666666666666,
+       12.433333333333334,
+       12.833333333333334,
+       10.566666666666666,
+       12.433333333333334,
+       9.166666666666668,
+       13.3
+      ],
+      "eci_read": [
+       2.2222222222222223,
+       2.6851851851851856,
+       0.925925925925926,
+       2.037037037037037,
+       1.2037037037037037,
+       1.6666666666666667,
+       1.2962962962962963,
+       1.0185185185185186,
+       1.1111111111111112,
+       1.4814814814814814
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 2,
+      "P": 19,
+      "G": 2,
+      "Pc": 8,
+      "Gc": 7,
+      "overlap_P_Pc": 0.027942184287583098,
+      "read_level": 2.3474537822649957,
+      "lived_drive": 4187.526688178429,
+      "w0_drive": 2031.9375,
+      "W_freeze": 2.347446641882785
+     },
+     "twin_level": {
+      "round": 2,
+      "P": 19,
+      "G": 2,
+      "Pc": 8,
+      "Gc": 7,
+      "overlap_P_Pc": 0.027942184287583098,
+      "read_level": 1.1833537723729508,
+      "lived_drive": 2325.2576973536284,
+      "w0_drive": 2031.9375,
+      "W_freeze": 1.183343790068243
+     },
+     "window": {
+      "day": 1,
+      "t": 65858.65058130102,
+      "place": 19,
+      "groups": [
+       2
+      ],
+      "dwell_min": 60.0,
+      "per_group": {
+       "2": {
+        "n_syn": 108,
+        "W_post_scale": 2.454532731520394,
+        "W_pre_scale": 2.5431553506785005,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.2775919732441472,
+     "loop_gain_twin": 0.6666666666666666
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 6,
+      "G": 7,
+      "Pc": 0,
+      "Gc": 4
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       293.33333333333337,
+       380.0,
+       336.6666666666667,
+       296.6666666666667,
+       300.0,
+       310.0,
+       266.6666666666667,
+       320.0,
+       296.6666666666667,
+       290.0
+      ],
+      "ens_cut": [
+       236.66666666666669,
+       216.66666666666669,
+       230.0,
+       210.0,
+       210.0,
+       230.0,
+       200.0,
+       196.66666666666669,
+       273.33333333333337,
+       200.0
+      ],
+      "ca3i_read": [
+       15.0,
+       14.400000000000002,
+       14.700000000000001,
+       12.1,
+       13.066666666666666,
+       15.700000000000001,
+       14.2,
+       14.366666666666665,
+       14.100000000000001,
+       15.066666666666666
+      ],
+      "eci_read": [
+       41.388888888888886,
+       57.03703703703704,
+       44.074074074074076,
+       34.81481481481482,
+       40.27777777777778,
+       44.44444444444445,
+       31.111111111111114,
+       40.833333333333336,
+       40.092592592592595,
+       36.2037037037037
+      ],
+      "extras": [
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 5,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       20.0,
+       13.333333333333334,
+       13.333333333333334,
+       20.0,
+       10.0,
+       33.333333333333336,
+       20.0,
+       6.666666666666667,
+       16.666666666666668,
+       13.333333333333334
+      ],
+      "ens_cut": [
+       13.333333333333334,
+       13.333333333333334,
+       0.0,
+       20.0,
+       10.0,
+       20.0,
+       10.0,
+       16.666666666666668,
+       16.666666666666668,
+       20.0
+      ],
+      "ca3i_read": [
+       13.0,
+       13.766666666666667,
+       12.9,
+       12.1,
+       13.600000000000001,
+       13.366666666666667,
+       9.966666666666669,
+       13.200000000000001,
+       13.799999999999999,
+       10.833333333333334
+      ],
+      "eci_read": [
+       2.4074074074074074,
+       2.4074074074074074,
+       2.6851851851851856,
+       0.37037037037037035,
+       0.6481481481481481,
+       1.6666666666666667,
+       0.8333333333333334,
+       1.4814814814814814,
+       1.2037037037037037,
+       0.925925925925926
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 3,
+      "P": 6,
+      "G": 7,
+      "Pc": 0,
+      "Gc": 4,
+      "overlap_P_Pc": 0.02794218428758312,
+      "read_level": 2.3047382940106926,
+      "lived_drive": 4251.06082976374,
+      "w0_drive": 2086.5,
+      "W_freeze": 2.3047147907831276
+     },
+     "twin_level": {
+      "round": 3,
+      "P": 6,
+      "G": 7,
+      "Pc": 0,
+      "Gc": 4,
+      "overlap_P_Pc": 0.02794218428758312,
+      "read_level": 1.205167177750556,
+      "lived_drive": 2426.8723478881725,
+      "w0_drive": 2086.5,
+      "W_freeze": 1.205129069755498
+     },
+     "window": {
+      "day": 1,
+      "t": 64274.87344660222,
+      "place": 6,
+      "groups": [
+       7
+      ],
+      "dwell_min": 14.991283007495246,
+      "per_group": {
+       "7": {
+        "n_syn": 112,
+        "W_post_scale": 2.3783898745987053,
+        "W_pre_scale": 2.4648965314832845,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.4024205748865355,
+     "loop_gain_twin": 1.1904761904761905
+    }
+   ]
+  },
+  {
+   "seed": 105,
+   "hit": 0.9,
+   "twin_hit": 0.0,
+   "rows": [
+    {
+     "round": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 20,
+      "Gc": 0
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.1683333333333342,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       230.0,
+       256.6666666666667,
+       296.6666666666667,
+       233.33333333333334,
+       200.0,
+       296.6666666666667,
+       273.33333333333337,
+       230.0,
+       323.33333333333337,
+       273.33333333333337
+      ],
+      "ens_cut": [
+       203.33333333333334,
+       176.66666666666669,
+       176.66666666666669,
+       206.66666666666669,
+       213.33333333333334,
+       200.0,
+       223.33333333333334,
+       230.0,
+       206.66666666666669,
+       216.66666666666669
+      ],
+      "ca3i_read": [
+       14.433333333333334,
+       12.966666666666667,
+       14.066666666666666,
+       13.799999999999999,
+       10.233333333333333,
+       12.566666666666666,
+       10.766666666666667,
+       12.866666666666667,
+       14.466666666666667,
+       13.233333333333334
+      ],
+      "eci_read": [
+       27.592592592592595,
+       28.981481481481485,
+       37.68518518518518,
+       23.61111111111111,
+       16.11111111111111,
+       36.2037037037037,
+       26.11111111111111,
+       27.314814814814817,
+       41.851851851851855,
+       35.27777777777778
+      ],
+      "extras": [
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 9,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 4,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       16.666666666666668,
+       23.333333333333336,
+       20.0,
+       16.666666666666668,
+       26.666666666666668,
+       20.0,
+       20.0,
+       20.0,
+       33.333333333333336,
+       16.666666666666668
+      ],
+      "ens_cut": [
+       16.666666666666668,
+       13.333333333333334,
+       10.0,
+       16.666666666666668,
+       23.333333333333336,
+       16.666666666666668,
+       13.333333333333334,
+       16.666666666666668,
+       6.666666666666667,
+       13.333333333333334
+      ],
+      "ca3i_read": [
+       14.2,
+       10.566666666666666,
+       11.633333333333335,
+       11.033333333333333,
+       11.9,
+       11.866666666666667,
+       11.833333333333334,
+       10.333333333333334,
+       13.333333333333334,
+       10.666666666666668
+      ],
+      "eci_read": [
+       3.1481481481481484,
+       2.4074074074074074,
+       2.037037037037037,
+       2.314814814814815,
+       2.314814814814815,
+       1.7592592592592593,
+       1.4814814814814814,
+       2.1296296296296298,
+       1.4814814814814814,
+       1.388888888888889
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 20,
+      "Gc": 0,
+      "overlap_P_Pc": 0.060344111477996745,
+      "read_level": 2.2151729408004446,
+      "lived_drive": 3641.037920189446,
+      "w0_drive": 1877.0625,
+      "W_freeze": 2.21508420364758
+     },
+     "twin_level": {
+      "round": 1,
+      "P": 8,
+      "G": 5,
+      "Pc": 20,
+      "Gc": 0,
+      "overlap_P_Pc": 0.060344111477996745,
+      "read_level": 1.2009204862160514,
+      "lived_drive": 2168.723700803376,
+      "w0_drive": 1877.0625,
+      "W_freeze": 1.2008330702385444
+     },
+     "window": {
+      "day": 1,
+      "t": 41490.556274317016,
+      "place": 8,
+      "groups": [
+       5
+      ],
+      "dwell_min": 15.994686346080577,
+      "per_group": {
+       "5": {
+        "n_syn": 98,
+        "W_post_scale": 2.3953706820228753,
+        "W_pre_scale": 2.4767607176206154,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.272727272727273,
+     "loop_gain_twin": 1.4545454545454546
+    },
+    {
+     "round": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 19,
+      "Gc": 6
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.1683333333333342,
+      "hit": [
+       true,
+       false,
+       true,
+       true,
+       false,
+       true,
+       false,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       false,
+       true,
+       false,
+       false,
+       false,
+       true,
+       false
+      ],
+      "ens_intact": [
+       153.33333333333334,
+       110.0,
+       156.66666666666669,
+       130.0,
+       133.33333333333334,
+       156.66666666666669,
+       136.66666666666669,
+       150.0,
+       170.0,
+       160.0
+      ],
+      "ens_cut": [
+       136.66666666666669,
+       133.33333333333334,
+       153.33333333333334,
+       106.66666666666667,
+       140.0,
+       126.66666666666667,
+       143.33333333333334,
+       136.66666666666669,
+       130.0,
+       123.33333333333334
+      ],
+      "ca3i_read": [
+       11.533333333333333,
+       12.566666666666666,
+       13.933333333333334,
+       11.433333333333334,
+       11.533333333333333,
+       13.166666666666668,
+       10.3,
+       12.666666666666666,
+       12.666666666666666,
+       11.966666666666667
+      ],
+      "eci_read": [
+       11.018518518518519,
+       6.018518518518519,
+       14.074074074074074,
+       7.962962962962963,
+       4.722222222222222,
+       16.574074074074076,
+       4.166666666666667,
+       16.75925925925926,
+       22.962962962962965,
+       16.481481481481485
+      ],
+      "extras": [
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": true
+       },
+       {
+        "place": 7,
+        "kinds": [
+         "similar",
+         "route_prev"
+        ],
+        "hit_G": false
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 4,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       3.3333333333333335,
+       3.3333333333333335,
+       6.666666666666667,
+       3.3333333333333335,
+       0.0,
+       3.3333333333333335,
+       0.0,
+       0.0,
+       3.3333333333333335,
+       0.0
+      ],
+      "ens_cut": [
+       0.0,
+       0.0,
+       0.0,
+       3.3333333333333335,
+       3.3333333333333335,
+       0.0,
+       0.0,
+       0.0,
+       3.3333333333333335,
+       3.3333333333333335
+      ],
+      "ca3i_read": [
+       11.9,
+       11.9,
+       12.0,
+       13.9,
+       12.6,
+       13.333333333333334,
+       12.366666666666667,
+       13.333333333333334,
+       11.433333333333334,
+       13.066666666666666
+      ],
+      "eci_read": [
+       2.037037037037037,
+       0.7407407407407407,
+       0.37037037037037035,
+       3.611111111111111,
+       1.4814814814814814,
+       2.2222222222222223,
+       2.037037037037037,
+       2.8703703703703707,
+       1.2962962962962963,
+       1.5740740740740742
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 19,
+      "Gc": 6,
+      "overlap_P_Pc": 0.09274603866841089,
+      "read_level": 2.3279448537552137,
+      "lived_drive": 3763.8827651861634,
+      "w0_drive": 1855.875,
+      "W_freeze": 2.3279023837857804
+     },
+     "twin_level": {
+      "round": 2,
+      "P": 6,
+      "G": 7,
+      "Pc": 19,
+      "Gc": 6,
+      "overlap_P_Pc": 0.09274603866841089,
+      "read_level": 1.2148909056214272,
+      "lived_drive": 2164.6329393331876,
+      "w0_drive": 1855.875,
+      "W_freeze": 1.2148338293471812
+     },
+     "window": {
+      "day": 1,
+      "t": 64274.87344660222,
+      "place": 6,
+      "groups": [
+       7
+      ],
+      "dwell_min": 14.991283007495246,
+      "per_group": {
+       "7": {
+        "n_syn": 97,
+        "W_post_scale": 2.465039984195475,
+        "W_pre_scale": 2.5507347813574293,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.0952380952380953,
+     "loop_gain_twin": 1.7499999999999996
+    },
+    {
+     "round": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 6,
+      "Gc": 8
+     },
+     "counts": true,
+     "btsp": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "ens_intact": [
+       253.33333333333334,
+       316.6666666666667,
+       326.6666666666667,
+       253.33333333333334,
+       276.6666666666667,
+       270.0,
+       220.0,
+       293.33333333333337,
+       266.6666666666667,
+       326.6666666666667
+      ],
+      "ens_cut": [
+       176.66666666666669,
+       173.33333333333334,
+       210.0,
+       190.0,
+       216.66666666666669,
+       206.66666666666669,
+       220.0,
+       220.0,
+       233.33333333333334,
+       236.66666666666669
+      ],
+      "ca3i_read": [
+       13.966666666666669,
+       15.233333333333334,
+       14.9,
+       14.166666666666668,
+       15.6,
+       15.166666666666666,
+       14.800000000000002,
+       16.76666666666667,
+       14.9,
+       15.133333333333335
+      ],
+      "eci_read": [
+       28.796296296296298,
+       45.92592592592593,
+       50.092592592592595,
+       34.25925925925927,
+       37.31481481481482,
+       38.7962962962963,
+       28.333333333333336,
+       44.44444444444445,
+       39.16666666666667,
+       47.407407407407405
+      ],
+      "extras": [
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       },
+       {
+        "place": 2,
+        "kinds": [
+         "route_prev"
+        ],
+        "hit_G": false
+       }
+      ],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 4,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "L0_hit": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "twin": {
+      "g2_pass": true,
+      "g2_violations": [],
+      "p99": 0.16666666666666669,
+      "hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "cross_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "open_loop_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "ens_intact": [
+       10.0,
+       13.333333333333334,
+       16.666666666666668,
+       13.333333333333334,
+       3.3333333333333335,
+       6.666666666666667,
+       3.3333333333333335,
+       3.3333333333333335,
+       6.666666666666667,
+       3.3333333333333335
+      ],
+      "ens_cut": [
+       6.666666666666667,
+       6.666666666666667,
+       10.0,
+       16.666666666666668,
+       3.3333333333333335,
+       0.0,
+       16.666666666666668,
+       6.666666666666667,
+       13.333333333333334,
+       20.0
+      ],
+      "ca3i_read": [
+       13.333333333333334,
+       12.466666666666669,
+       13.700000000000001,
+       10.3,
+       13.533333333333333,
+       11.866666666666667,
+       13.666666666666666,
+       10.600000000000001,
+       13.5,
+       10.833333333333334
+      ],
+      "eci_read": [
+       1.9444444444444446,
+       0.5555555555555556,
+       1.6666666666666667,
+       0.5555555555555556,
+       1.5740740740740742,
+       2.314814814814815,
+       1.2037037037037037,
+       0.462962962962963,
+       1.2962962962962963,
+       0.8333333333333334
+      ],
+      "extras": [],
+      "liveness": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      }
+     },
+     "level": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 6,
+      "Gc": 8,
+      "overlap_P_Pc": 0.09274603866841089,
+      "read_level": 2.3562655251027493,
+      "lived_drive": 4020.7373583302015,
+      "w0_drive": 1951.5,
+      "W_freeze": 2.356193562857232
+     },
+     "twin_level": {
+      "round": 3,
+      "P": 19,
+      "G": 2,
+      "Pc": 6,
+      "Gc": 8,
+      "overlap_P_Pc": 0.09274603866841089,
+      "read_level": 1.2604283507779277,
+      "lived_drive": 2348.8322794275,
+      "w0_drive": 1951.5,
+      "W_freeze": 1.2603161673326835
+     },
+     "window": {
+      "day": 1,
+      "t": 65858.65058130102,
+      "place": 19,
+      "groups": [
+       2
+      ],
+      "dwell_min": 60.0,
+      "per_group": {
+       "2": {
+        "n_syn": 103,
+        "W_post_scale": 2.5212269364834925,
+        "W_pre_scale": 2.6159256835011386,
+        "frac_ens_plateau": 1.0
+       }
+      },
+      "n_plateau_cells": 12,
+      "n_plateau_non_ensemble": 0,
+      "max_plateaus_per_cell": 1
+     },
+     "loop_gain": 1.3456,
+     "loop_gain_twin": 0.8
+    }
+   ]
+  }
+ ],
+ "wording": "a lived pairing is 'detected' or 'not detected'; never recall",
+ "primary_verdict": "detected above the twin"
+}

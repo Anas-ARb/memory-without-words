@@ -1,0 +1,6900 @@
+{
+ "label": "D10 positive control of the readouts (DEVIATIONS.md D10). Detection of a planted weight pattern; not a recall score of anything lived; no claim about memory.",
+ "dry_run": false,
+ "version": "697c5a79e032f7871ff2d9478592bea5a74177a93d3ec2a45023dd70a8ea8742",
+ "version_files": {
+  "cpm/circuit.py": "365d73d9ea1b1283ff57eef3a949a69b7ed1e0603c05c929271f1c894ce229d1",
+  "cpm/run.py": "38fd5e5188e72641778654b7e5b84c5f2ba47c47bfb6df3c9c0cd58ba8766a43",
+  "cpm/encoder.py": "59cd2c776a9edb3ff305c07ba03d32aec12a4ac05719faa57d188170b5c0ecf1",
+  "cpm/tests.py": "f9bb26d6ab86f42a01a46d2e8b007c9ed2a3193b5fdfbf9863a96afd3d496e5a"
+ },
+ "params_sha256": "bd90f7200bf3b42bfa85a793c8714dd604a73b1d7a986ee8cdb6de8223e801b9",
+ "commit": {
+  "commit": "b244ef374a912347503b3bcf46b0d92056f45f71",
+  "tracked_changes": []
+ },
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "arms": {
+  "A": {
+   "items": {
+    "A1_planted_hit": {
+     "per_seed": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.7,
+      0.5,
+      0.6
+     ],
+     "mean": 0.6266666666666667,
+     "n_seeds_ok": 0,
+     "pass": false
+    },
+    "A2_control_false": {
+     "per_seed": [
+      0.03333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean": 0.006666666666666666,
+     "n_seeds_ok": 5,
+     "pass": true
+    },
+    "A2_cross_false_P_read_Gc": {
+     "per_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean": 0.0,
+     "n_seeds_ok": 5,
+     "pass": true
+    },
+    "A2_cross_false_Pc_read_G": {
+     "per_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean": 0.0,
+     "n_seeds_ok": 5,
+     "pass": true
+    },
+    "A3_L0_hit": {
+     "per_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean": 0.0,
+     "n_seeds_ok": 5,
+     "pass": true
+    },
+    "A3_hit_minus_L0": {
+     "per_seed": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.7,
+      0.5,
+      0.6
+     ],
+     "mean": 0.6266666666666667,
+     "n_seeds_ok": 1,
+     "pass": false
+    },
+    "A3_mcnemar": {
+     "p": 1.0097419586828951e-28,
+     "n_pairs": 150,
+     "pass": true
+    }
+   },
+   "pooled": {
+    "planted_hit": [
+     94,
+     150,
+     [
+      0.5440356407944198,
+      0.7041875847736152
+     ]
+    ],
+    "L0_hit": [
+     0,
+     150,
+     [
+      0.0,
+      0.024292597166108598
+     ]
+    ]
+   },
+   "verdict": "FAIL"
+  },
+  "B": {
+   "items": {
+    "B1_planted_correct": {
+     "per_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean": 0.0,
+     "n_seeds_ok": 0,
+     "pass": false
+    },
+    "B2_control_false": {
+     "per_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean": 0.0,
+     "n_seeds_ok": 5,
+     "pass": true
+    },
+    "B2_cross_false": {
+     "per_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean": 0.0,
+     "n_seeds_ok": 5,
+     "pass": true
+    },
+    "B3_L0_correct": {
+     "per_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean": 0.0,
+     "n_seeds_ok": 5,
+     "pass": true
+    },
+    "B3_mcnemar": {
+     "p": 1.0,
+     "n_pairs": 150,
+     "pass": false
+    }
+   },
+   "no_answer_frac_per_seed": {
+    "AB": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "AB_L0": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "pooled": {
+    "planted_correct": [
+     0,
+     150,
+     [
+      0.0,
+      0.024292597166108598
+     ]
+    ],
+    "L0_correct": [
+     0,
+     150,
+     [
+      0.0,
+      0.024292597166108598
+     ]
+    ]
+   },
+   "verdict": "FAIL"
+  },
+  "C": {
+   "items": {
+    "C1_planted_difference": {
+     "per_seed": [
+      0.38763082318782854,
+      0.4099784295130955,
+      0.36511953515762724,
+      0.38077885711046355,
+      0.3867829126697052
+     ],
+     "mean": 0.386058111527744,
+     "n_seeds_ok": 5,
+     "pass": true
+    },
+    "C2_L0_difference": {
+     "per_seed": [
+      0.02354603322969881,
+      -0.056594763202295784,
+      0.022880107905898617,
+      0.030027983281309872,
+      0.031680766470327304
+     ],
+     "mean": 0.010308025536987763,
+     "n_seeds_ok": 5,
+     "pass": true
+    },
+    "C3_signflip": {
+     "T": 0.37575008599075627,
+     "p": 0.00029997000299970003,
+     "n_draws": 10000,
+     "n_items": 15,
+     "n_round_values": 15,
+     "pass": true
+    }
+   },
+   "abs_r_report": {
+    "planted_mean_r_Q": [
+     0.6536132410489597,
+     0.6745483779778833,
+     0.6452436823480795,
+     0.627030506746339,
+     0.6537017995038851
+    ],
+    "against": "test 4's 0.80 and 0.81 (reported, not a D10 item)"
+   },
+   "verdict": "PASS"
+  }
+ },
+ "verdicts": {
+  "A": "FAIL",
+  "B": "FAIL",
+  "C": "PASS"
+ },
+ "licenses": {
+  "A": "event-group hit rule",
+  "B": "CA1 place decoder",
+  "C": "CA3 half-cue correlation"
+ },
+ "g1_compare_seed101_vs_a0b": {
+  "available": true,
+  "ref": "D:\\PP\\cell-place-memory\\results\\a0b_cloud\\results\\a0b\\w1_s101_plastoff.json",
+  "equal": true,
+  "mismatches": []
+ },
+ "per_seed": [
+  {
+   "seed": 101,
+   "status": "complete",
+   "no_valid_pair": false,
+   "rounds": [
+    {
+     "round": 1,
+     "pair": {
+      "round": 1,
+      "G": 0,
+      "Gc": 6,
+      "P": 10,
+      "Pc": 1,
+      "Q": 18,
+      "Qc": 0,
+      "draws": 1,
+      "overlap_P_Pc": 0.02794218428758317,
+      "overlap_Q_Qc": 0.027942184287583115
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 2,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       false,
+       true,
+       true,
+       true,
+       false,
+       false,
+       true,
+       true,
+       true,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 44.9,
+       "planted_ens_spikes_per_G_cue": 43.0,
+       "event_cell_spikes_per_group_per_P_cue": [
+        2.0,
+        0.1,
+        0.2,
+        0.1,
+        0.1,
+        0.0,
+        0.0,
+        0.1,
+        0.2
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.916666666666666,
+       "baseline_p99": [
+        0.1683333333333342,
+        0.33333333333333337,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.1683333333333342
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 0.5,
+       "planted_ens_spikes_per_G_cue": 37.2,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.0,
+        0.1,
+        0.0,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.6475,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.6300022496643602,
+       0.6468851953707913,
+       0.5987204082229972,
+       0.6906110796919644,
+       0.6840085283785666,
+       0.6678205437317056,
+       0.6978938375777229,
+       0.6038903736886285,
+       0.7465735352797176,
+       0.7638252275650901
+      ],
+      "r_Qc": [
+       0.21521642886002879,
+       0.16909095225800252,
+       0.21962309386193227,
+       0.3680133739747601,
+       0.41224853163616115,
+       0.18825376699867385,
+       0.22778860529225262,
+       0.22188348113362164,
+       0.19658020755129846,
+       0.2522381168860573
+      ],
+      "diff": 0.42592944207187544,
+      "mean_r_Q": 0.6730230979171543,
+      "mean_r_Qc": 0.24709365584527884,
+      "ca3i_hz_per_cue": 4.906666666666667
+     },
+     "C_L0": {
+      "r_Q": [
+       0.44100110332795134,
+       0.1992893037390622,
+       0.19009363141116026,
+       0.1352378245753843,
+       0.32014696796369907,
+       0.41442503865868846,
+       0.19204313520596386,
+       0.30524923175966595,
+       0.40002554825234915,
+       0.36453713141676775
+      ],
+      "r_Qc": [
+       0.42813111668531856,
+       0.12316148659365408,
+       0.2919948482767502,
+       0.1970792973840256,
+       0.19966327733284356,
+       0.2767422855921233,
+       0.25105888729813464,
+       0.37080426078030804,
+       0.11266877864415016,
+       0.22405203682533434
+      ],
+      "diff": 0.04866926408980496,
+      "mean_r_Q": 0.2962048916310692,
+      "mean_r_Qc": 0.24753562754126426,
+      "ca3i_hz_per_cue": 0.5933333333333333
+     }
+    },
+    {
+     "round": 2,
+     "pair": {
+      "round": 2,
+      "G": 8,
+      "Gc": 3,
+      "P": 22,
+      "Pc": 6,
+      "Q": 4,
+      "Qc": 20,
+      "draws": 1,
+      "overlap_P_Pc": 0.027942184287583133,
+      "overlap_Q_Qc": 0.0279421842875831
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 3,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 3,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 81.4,
+       "planted_ens_spikes_per_G_cue": 53.3,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.8
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 6.214166666666666,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 6.3,
+       "planted_ens_spikes_per_G_cue": 56.1,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.1,
+        0.0,
+        0.2,
+        0.1,
+        0.2,
+        0.1,
+        0.0,
+        0.1,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.7041666666666675,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.0016666666666675196,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.75949447331564,
+       0.5623172817184598,
+       0.7698239475942447,
+       0.673847716150356,
+       0.6036068622633759,
+       0.5542726967303393,
+       0.6442597356296462,
+       0.5805263290684115,
+       0.7140080798404093,
+       0.63086247096404
+      ],
+      "r_Qc": [
+       0.34973739893699507,
+       0.2927063050284492,
+       0.19251631580398182,
+       0.2676404096892733,
+       0.21701136504083912,
+       0.4189291397934892,
+       0.18679982377398358,
+       0.2139255159938908,
+       0.30516460566529746,
+       0.23923773086956845
+      ],
+      "diff": 0.38093509826791544,
+      "mean_r_Q": 0.6493019593274922,
+      "mean_r_Qc": 0.2683668610595768,
+      "ca3i_hz_per_cue": 4.680000000000001
+     },
+     "C_L0": {
+      "r_Q": [
+       0.3035740531003813,
+       0.333086383487021,
+       0.3083265619104754,
+       0.05273364808809269,
+       0.2981149386380794,
+       0.39561936188649516,
+       0.09406418509776,
+       0.14138068586654706,
+       0.1706574330981009,
+       0.3950514821522205
+      ],
+      "r_Qc": [
+       0.2244119258504175,
+       0.13168757124429276,
+       0.1929171564315518,
+       0.2618860881867929,
+       0.19009688370597005,
+       0.20726566502888327,
+       0.38387905462157557,
+       0.2441114342645172,
+       0.25836872539366534,
+       0.09824796154415387
+      ],
+      "diff": 0.02997362670533535,
+      "mean_r_Q": 0.24926087333251737,
+      "mean_r_Qc": 0.21928724662718202,
+      "ca3i_hz_per_cue": 0.5716666666666667
+     }
+    },
+    {
+     "round": 3,
+     "pair": {
+      "round": 3,
+      "G": 1,
+      "Gc": 7,
+      "P": 9,
+      "Pc": 21,
+      "Q": 19,
+      "Qc": 11,
+      "draws": 1,
+      "overlap_P_Pc": 0.02794218428758312,
+      "overlap_Q_Qc": 0.027942184287583133
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 2,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 4,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 40.5,
+       "planted_ens_spikes_per_G_cue": 40.8,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        1.8,
+        0.0,
+        0.0,
+        0.1,
+        0.1,
+        0.0,
+        0.1,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.681666666666667,
+       "baseline_p99": [
+        0.1683333333333342,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 1.5,
+       "planted_ens_spikes_per_G_cue": 36.3,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.1,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.1,
+        0.2
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.458333333333334,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.33333333333333337,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.5284631665399306,
+       0.6404727806149857,
+       0.5455351895590873,
+       0.528265294236034,
+       0.6251916266295552,
+       0.7193903017138704,
+       0.5995992904588485,
+       0.832470524243026,
+       0.736415891732554,
+       0.6293425932944333
+      ],
+      "r_Qc": [
+       0.2370448018412329,
+       0.2214705064485323,
+       0.23596260517131998,
+       0.3085768160771933,
+       0.32431577612472723,
+       0.2703101832946101,
+       0.20450614171681214,
+       0.30367428843544975,
+       0.43189912113215245,
+       0.2871071265433472
+      ],
+      "diff": 0.3560279292236948,
+      "mean_r_Q": 0.6385146659022325,
+      "mean_r_Qc": 0.2824867366785377,
+      "ca3i_hz_per_cue": 5.0566666666666675
+     },
+     "C_L0": {
+      "r_Q": [
+       0.28768323830391396,
+       0.255086135062821,
+       0.1503547484840482,
+       0.17228384121134485,
+       0.09772146752662778,
+       0.14645870538337294,
+       0.17372469122299694,
+       0.2661842084678259,
+       0.3446499006851515,
+       0.2579495400863701
+      ],
+      "r_Qc": [
+       0.23067598456268598,
+       0.22203438645349688,
+       0.10967120536758043,
+       0.2860828146323095,
+       0.28401999488544266,
+       0.12166381289058592,
+       0.246386622243418,
+       0.36740647310870855,
+       0.14529373652784086,
+       0.21890935682284515
+      ],
+      "diff": -0.008004791106044074,
+      "mean_r_Q": 0.2152096476434473,
+      "mean_r_Qc": 0.22321443874949137,
+      "ca3i_hz_per_cue": 0.7550000000000001
+     }
+    }
+   ],
+   "plant": {
+    "r1_AB": {
+     "n_planted": 276,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 74,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0012571855441882499,
+     "S1": 106,
+     "S3f": 87,
+     "S3b": 83,
+     "control_S1": 112,
+     "control_S3f": 72,
+     "control_S3b": 81,
+     "A_P": 73,
+     "A_Pc": 67,
+     "plant_checks_pass": true
+    },
+    "r1_C": {
+     "n_planted": 1502,
+     "n_conflict_kept_at_w0": 16,
+     "n_cells_set_touched": 144,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.006841640171633157,
+     "C_S1": 986,
+     "C_S3": 532,
+     "control_C_S1": 881,
+     "control_C_S3": 406,
+     "A_Q": 72,
+     "A_Qc": 64,
+     "plant_checks_pass": true
+    },
+    "r2_AB": {
+     "n_planted": 277,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 70,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0012617405642758885,
+     "S1": 126,
+     "S3f": 76,
+     "S3b": 75,
+     "control_S1": 93,
+     "control_S3f": 102,
+     "control_S3b": 79,
+     "A_P": 66,
+     "A_Pc": 75,
+     "plant_checks_pass": true
+    },
+    "r2_C": {
+     "n_planted": 1437,
+     "n_conflict_kept_at_w0": 4,
+     "n_cells_set_touched": 140,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.006545563865936649,
+     "C_S1": 951,
+     "C_S3": 490,
+     "control_C_S1": 1017,
+     "control_C_S3": 552,
+     "A_Q": 70,
+     "A_Qc": 75,
+     "plant_checks_pass": true
+    },
+    "r3_AB": {
+     "n_planted": 237,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 64,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.001079539760770345,
+     "S1": 99,
+     "S3f": 64,
+     "S3b": 74,
+     "control_S1": 101,
+     "control_S3f": 87,
+     "control_S3b": 89,
+     "A_P": 64,
+     "A_Pc": 70,
+     "plant_checks_pass": true
+    },
+    "r3_C": {
+     "n_planted": 1543,
+     "n_conflict_kept_at_w0": 12,
+     "n_cells_set_touched": 148,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.007028395995226339,
+     "C_S1": 999,
+     "C_S3": 556,
+     "control_C_S1": 933,
+     "control_C_S3": 517,
+     "A_Q": 74,
+     "A_Qc": 69,
+     "plant_checks_pass": true
+    }
+   },
+   "g1_pass_days": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "seed": 102,
+   "status": "complete",
+   "no_valid_pair": false,
+   "rounds": [
+    {
+     "round": 1,
+     "pair": {
+      "round": 1,
+      "G": 0,
+      "Gc": 3,
+      "P": 1,
+      "Pc": 17,
+      "Q": 5,
+      "Qc": 19,
+      "draws": 1,
+      "overlap_P_Pc": 0.027942184287583098,
+      "overlap_Q_Qc": 0.07654507507320354
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       false,
+       true,
+       true,
+       false,
+       true,
+       false,
+       false,
+       true,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 50.1,
+       "planted_ens_spikes_per_G_cue": 46.5,
+       "event_cell_spikes_per_group_per_P_cue": [
+        2.5,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.1,
+        0.2,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.888333333333334,
+       "baseline_p99": [
+        0.1683333333333342,
+        0.1683333333333342,
+        0.33333333333333337,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 1.2,
+       "planted_ens_spikes_per_G_cue": 52.0,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.42,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.17000000000000173,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.17000000000000173,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.6709701562389441,
+       0.7237240386301135,
+       0.6879302331342423,
+       0.5742980404888514,
+       0.6530895055343701,
+       0.6912225961054005,
+       0.6624187154419421,
+       0.5732025823867286,
+       0.6815412490624149,
+       0.7375763821661
+      ],
+      "r_Qc": [
+       0.3732262471783621,
+       0.11733521993432414,
+       0.20288216735434791,
+       0.2779379068570315,
+       0.059855040155643954,
+       0.22001670409467794,
+       0.2487891865545849,
+       0.16660579751312368,
+       0.140576935228106,
+       0.32141216916298077
+      ],
+      "diff": 0.45273361251559247,
+      "mean_r_Q": 0.6655973499189107,
+      "mean_r_Qc": 0.21286373740331826,
+      "ca3i_hz_per_cue": 5.010000000000001
+     },
+     "C_L0": {
+      "r_Q": [
+       0.3249527607114108,
+       0.25889950682158763,
+       0.16221250004836693,
+       0.2328504054200092,
+       0.23211703693701516,
+       0.20228765899308837,
+       0.22483023720358544,
+       0.07285383627267479,
+       0.35368449078671016,
+       0.1996044742279735
+      ],
+      "r_Qc": [
+       0.20344757373337033,
+       0.2829221028652246,
+       0.18901668739185812,
+       0.26626027844980005,
+       0.13313049984754954,
+       0.22775583229143748,
+       0.33312598398903664,
+       0.20652319638833042,
+       0.2550677414246462,
+       0.10875125665070762
+      ],
+      "diff": 0.005829175439046125,
+      "mean_r_Q": 0.22642929074224222,
+      "mean_r_Qc": 0.2206001153031961,
+      "ca3i_hz_per_cue": 0.6933333333333334
+     }
+    },
+    {
+     "round": 2,
+     "pair": {
+      "round": 2,
+      "G": 2,
+      "Gc": 7,
+      "P": 10,
+      "Pc": 6,
+      "Q": 21,
+      "Qc": 11,
+      "draws": 1,
+      "overlap_P_Pc": 0.027942184287583112,
+      "overlap_Q_Qc": 0.14134892945403102
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 2,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       false,
+       true,
+       false,
+       true,
+       false,
+       false,
+       true,
+       true,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 62.4,
+       "planted_ens_spikes_per_G_cue": 49.4,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.2,
+        0.2,
+        2.4,
+        0.2,
+        0.0,
+        0.2,
+        0.1,
+        0.1,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.504166666666667,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.17000000000000173,
+        0.1683333333333342,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 4.8,
+       "planted_ens_spikes_per_G_cue": 31.6,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.2,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.308333333333333,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.5671087405006436,
+       0.7364973206057879,
+       0.7516812891761371,
+       0.5542078917320062,
+       0.6971458768205372,
+       0.6864457676735892,
+       0.5464143453605043,
+       0.5832040875896815,
+       0.6556179547290287,
+       0.689719114055065
+      ],
+      "r_Qc": [
+       0.24869117064326363,
+       0.3313583826952973,
+       0.2781875823886751,
+       0.4605124007399673,
+       0.3539724318104685,
+       0.45276998408035074,
+       0.15387161800837562,
+       0.2155993022117646,
+       0.18429080578131762,
+       0.3425457145213303
+      ],
+      "diff": 0.344624299536217,
+      "mean_r_Q": 0.646804238824298,
+      "mean_r_Qc": 0.30217993928808107,
+      "ca3i_hz_per_cue": 4.621666666666668
+     },
+     "C_L0": {
+      "r_Q": [
+       0.5201356994611293,
+       0.22586933090732927,
+       0.1969880454347594,
+       0.16014954015791197,
+       0.13859608935872772,
+       0.6145325678515007,
+       0.3130582928470825,
+       0.4191851826349555,
+       0.18304244926366758,
+       0.2858360747633926
+      ],
+      "r_Qc": [
+       0.2857001934807335,
+       0.44564574624102327,
+       0.428750704956037,
+       0.46695828040728976,
+       0.4046565043950915,
+       0.2788184639417861,
+       0.37953717296030415,
+       0.4450738119887861,
+       0.47658325303186755,
+       0.21170212701745558
+      ],
+      "diff": -0.07660329857399178,
+      "mean_r_Q": 0.30573932726804565,
+      "mean_r_Qc": 0.38234262584203743,
+      "ca3i_hz_per_cue": 0.5283333333333333
+     }
+    },
+    {
+     "round": 3,
+     "pair": {
+      "round": 3,
+      "G": 5,
+      "Gc": 4,
+      "P": 8,
+      "Pc": 14,
+      "Q": 3,
+      "Qc": 20,
+      "draws": 1,
+      "overlap_P_Pc": 0.027942184287583098,
+      "overlap_Q_Qc": 0.02794218428758311
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 3,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 2,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       false,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 51.9,
+       "planted_ens_spikes_per_G_cue": 31.6,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        0.0,
+        0.3,
+        0.0,
+        0.0,
+        2.9,
+        0.0,
+        0.1,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.840833333333334,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.1683333333333342
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 2.8,
+       "planted_ens_spikes_per_G_cue": 38.9,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.1,
+        0.1,
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.2
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.4325,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.75271700705529,
+       0.7900315961614066,
+       0.6630625485817063,
+       0.7080530133071277,
+       0.6065395217021365,
+       0.7481586079393462,
+       0.6471353060516459,
+       0.7186982578190829,
+       0.6801370762810668,
+       0.797902517005599
+      ],
+      "r_Qc": [
+       0.32137059778264115,
+       0.20757503682781583,
+       0.24870603502163582,
+       0.2797602484797528,
+       0.2555518006294479,
+       0.5033929136236795,
+       0.2817287768748582,
+       0.32269934130830424,
+       0.06508999960842524,
+       0.3007869368730731
+      ],
+      "diff": 0.4325773764874774,
+      "mean_r_Q": 0.7112435451904408,
+      "mean_r_Qc": 0.27866616870296335,
+      "ca3i_hz_per_cue": 5.115
+     },
+     "C_L0": {
+      "r_Q": [
+       0.013808882051615188,
+       0.1422153922336031,
+       0.14564832035065897,
+       0.11212194749584617,
+       0.24927187066528325,
+       0.13483041319771846,
+       0.42063427744199444,
+       0.2574333707210155,
+       0.24750117642530953,
+       0.109924649493654
+      ],
+      "r_Qc": [
+       0.3710562749869842,
+       0.3027347326374808,
+       0.34490913784807165,
+       0.4495170094404823,
+       0.28211639399017047,
+       0.28183516818529036,
+       0.1333045941750545,
+       0.28607881320743905,
+       0.207977036480938,
+       0.16396280384420425
+      ],
+      "diff": -0.09901016647194166,
+      "mean_r_Q": 0.18333903000766988,
+      "mean_r_Qc": 0.28234919647961154,
+      "ca3i_hz_per_cue": 0.2633333333333333
+     }
+    }
+   ],
+   "plant": {
+    "r1_AB": {
+     "n_planted": 264,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 75,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0012029143333621912,
+     "S1": 106,
+     "S3f": 78,
+     "S3b": 80,
+     "control_S1": 113,
+     "control_S3f": 82,
+     "control_S3b": 82,
+     "A_P": 66,
+     "A_Pc": 67,
+     "plant_checks_pass": true
+    },
+    "r1_C": {
+     "n_planted": 1290,
+     "n_conflict_kept_at_w0": 11,
+     "n_cells_set_touched": 130,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0058778768562016154,
+     "C_S1": 892,
+     "C_S3": 409,
+     "control_C_S1": 961,
+     "control_C_S3": 512,
+     "A_Q": 65,
+     "A_Qc": 73,
+     "plant_checks_pass": true
+    },
+    "r2_AB": {
+     "n_planted": 271,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 70,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.001234809789171037,
+     "S1": 124,
+     "S3f": 77,
+     "S3b": 70,
+     "control_S1": 100,
+     "control_S3f": 87,
+     "control_S3b": 81,
+     "A_P": 64,
+     "A_Pc": 79,
+     "plant_checks_pass": true
+    },
+    "r2_C": {
+     "n_planted": 1436,
+     "n_conflict_kept_at_w0": 67,
+     "n_cells_set_touched": 146,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 5.684341886080801e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.006543124934500403,
+     "C_S1": 995,
+     "C_S3": 508,
+     "control_C_S1": 890,
+     "control_C_S3": 425,
+     "A_Q": 73,
+     "A_Qc": 63,
+     "plant_checks_pass": true
+    },
+    "r3_AB": {
+     "n_planted": 264,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 69,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0012029143333621912,
+     "S1": 104,
+     "S3f": 78,
+     "S3b": 82,
+     "control_S1": 105,
+     "control_S3f": 86,
+     "control_S3b": 80,
+     "A_P": 68,
+     "A_Pc": 72,
+     "plant_checks_pass": true
+    },
+    "r3_C": {
+     "n_planted": 1069,
+     "n_conflict_kept_at_w0": 5,
+     "n_cells_set_touched": 111,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.004870891751379478,
+     "C_S1": 796,
+     "C_S3": 278,
+     "control_C_S1": 863,
+     "control_C_S3": 367,
+     "A_Q": 56,
+     "A_Qc": 63,
+     "plant_checks_pass": true
+    }
+   },
+   "g1_pass_days": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "seed": 103,
+   "status": "complete",
+   "no_valid_pair": false,
+   "rounds": [
+    {
+     "round": 1,
+     "pair": {
+      "round": 1,
+      "G": 3,
+      "Gc": 4,
+      "P": 8,
+      "Pc": 10,
+      "Q": 0,
+      "Qc": 9,
+      "draws": 3,
+      "overlap_P_Pc": 0.027942184287583098,
+      "overlap_Q_Qc": 0.0279421842875831
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 3,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 68.8,
+       "planted_ens_spikes_per_G_cue": 46.7,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.2,
+        0.1,
+        0.1,
+        3.6,
+        0.1,
+        0.3,
+        0.0,
+        0.1,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.782500000000001,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.0016666666666675196,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 5.5,
+       "planted_ens_spikes_per_G_cue": 41.5,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.2,
+        0.1,
+        0.0,
+        0.1,
+        0.2,
+        0.2,
+        0.1,
+        0.1,
+        0.2
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.441666666666667,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.33333333333333337,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.6292106377641736,
+       0.732412976558397,
+       0.6010794196993983,
+       0.5900334502547744,
+       0.7435836197114744,
+       0.6235090218754633,
+       0.6327854291180757,
+       0.686190770169276,
+       0.6839880901677179,
+       0.7195189439415003
+      ],
+      "r_Qc": [
+       0.2215279153440713,
+       0.33579757609190536,
+       0.3754381429029853,
+       0.3419707259139164,
+       0.2987080442130392,
+       0.23116699939537044,
+       0.2223102488006863,
+       0.3446410752418669,
+       0.47086382289780204,
+       0.2883135270517804
+      ],
+      "diff": 0.35115742814068274,
+      "mean_r_Q": 0.6642312359260251,
+      "mean_r_Qc": 0.31307380778534233,
+      "ca3i_hz_per_cue": 5.143333333333334
+     },
+     "C_L0": {
+      "r_Q": [
+       0.4158980849919758,
+       0.19947717796849995,
+       0.4311467892326848,
+       0.3936092329389405,
+       0.0845475545085961,
+       0.22076760158464642,
+       0.17543591412243653,
+       0.15392132457379368,
+       0.25389354653818513,
+       0.23329342295115002
+      ],
+      "r_Qc": [
+       0.20290288045423552,
+       0.30840416554745087,
+       0.17178997930490247,
+       0.31360016194109014,
+       0.18901126082847744,
+       0.23556333483686423,
+       0.26784319390004824,
+       0.22718787800580964,
+       0.2589831458475999,
+       0.3038836580854403
+      ],
+      "diff": 0.008282099065898996,
+      "mean_r_Q": 0.2561990649410909,
+      "mean_r_Qc": 0.2479169658751919,
+      "ca3i_hz_per_cue": 0.8116666666666669
+     }
+    },
+    {
+     "round": 2,
+     "pair": {
+      "round": 2,
+      "G": 1,
+      "Gc": 0,
+      "P": 1,
+      "Pc": 4,
+      "Q": 21,
+      "Qc": 11,
+      "draws": 1,
+      "overlap_P_Pc": 0.09274603866841084,
+      "overlap_Q_Qc": 0.14134892945403102
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       true,
+       false,
+       false,
+       true,
+       true,
+       true,
+       true,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 47.1,
+       "planted_ens_spikes_per_G_cue": 45.7,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        2.8,
+        0.2,
+        0.0,
+        0.0,
+        0.2,
+        0.0,
+        0.4,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.570833333333334,
+       "baseline_p99": [
+        0.33333333333333337,
+        0.16666666666666669,
+        0.33333333333333337,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 0.7,
+       "planted_ens_spikes_per_G_cue": 51.5,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.1,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.593333333333334,
+       "baseline_p99": [
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.17000000000000173,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.738100082013537,
+       0.6710358233585778,
+       0.6734572859922457,
+       0.5877394062817726,
+       0.7053977240309046,
+       0.5136018244709065,
+       0.686528194433269,
+       0.6528303426848696,
+       0.5437262829157441,
+       0.6965996553338468
+      ],
+      "r_Qc": [
+       0.1400648673850723,
+       0.38251090464735754,
+       0.33578780379375056,
+       0.21753372281089994,
+       0.39491304528793464,
+       0.24753983300114504,
+       0.23978753971181557,
+       0.3801211489991333,
+       0.39149161651314907,
+       0.14901553931465025
+      ],
+      "diff": 0.3590250600050766,
+      "mean_r_Q": 0.6469016621515674,
+      "mean_r_Qc": 0.2878766021464908,
+      "ca3i_hz_per_cue": 4.2283333333333335
+     },
+     "C_L0": {
+      "r_Q": [
+       0.3263109919502978,
+       0.3577748962169967,
+       0.2649757015817289,
+       0.3718432403381637,
+       0.1520531259401076,
+       0.24775879397927475,
+       0.4503212837870466,
+       0.30297000895310916,
+       0.2702673636283497,
+       0.2793763122839678
+      ],
+      "r_Qc": [
+       0.2676651888878048,
+       0.2792466059380138,
+       0.15525679034569792,
+       0.09059898608049133,
+       0.18880758861918764,
+       0.31144659370667216,
+       0.35494118962901133,
+       0.17705089094031734,
+       0.2588180521045346,
+       0.22577784798766232
+      ],
+      "diff": 0.07140419844196494,
+      "mean_r_Q": 0.3023651718659043,
+      "mean_r_Qc": 0.23096097342393934,
+      "ca3i_hz_per_cue": 0.6699999999999999
+     }
+    },
+    {
+     "round": 3,
+     "pair": {
+      "round": 3,
+      "G": 2,
+      "Gc": 8,
+      "P": 16,
+      "Pc": 5,
+      "Q": 22,
+      "Qc": 23,
+      "draws": 2,
+      "overlap_P_Pc": 0.02794218428758309,
+      "overlap_Q_Qc": 0.09274603866841075
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 4,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 4,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       false,
+       true,
+       false,
+       true,
+       true,
+       false,
+       true,
+       false,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 33.9,
+       "planted_ens_spikes_per_G_cue": 68.1,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.2,
+        0.1,
+        1.4,
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.2
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.9325,
+       "baseline_p99": [
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.0016666666666675196,
+        0.16666666666666669,
+        0.33333333333333337
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 0.1,
+       "planted_ens_spikes_per_G_cue": 52.5,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2,
+        0.0,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.975833333333334,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.0016666666666675196,
+        0.1683333333333342,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.5920690526187319,
+       0.6237406828639737,
+       0.7003938226753903,
+       0.5698185590304962,
+       0.7215587864113454,
+       0.5519036222186325,
+       0.6331345227021814,
+       0.6330882310557094,
+       0.628828651434344,
+       0.5914455586556567
+      ],
+      "r_Qc": [
+       0.27649694660119006,
+       0.17958088941304043,
+       0.24678438168027234,
+       0.25873720372263187,
+       0.38632727539506545,
+       0.18002151778569428,
+       0.11951158267220366,
+       0.33647212885224426,
+       0.19099805354448238,
+       0.21929033672840925
+      ],
+      "diff": 0.38517611732712276,
+      "mean_r_Q": 0.6245981489666461,
+      "mean_r_Qc": 0.23942203163952339,
+      "ca3i_hz_per_cue": 5.160000000000001
+     },
+     "C_L0": {
+      "r_Q": [
+       0.14771458180060473,
+       0.2891079155218296,
+       0.19743710527602254,
+       0.18312982868218955,
+       0.15181460377358794,
+       0.2713285723266826,
+       0.135992430678691,
+       0.2222922908404628,
+       0.3666439716215302,
+       0.17678234445184826
+      ],
+      "r_Qc": [
+       0.19103937959550582,
+       0.2618893699316581,
+       0.24324309219319853,
+       0.18029752855921835,
+       0.17016000603037934,
+       0.2642190084510486,
+       0.2883392470818133,
+       0.2485411458103212,
+       0.2859381948852305,
+       0.11903641033675669
+      ],
+      "diff": -0.01104597379016814,
+      "mean_r_Q": 0.2142243644973449,
+      "mean_r_Qc": 0.22527033828751303,
+      "ca3i_hz_per_cue": 0.8700000000000001
+     }
+    }
+   ],
+   "plant": {
+    "r1_AB": {
+     "n_planted": 274,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 73,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0012485134032926123,
+     "S1": 115,
+     "S3f": 72,
+     "S3b": 87,
+     "control_S1": 113,
+     "control_S3f": 74,
+     "control_S3b": 72,
+     "A_P": 75,
+     "A_Pc": 62,
+     "plant_checks_pass": true
+    },
+    "r1_C": {
+     "n_planted": 1436,
+     "n_conflict_kept_at_w0": 6,
+     "n_cells_set_touched": 142,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.006543303821635735,
+     "C_S1": 935,
+     "C_S3": 507,
+     "control_C_S1": 964,
+     "control_C_S3": 492,
+     "A_Q": 71,
+     "A_Qc": 69,
+     "plant_checks_pass": true
+    },
+    "r2_AB": {
+     "n_planted": 258,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 75,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0011756075111295401,
+     "S1": 105,
+     "S3f": 70,
+     "S3b": 83,
+     "control_S1": 106,
+     "control_S3f": 101,
+     "control_S3b": 63,
+     "A_P": 67,
+     "A_Pc": 65,
+     "plant_checks_pass": true
+    },
+    "r2_C": {
+     "n_planted": 1410,
+     "n_conflict_kept_at_w0": 29,
+     "n_cells_set_touched": 142,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.006424831746870742,
+     "C_S1": 940,
+     "C_S3": 499,
+     "control_C_S1": 963,
+     "control_C_S3": 507,
+     "A_Q": 71,
+     "A_Qc": 72,
+     "plant_checks_pass": true
+    },
+    "r3_AB": {
+     "n_planted": 265,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 73,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0012075038389508842,
+     "S1": 96,
+     "S3f": 80,
+     "S3b": 89,
+     "control_S1": 110,
+     "control_S3f": 100,
+     "control_S3b": 79,
+     "A_P": 65,
+     "A_Pc": 69,
+     "plant_checks_pass": true
+    },
+    "r3_C": {
+     "n_planted": 1342,
+     "n_conflict_kept_at_w0": 34,
+     "n_cells_set_touched": 133,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.006114981705177686,
+     "C_S1": 937,
+     "C_S3": 439,
+     "control_C_S1": 848,
+     "control_C_S3": 410,
+     "A_Q": 67,
+     "A_Qc": 65,
+     "plant_checks_pass": true
+    }
+   },
+   "g1_pass_days": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "seed": 104,
+   "status": "complete",
+   "no_valid_pair": false,
+   "rounds": [
+    {
+     "round": 1,
+     "pair": {
+      "round": 1,
+      "G": 0,
+      "Gc": 5,
+      "P": 22,
+      "Pc": 19,
+      "Q": 10,
+      "Qc": 0,
+      "draws": 1,
+      "overlap_P_Pc": 0.027942184287583143,
+      "overlap_Q_Qc": 0.027942184287583105
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 2,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       true,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 58.3,
+       "planted_ens_spikes_per_G_cue": 46.5,
+       "event_cell_spikes_per_group_per_P_cue": [
+        2.2,
+        0.0,
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.1,
+        0.0,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.660000000000001,
+       "baseline_p99": [
+        0.33333333333333337,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 1.1,
+       "planted_ens_spikes_per_G_cue": 52.7,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        0.2,
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.1466666666666665,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.33333333333333337,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.628139503581647,
+       0.706874777551927,
+       0.6071413391228551,
+       0.6341723135588647,
+       0.7012731592452952,
+       0.4897311013063163,
+       0.6783077384626078,
+       0.6961833353172234,
+       0.6416725183655052,
+       0.7244554006057208
+      ],
+      "r_Qc": [
+       0.2690230027307873,
+       0.10859955303467854,
+       0.16978693074885914,
+       0.3087388532128468,
+       0.3953251016262041,
+       0.2330034218258429,
+       0.3377181045388525,
+       0.18249534005108384,
+       0.14811635331464068,
+       0.36084446198590575
+      ],
+      "diff": 0.39943000640482607,
+      "mean_r_Q": 0.6507951187117962,
+      "mean_r_Qc": 0.2513651123069701,
+      "ca3i_hz_per_cue": 4.701666666666666
+     },
+     "C_L0": {
+      "r_Q": [
+       0.4716700830168086,
+       0.36970646793805395,
+       0.39127191324332755,
+       0.4095508112097933,
+       0.23088240713141053,
+       0.16561482474007516,
+       0.3888387430178302,
+       0.27538985910854963,
+       0.18612760706206696,
+       0.3811637088908019
+      ],
+      "r_Qc": [
+       0.2583678563385963,
+       0.2032629450542358,
+       0.2296319683522532,
+       0.23731108232887904,
+       0.21752855044437056,
+       0.304100602286278,
+       0.3235723532720804,
+       0.300257959564212,
+       0.1920943921193396,
+       0.37879359926030287
+      ],
+      "diff": 0.06252951163381693,
+      "mean_r_Q": 0.32702164253587174,
+      "mean_r_Qc": 0.2644921309020548,
+      "ca3i_hz_per_cue": 0.48500000000000004
+     }
+    },
+    {
+     "round": 2,
+     "pair": {
+      "round": 2,
+      "G": 7,
+      "Gc": 3,
+      "P": 16,
+      "Pc": 3,
+      "Q": 21,
+      "Qc": 9,
+      "draws": 1,
+      "overlap_P_Pc": 0.027942184287583098,
+      "overlap_Q_Qc": 0.02794218428758312
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       false,
+       true,
+       true,
+       false,
+       true,
+       false,
+       true,
+       false,
+       true,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 48.8,
+       "planted_ens_spikes_per_G_cue": 48.5,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.9,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.791666666666667,
+       "baseline_p99": [
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 0.6,
+       "planted_ens_spikes_per_G_cue": 43.9,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        0.1,
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.565833333333335,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.1683333333333342
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.6771387757166303,
+       0.6556275773246762,
+       0.4575460347634752,
+       0.47262044438952594,
+       0.5428393998202712,
+       0.6355783619635367,
+       0.6229149725904239,
+       0.682286235273191,
+       0.5359945505807889,
+       0.6432398141902068
+      ],
+      "r_Qc": [
+       0.27249575917470126,
+       0.1984015962722101,
+       0.09884362575091712,
+       0.3507611018481663,
+       0.2876003645860924,
+       0.2926060305400779,
+       0.30500129780671825,
+       0.22143630288542446,
+       0.2293505653595489,
+       0.30539029156852204
+      ],
+      "diff": 0.33638992308203464,
+      "mean_r_Q": 0.5925786166612725,
+      "mean_r_Qc": 0.2561886935792379,
+      "ca3i_hz_per_cue": 5.083333333333334
+     },
+     "C_L0": {
+      "r_Q": [
+       0.23151496973878483,
+       0.2294900270302752,
+       0.20078722638008667,
+       0.2819831645886171,
+       0.11473242689476484,
+       0.31571046210161713,
+       0.1349462280511159,
+       0.32883512428849093,
+       0.22782722390942148,
+       0.22325666080027928
+      ],
+      "r_Qc": [
+       0.13545451980553652,
+       0.07407881076293173,
+       0.2673349312140617,
+       0.24302327854572528,
+       0.18792824830769395,
+       0.24750602376365066,
+       0.2884475902289314,
+       0.27119874158484436,
+       0.3684160386546477,
+       0.28471939967864407
+      ],
+      "diff": -0.00790240687632135,
+      "mean_r_Q": 0.22890835137834536,
+      "mean_r_Qc": 0.23681075825466671,
+      "ca3i_hz_per_cue": 0.7766666666666667
+     }
+    },
+    {
+     "round": 3,
+     "pair": {
+      "round": 3,
+      "G": 4,
+      "Gc": 1,
+      "P": 1,
+      "Pc": 4,
+      "Q": 5,
+      "Qc": 2,
+      "draws": 1,
+      "overlap_P_Pc": 0.09274603866841084,
+      "overlap_Q_Qc": 0.027942184287583088
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 3,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       false,
+       true,
+       false,
+       false,
+       true,
+       true,
+       true,
+       true,
+       false,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 51.6,
+       "planted_ens_spikes_per_G_cue": 46.4,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        2.5,
+        0.1,
+        0.1,
+        0.1,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.794166666666667,
+       "baseline_p99": [
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.1683333333333342
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 1.3,
+       "planted_ens_spikes_per_G_cue": 46.7,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.2,
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.1,
+        0.1,
+        0.0,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.619166666666667,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.1683333333333342,
+        0.1683333333333342,
+        0.1683333333333342,
+        0.33333333333333337,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.6628277615303243,
+       0.6174195006029036,
+       0.7313297298181919,
+       0.7016493814036868,
+       0.562377835466172,
+       0.5507669861245089,
+       0.5978808883431653,
+       0.636634376414026,
+       0.6793207055726712,
+       0.6369706833838324
+      ],
+      "r_Qc": [
+       0.34771186410955696,
+       0.12512782723705676,
+       0.12359180902775051,
+       0.264221161103606,
+       0.15497093187560235,
+       0.4054792274612733,
+       0.28151774424194187,
+       0.19679799531537107,
+       0.2912251429404047,
+       0.12136772690162041
+      ],
+      "diff": 0.40651664184452985,
+      "mean_r_Q": 0.6377177848659482,
+      "mean_r_Qc": 0.2312011430214184,
+      "ca3i_hz_per_cue": 4.875000000000001
+     },
+     "C_L0": {
+      "r_Q": [
+       0.21143778078092687,
+       0.24104025242860502,
+       0.2626081259150051,
+       0.14736856150295946,
+       0.3377955063897788,
+       0.11702692744414873,
+       0.2962272262601998,
+       0.34541329715920815,
+       0.17586778544163828,
+       0.04081555848218361
+      ],
+      "r_Qc": [
+       0.14694465918826866,
+       0.05850792482974988,
+       0.2179258443078881,
+       0.0997793595395218,
+       0.1822594353890775,
+       0.21065390339203194,
+       0.18008957086041355,
+       0.2310429870317134,
+       0.23378195258402684,
+       0.2600469338176212
+      ],
+      "diff": 0.03545684508643407,
+      "mean_r_Q": 0.21756010218046534,
+      "mean_r_Qc": 0.18210325709403127,
+      "ca3i_hz_per_cue": 0.55
+     }
+    }
+   ],
+   "plant": {
+    "r1_AB": {
+     "n_planted": 277,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 67,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.001263109895120839,
+     "S1": 115,
+     "S3f": 85,
+     "S3b": 77,
+     "control_S1": 99,
+     "control_S3f": 95,
+     "control_S3b": 99,
+     "A_P": 70,
+     "A_Pc": 84,
+     "plant_checks_pass": true
+    },
+    "r1_C": {
+     "n_planted": 1411,
+     "n_conflict_kept_at_w0": 4,
+     "n_cells_set_touched": 138,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.006434108527131783,
+     "C_S1": 938,
+     "C_S3": 477,
+     "control_C_S1": 916,
+     "control_C_S3": 437,
+     "A_Q": 69,
+     "A_Qc": 66,
+     "plant_checks_pass": true
+    },
+    "r2_AB": {
+     "n_planted": 280,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 80,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0012767897856817145,
+     "S1": 110,
+     "S3f": 85,
+     "S3b": 85,
+     "control_S1": 111,
+     "control_S3f": 76,
+     "control_S3b": 87,
+     "A_P": 72,
+     "A_Pc": 78,
+     "plant_checks_pass": true
+    },
+    "r2_C": {
+     "n_planted": 1466,
+     "n_conflict_kept_at_w0": 6,
+     "n_cells_set_touched": 144,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.006684906520747834,
+     "C_S1": 983,
+     "C_S3": 489,
+     "control_C_S1": 926,
+     "control_C_S3": 472,
+     "A_Q": 72,
+     "A_Qc": 69,
+     "plant_checks_pass": true
+    },
+    "r3_AB": {
+     "n_planted": 231,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 64,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0010533515731874145,
+     "S1": 106,
+     "S3f": 68,
+     "S3b": 57,
+     "control_S1": 123,
+     "control_S3f": 103,
+     "control_S3b": 78,
+     "A_P": 57,
+     "A_Pc": 77,
+     "plant_checks_pass": true
+    },
+    "r3_C": {
+     "n_planted": 1485,
+     "n_conflict_kept_at_w0": 4,
+     "n_cells_set_touched": 144,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.006771545827633379,
+     "C_S1": 970,
+     "C_S3": 519,
+     "control_C_S1": 899,
+     "control_C_S3": 410,
+     "A_Q": 72,
+     "A_Qc": 67,
+     "plant_checks_pass": true
+    }
+   },
+   "g1_pass_days": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "seed": 105,
+   "status": "complete",
+   "no_valid_pair": false,
+   "rounds": [
+    {
+     "round": 1,
+     "pair": {
+      "round": 1,
+      "G": 2,
+      "Gc": 4,
+      "P": 17,
+      "Pc": 20,
+      "Q": 10,
+      "Qc": 21,
+      "draws": 1,
+      "overlap_P_Pc": 0.0279421842875831,
+      "overlap_Q_Qc": 0.12514796585882423
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 2,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       false,
+       false,
+       false,
+       false,
+       true,
+       true,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 22.3,
+       "planted_ens_spikes_per_G_cue": 40.2,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.0,
+        0.0,
+        1.4,
+        0.0,
+        0.2,
+        0.2,
+        0.2,
+        0.1,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.385833333333333,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 0.6,
+       "planted_ens_spikes_per_G_cue": 38.6,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.1,
+        0.2,
+        0.1,
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.1,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.154166666666667,
+       "baseline_p99": [
+        0.1683333333333342,
+        0.16666666666666669,
+        0.17000000000000173,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.6861397526148935,
+       0.6349424901939329,
+       0.6547519632606752,
+       0.692465525223515,
+       0.6871490730683405,
+       0.6446433436720115,
+       0.656133679700677,
+       0.6403751452495018,
+       0.7446207373524794,
+       0.7292699961543763
+      ],
+      "r_Qc": [
+       0.19502358820893106,
+       0.2106730997212985,
+       0.21582599973081665,
+       0.27342363539000747,
+       0.38158698136730396,
+       0.2923825873563788,
+       0.461865540506903,
+       0.4208829813211764,
+       0.19178682361583468,
+       0.26063860039556075
+      ],
+      "diff": 0.3866401868876191,
+      "mean_r_Q": 0.6770491706490402,
+      "mean_r_Qc": 0.29040898376142116,
+      "ca3i_hz_per_cue": 4.9383333333333335
+     },
+     "C_L0": {
+      "r_Q": [
+       0.24301183439520743,
+       0.4310552323458514,
+       0.42385872649228234,
+       0.15602579053057142,
+       0.39217612133553365,
+       0.5082718547710273,
+       0.27570381169911806,
+       0.3497101596226431,
+       0.5323549649399292,
+       0.39976593876142985
+      ],
+      "r_Qc": [
+       0.18285458673584598,
+       0.21428716377696333,
+       0.27306242017604565,
+       0.1825466906321068,
+       0.35184750541661175,
+       0.2822070610750671,
+       0.17639881716764655,
+       0.2728192328817364,
+       0.37265105895102657,
+       0.09863589826300233
+      ],
+      "diff": 0.13046239998175416,
+      "mean_r_Q": 0.3711934434893594,
+      "mean_r_Qc": 0.24073104350760524,
+      "ca3i_hz_per_cue": 0.6033333333333333
+     }
+    },
+    {
+     "round": 2,
+     "pair": {
+      "round": 2,
+      "G": 7,
+      "Gc": 8,
+      "P": 18,
+      "Pc": 0,
+      "Q": 2,
+      "Qc": 4,
+      "draws": 1,
+      "overlap_P_Pc": 0.027942184287583115,
+      "overlap_Q_Qc": 0.027942184287583088
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 3,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       true,
+       true,
+       false,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 35.7,
+       "planted_ens_spikes_per_G_cue": 57.9,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.2,
+        0.1,
+        0.1,
+        0.1,
+        0.0,
+        0.1,
+        0.0,
+        2.3,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.788333333333334,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 0.7,
+       "planted_ens_spikes_per_G_cue": 48.2,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.1,
+        0.1,
+        0.2,
+        0.1,
+        0.0,
+        0.3,
+        0.0,
+        0.1,
+        0.0
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.265,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.33333333333333337,
+        0.16666666666666669,
+        0.33333333333333337,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.6158139792450869,
+       0.5732974338443897,
+       0.6470823575360147,
+       0.7132756034826996,
+       0.6129967920884215,
+       0.6049723115105713,
+       0.6286267732479651,
+       0.5345546966920771,
+       0.5271878499117106,
+       0.5917450125047073
+      ],
+      "r_Qc": [
+       0.26543838063206765,
+       0.24971061489614532,
+       0.3172085569007918,
+       0.09028820189612127,
+       0.2548545740565442,
+       0.2047064076222766,
+       0.16672093932553994,
+       0.23776635738929386,
+       0.1753816367358753,
+       0.324929839231168
+      ],
+      "diff": 0.37625473013778193,
+      "mean_r_Q": 0.6049552810063643,
+      "mean_r_Qc": 0.22870055086858238,
+      "ca3i_hz_per_cue": 5.213333333333334
+     },
+     "C_L0": {
+      "r_Q": [
+       0.16196456642168225,
+       0.3013719855565758,
+       0.2382162621742789,
+       0.07330496480264338,
+       0.1880487538957064,
+       0.12862750889455837,
+       0.0750978249908334,
+       0.3533045737976929,
+       0.08052599507914182,
+       0.2282543809882984
+      ],
+      "r_Qc": [
+       0.33531556350390473,
+       0.34427466402416307,
+       0.3710931067920072,
+       0.2197499416600123,
+       0.11279102644316719,
+       0.37015211932732106,
+       0.4561113599118771,
+       0.30800640500485477,
+       0.3238234702060918,
+       0.23654064047968096
+      ],
+      "diff": -0.12491414807516688,
+      "mean_r_Q": 0.18287168166014117,
+      "mean_r_Qc": 0.30778582973530805,
+      "ca3i_hz_per_cue": 0.6566666666666665
+     }
+    },
+    {
+     "round": 3,
+     "pair": {
+      "round": 3,
+      "G": 5,
+      "Gc": 6,
+      "P": 11,
+      "Pc": 6,
+      "Q": 12,
+      "Qc": 23,
+      "draws": 1,
+      "overlap_P_Pc": 0.027942184287583122,
+      "overlap_Q_Qc": 0.22235374743006525
+     },
+     "g2": {
+      "AB": {
+       "pass": true,
+       "violations": []
+      },
+      "AB_L0": {
+       "pass": true,
+       "violations": []
+      },
+      "C": {
+       "pass": true,
+       "violations": []
+      },
+      "C_L0": {
+       "pass": true,
+       "violations": []
+      }
+     },
+     "liveness": {
+      "AB": {
+       "event_group": {
+        "alive": false,
+        "n_above": 2,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "AB_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 3,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": false,
+        "n_event_cues": 20,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": null,
+        "n_half": 0
+       }
+      },
+      "C": {
+       "event_group": {
+        "alive": false,
+        "n_above": 1,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      },
+      "C_L0": {
+       "event_group": {
+        "alive": false,
+        "n_above": 0,
+        "n_readings": 215
+       },
+       "ca1_decoder": {
+        "alive": null,
+        "n_event_cues": 0,
+        "n_answers": 0
+       },
+       "ca3_half": {
+        "alive": true,
+        "n_half": 20
+       }
+      }
+     },
+     "armA_counts": true,
+     "armB_counts": true,
+     "armC_counts": true,
+     "AB": {
+      "A_planted_hit": [
+       true,
+       false,
+       false,
+       true,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 65.6,
+       "planted_ens_spikes_per_G_cue": 38.6,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.1,
+        0.3,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.1,
+        0.1,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.638333333333334,
+       "baseline_p99": [
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.1683333333333342
+       ]
+      }
+     },
+     "AB_L0": {
+      "A_planted_hit": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_P_read_Gc": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "A_cross_false_Pc_read_G": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_planted_correct": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_control_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_cross_false": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ],
+      "B_no_answer_frac": 1.0,
+      "report": {
+       "planted_ens_spikes_per_P_cue": 5.6,
+       "planted_ens_spikes_per_G_cue": 49.7,
+       "event_cell_spikes_per_group_per_P_cue": [
+        0.2,
+        0.0,
+        0.0,
+        0.1,
+        0.1,
+        0.2,
+        0.1,
+        0.0,
+        0.1
+       ],
+       "ca1_spikes_per_event_cue": 0.0,
+       "ca3i_hz_per_cue": 5.674166666666666,
+       "baseline_p99": [
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.16666666666666669,
+        0.1683333333333342,
+        0.16666666666666669,
+        0.16666666666666669
+       ]
+      }
+     },
+     "C": {
+      "r_Q": [
+       0.6345416397762932,
+       0.6693746077279958,
+       0.7764475253214671,
+       0.6569922167781042,
+       0.6157859996772558,
+       0.6915153843373173,
+       0.6840892166699939,
+       0.6487903323328048,
+       0.7290140784324088,
+       0.6844584675088635
+      ],
+      "r_Qc": [
+       0.3985117897658302,
+       0.16200250609722897,
+       0.2391242769959334,
+       0.2121101524204097,
+       0.13875501397537265,
+       0.4232377941438622,
+       0.30278441829666397,
+       0.2460596445373673,
+       0.35073685353228307,
+       0.3431488089604118
+      ],
+      "diff": 0.3974538209837141,
+      "mean_r_Q": 0.6791009468562504,
+      "mean_r_Qc": 0.2816471258725363,
+      "ca3i_hz_per_cue": 4.7683333333333335
+     },
+     "C_L0": {
+      "r_Q": [
+       0.4912037851225774,
+       0.32471774329570113,
+       0.5163105256246435,
+       0.16312179221671427,
+       0.32927251635408405,
+       0.12147787684858023,
+       0.2691568748287991,
+       0.25169293005522636,
+       0.32250832881070307,
+       0.36478042830920104
+      ],
+      "r_Qc": [
+       0.11822353197183728,
+       0.19116115264101796,
+       0.17400640247614832,
+       0.29322664058564846,
+       0.17054289413851967,
+       0.22633318055967083,
+       0.2571346061744151,
+       0.1979387838035945,
+       0.30654321386642785,
+       0.3241919202050033
+      ],
+      "diff": 0.08949404750439471,
+      "mean_r_Q": 0.31542428014662305,
+      "mean_r_Qc": 0.22593023264222833,
+      "ca3i_hz_per_cue": 0.6900000000000001
+     }
+    }
+   ],
+   "plant": {
+    "r1_AB": {
+     "n_planted": 251,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 77,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0011449528562240275,
+     "S1": 88,
+     "S3f": 81,
+     "S3b": 82,
+     "control_S1": 119,
+     "control_S3f": 91,
+     "control_S3b": 86,
+     "A_P": 68,
+     "A_Pc": 75,
+     "plant_checks_pass": true
+    },
+    "r1_C": {
+     "n_planted": 1262,
+     "n_conflict_kept_at_w0": 24,
+     "n_cells_set_touched": 126,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.005756695237269812,
+     "C_S1": 896,
+     "C_S3": 390,
+     "control_C_S1": 961,
+     "control_C_S3": 520,
+     "A_Q": 63,
+     "A_Qc": 71,
+     "plant_checks_pass": true
+    },
+    "r2_AB": {
+     "n_planted": 256,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 73,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 2.2737367544323206e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0011677606820452234,
+     "S1": 94,
+     "S3f": 80,
+     "S3b": 82,
+     "control_S1": 113,
+     "control_S3f": 74,
+     "control_S3b": 71,
+     "A_P": 70,
+     "A_Pc": 72,
+     "plant_checks_pass": true
+    },
+    "r2_C": {
+     "n_planted": 1449,
+     "n_conflict_kept_at_w0": 2,
+     "n_cells_set_touched": 142,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0066097079229825335,
+     "C_S1": 957,
+     "C_S3": 494,
+     "control_C_S1": 1011,
+     "control_C_S3": 536,
+     "A_Q": 71,
+     "A_Qc": 72,
+     "plant_checks_pass": true
+    },
+    "r3_AB": {
+     "n_planted": 267,
+     "n_conflict_kept_at_w0": 0,
+     "n_cells_set_touched": 76,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 3.410605131648481e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.001217937898851854,
+     "S1": 111,
+     "S3f": 77,
+     "S3b": 79,
+     "control_S1": 121,
+     "control_S3f": 91,
+     "control_S3b": 79,
+     "A_P": 74,
+     "A_Pc": 68,
+     "plant_checks_pass": true
+    },
+    "r3_C": {
+     "n_planted": 1254,
+     "n_conflict_kept_at_w0": 61,
+     "n_cells_set_touched": 130,
+     "n_cells_over_target": 0,
+     "n_cells_not_compensable": 0,
+     "n_planted_not_at_cap": 0,
+     "max_abs_sum_minus_target": 4.547473508864641e-13,
+     "planted_at_cap": true,
+     "protected_at_w0": true,
+     "set2_at_w0": true,
+     "frac_plastic_at_cap": 0.0057202027159558985,
+     "C_S1": 898,
+     "C_S3": 417,
+     "control_C_S1": 964,
+     "control_C_S3": 515,
+     "A_Q": 65,
+     "A_Qc": 72,
+     "plant_checks_pass": true
+    }
+   },
+   "g1_pass_days": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  }
+ ],
+ "timing": [
+  {
+   "seed": 101,
+   "sim_s": 1568.3239123032822,
+   "wall_s": 720.6578518000897
+  },
+  {
+   "seed": 102,
+   "sim_s": 1568.3239123032822,
+   "wall_s": 720.6241594001185
+  },
+  {
+   "seed": 103,
+   "sim_s": 1568.3239123032822,
+   "wall_s": 755.6969111000653
+  },
+  {
+   "seed": 104,
+   "sim_s": 1568.3239123032822,
+   "wall_s": 714.0310969999991
+  },
+  {
+   "seed": 105,
+   "sim_s": 1568.3239123032822,
+   "wall_s": 716.0483727999963
+  }
+ ],
+ "prediction_declared": "B FAILS; A most likely FAILS on A1 (A2, A3 pass); C most likely PASSES (D10 item 8)"
+}

@@ -1,0 +1,67 @@
+{
+ "seeds": {
+  "w1170_s117": {
+   "recruited": 0.698,
+   "strict": 0.82,
+   "L1_recruited": 0.504,
+   "L1_strict": 0.96,
+   "gain": 0.194,
+   "G2a": {
+    "bite": 0.993,
+    "danger": 1.039
+   },
+   "G2a_equals_L1": true,
+   "G2_L1": {
+    "bite": 0.993,
+    "danger": 1.039
+   },
+   "G2b_recall_state_on_no_cue": {
+    "bite": 1.391,
+    "danger": 2.207
+   },
+   "arrays_different_n": 20,
+   "arrays_different_other_than_cue_trials": [
+    "_keep.npz:c0_y",
+    "_keep.npz:c1_y",
+    "_keep.npz:c2_y",
+    "_keep.npz:c3_y",
+    "_keep.npz:c4_y",
+    "_keep.npz:c5_y",
+    "_keep.npz:c6_y",
+    "_keep.npz:c7_y",
+    "_keep.npz:c8_y",
+    "_keep.npz:c9_y",
+    "_keep.npz:c10_y",
+    "_keep.npz:c11_y",
+    "_keep.npz:c12_y",
+    "_keep.npz:c13_y",
+    "_keep.npz:c14_y",
+    "_keep.npz:c15_y",
+    "_keep.npz:c16_y",
+    "_keep.npz:c17_y",
+    "_keep.npz:c18_y",
+    "_keep.npz:c19_y"
+   ]
+  },
+  "w1170_s119": "missing run",
+  "w1001_s128": "missing run",
+  "w1001_s127": "missing run",
+  "w1170_s120": "missing run"
+ },
+ "line_R": {
+  "seeds_meeting": 0,
+  "of": 1,
+  "pass": null
+ },
+ "G2a": {
+  "memory_seeds_le_1.25": 2,
+  "of": 2,
+  "all_equal_L1": true
+ },
+ "G2b_danger_median": 2.207,
+ "identity_ok": false,
+ "predictions": {
+  "P1_gain_ge_0.05_on_4_of_5": null,
+  "P2_G2b_danger_median_le_1.25": false
+ }
+}

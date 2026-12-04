@@ -1,0 +1,33 @@
+#!/bin/bash
+# Item 71 Stage 2 (audits/2026-11-23_item71s2_declared.md): 6 jobs, 10 days, one cpx62.
+#   JOB_CAP_EUR=0.50 bash run_i71s2.sh
+A0=/d/PP/cell-place-memory-a0
+export JOB_CAP_EUR=${JOB_CAP_EUR:?set JOB_CAP_EUR}
+source /d/PP/neura-cloud/jobkit.sh
+R=/srv/PP/cell-place-memory
+N="i71s2"
+JOB_FETCH_REMOTE="$R/results/$N"
+JOB_FETCH_LOCAL="$A0/results/${N}_cloud/full"
+JOB_PROGRESS_GLOB="$R/results/$N/job_*.log"
+JOB_UNITS=6
+job_fetch() {
+  job_pull $R/results $N $A0/results/${N}_cloud/results
+}
+job_begin $N 160
+[ -z "$(git -C $A0 status --porcelain --untracked-files=no)" ] || { jsay "stage-a0 has uncommitted changes: refusing"; exit 3; }
+[ -e "$A0/results/${N}_cloud" ] && { jsay "results/${N}_cloud already exists (an earlier run?): refusing"; exit 3; }
+C=$(git -C $A0 rev-parse HEAD)
+EXTRAS="results/worlds results/c2se_47b_cloud/results/c2se_47b/smoke/ref_L1_119"
+job_up
+S "touch /run/neura/keepalive"
+(cd $A0 && git -c core.autocrlf=false archive --format=tar $C) | S "mkdir -p $R && tar -xf - -C $R && echo $C > $R/COMMIT"
+(cd $A0 && tar -cf - $EXTRAS) | S "cd $R && tar -xf -"
+S "cd $R && rm -rf results/$N && cat COMMIT && ls results/worlds | head -3 && nproc" >> "$JOB_LOG" 2>&1
+S "cd $R && (setsid nohup bash a0/i71s2_cloud.sh > results_${N}_cloud.log 2>&1 &)"
+sleep 60
+S "test -f $R/results/$N/DONE || pgrep -fc '[i]71s2_cloud.sh'" >> "$JOB_LOG" 2>&1 || { jsay "script did not start"; S "tail -20 $R/results_${N}_cloud.log" >> "$JOB_LOG"; exit 4; }
+jsay "$N running (commit $C)"
+job_wait "test -f $R/results/$N/DONE" 60 || exit $?
+S "cat $R/results/$N/STATUS" >> "$JOB_LOG" 2>&1
+job_fetch || { jsay "results copy failed after 3 tries"; exit 5; }
+jsay "$N done"

@@ -1,0 +1,45 @@
+17:22:29 [i27] begin: expected 270 min, hard limit 540 min (until 02:22)
+preflight: smoke 1 passed in 91 s (15.3 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.7 --w-ca3i-ca3 4.5 --cf g66d50 --world 1001 --seed 119 --dg-gate hard:p5:g6
+preflight: smoke 2 passed in 91 s (16.3 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.7 --w-ca3i-ca3 4.5 --cf g66d50 --world 1170 --seed 115 --dg-gate hard:p5:g5
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of 48f87ad9f30655153e9b90d4d673ea8398e76159
+17:25:40 [i27] preflight smokes passed from a clean export of 48f87ad9f30655153e9b90d4d673ea8398e76159
+created neura-1 138.201.189.55
+17:27:03 watchdog installed: active; token present
+17:27:05 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+17:29:18 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+17:29:19 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+17:29:22 [i27] server up; deadline written on the server
+48f87ad9f30655153e9b90d4d673ea8398e76159
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+1
+17:31:10 [i27] i27 running (commit 48f87ad9f30655153e9b90d4d673ea8398e76159)
+17:31:10 [i27] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 01:21 (2.0 EUR)
+17:56:08 [i27] projection after first units: finish about 19:30, about 0.57 EUR (cap 01:21; slowest unit 18.9 min)
+01:22:36 [i27] money cap reached (01:21): stopping; results so far come home
+01:22:38 [i27] exit code 126 after 480 min: bringing results home and the server down
+tar: i27/k5/save/r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g5_ii4.5_s116_state_d5.pkl: File removed before we read it
+tar: i27/k5/save/r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g5_ii4.5_s117_state_d5.pkl: File removed before we read it
+tar: i27/k5/save/r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g5_ii4.5_s122_state_d5.pkl: File removed before we read it
+tar: i27/k5/save/r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g5_ii4.5_s118_state_d5.pkl: File removed before we read it
+tar: i27/k5/save/r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g5_ii4.5_s120_state_d5.pkl: File removed before we read it
+tar: i27/k5/save/r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5g5_ii4.5_s115_state_d5.pkl: File removed before we read it
+tar: i27/k5/save: file changed as we read it
+tar: i27: file changed as we read it
+01:29:25 [i27] pull of i27 failed (try 1)
+01:34:10 [i27] pulled i27 home into /d/PP/cell-place-memory-a0/results/i27_cloud/results (try 2)
+01:42:10 [i27] full results tree home in /d/PP/cell-place-memory-a0/results/i27_cloud/full
+01:42:12 bringing results, audits and run copies home
+01:42:24 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+01:42:24 refreshing the snapshot
+snapshot 454267716 (1 older removed)
+deleted neura-1
+01:45:39 deleted; billing stopped (snapshot kept for the next 'up')
+01:45:39 [i27] server gone; billing stopped
+01:45:40 [i27] job time 8.00 h, about 1.96 EUR at 0.2452 EUR/h

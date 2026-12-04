@@ -1,0 +1,21 @@
+17:27:12 [sweep2] begin: expected 35 min, hard limit 70 min (until 18:37)
+created neura-1 138.201.189.55
+17:28:20 watchdog installed: active; token present
+17:28:22 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+17:30:27 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+17:30:27 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+17:30:27 [sweep2] interrupted
+17:30:27 [sweep2] exit code 130 after 3 min: bringing results home and the server down
+tar: results/sweep_ca3: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+17:30:30 [sweep2] sweep pass 2 home in /d/PP/cell-place-memory-a0/results/sweep_ca3_cloud
+17:30:32 [sweep2] full results tree home in /d/PP/cell-place-memory-a0/results/sweep_ca3_cloud/full
+17:30:34 bringing results, audits and run copies home
+17:31:12 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+17:31:12 refreshing the snapshot
+snapshot 451635293 (1 older removed)
+deleted neura-1
+17:34:54 deleted; billing stopped (snapshot kept for the next 'up')
+17:34:55 [sweep2] server gone; billing stopped
+17:34:55 [sweep2] job time 0.05 h, about 0.01 EUR at 0.2452 EUR/h

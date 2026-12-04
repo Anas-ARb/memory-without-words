@@ -1,0 +1,112 @@
+{
+ "L": 5,
+ "minimums": {
+  "true_0_2": 15,
+  "never_true": 100,
+  "oneshot_1b": 8,
+  "groups_t2": 6,
+  "visited": 18,
+  "lure_cases": 10
+ },
+ "plan_estimates": {
+  "true_0_2": 19,
+  "true_3_7": 12,
+  "never_true": 180,
+  "oneshot_1b": 10,
+  "groups_t2": "7 to 8",
+  "visited": "20 to 24",
+  "lure_cases": "unknown"
+ },
+ "invalid_worlds": {
+  "7": "world 7 invalid: other pairs above 0.3: []; designed off target: {(2, 3): 0.837990364047927}",
+  "8": "world 8 invalid: other pairs above 0.3: []; designed off target: {(2, 3): 0.8703922912383407}",
+  "9": "world 9: only 29 of 30 t5c_daily items fit",
+  "10": "world 10 invalid: other pairs above 0.3: []; designed off target: {(2, 3): 0.8379903640479271}"
+ },
+ "counts": {
+  "1": {
+   "L": 5,
+   "t_freeze": 424800.0,
+   "true_0_2": 17,
+   "true_3_7": 12,
+   "never_true": 186,
+   "oneshot_1b": 13,
+   "groups_t2": 9,
+   "visited": 21,
+   "lure_cases": 12,
+   "designed_items_days_3_to_L": {
+    "oneshot": 0,
+    "t5_rehearsed": 2,
+    "t5c_daily": 2,
+    "unrehearsed": 7,
+    "t5b_heavy": 5
+   },
+   "visits_per_day": {
+    "1": 11,
+    "2": 10,
+    "3": 10,
+    "4": 8,
+    "5": 12
+   },
+   "home_sleep_unscored": true
+  },
+  "11": {
+   "L": 5,
+   "t_freeze": 424800.0,
+   "true_0_2": 19,
+   "true_3_7": 8,
+   "never_true": 188,
+   "oneshot_1b": 11,
+   "groups_t2": 9,
+   "visited": 20,
+   "lure_cases": 7,
+   "designed_items_days_3_to_L": {
+    "oneshot": 0,
+    "t5_rehearsed": 6,
+    "t5c_daily": 1,
+    "unrehearsed": 2,
+    "t5b_heavy": 5
+   },
+   "visits_per_day": {
+    "1": 11,
+    "2": 10,
+    "3": 10,
+    "4": 12,
+    "5": 8
+   },
+   "home_sleep_unscored": true
+  }
+ },
+ "below_minimum": {
+  "1": [],
+  "11": [
+   "lure_cases"
+  ]
+ },
+ "power": {
+  "n_needed_delta_0.30_psi_0.40": 32.4214800438727,
+  "test1_items_per_world": [
+   19
+  ],
+  "test1_pooled_items_one_seed_each": 19,
+  "test1_smallest_delta_per_world_seeds_correlated": {
+   "11": 0.45
+  },
+  "test1_smallest_delta_per_world_seeds_independent": {
+   "11": 0.14
+  },
+  "test1_smallest_delta_pooled": 0.45,
+  "test1_power_pooled_delta_0.30": 0.5486430285294104,
+  "test1_power_min_world_delta_0.30_seeds_correlated": 0.5486430285294104,
+  "test2_pooled_group_cues": 9,
+  "test2_smallest_delta_pooled": 0.755,
+  "test2_power_pooled_delta_0.30": 0.27094326750285513,
+  "L0_se_pooled": 0.07254762501100116,
+  "L0_upper95_expected": 0.11934084314309691,
+  "L0_chance_under_0.10": 0.39489045484070606,
+  "false_recall_se_at_0.10_per_run": {
+   "11": 0.02187974872468418
+  },
+  "min_never_true": 188
+ }
+}

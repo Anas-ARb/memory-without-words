@@ -1,0 +1,35 @@
+13:52:47 [il] begin: expected 150 min, hard limit 300 min (until 18:52)
+preflight: smoke 1 passed in 181 s (8 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --world 1001 --days 5 --rp --iltd --pc1
+preflight: smoke 2 passed in 173 s (8 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --s3norm-off --world 1001 --days 5 --rp --iltd --pc1
+preflight: all 2 smoke(s) passed from a clean export of 2fdd2086b383e0de5724e68e29dae144e0ba8df4
+13:58:44 [il] preflight smokes passed from a clean export of 2fdd2086b383e0de5724e68e29dae144e0ba8df4
+created neura-1 138.201.189.55
+14:00:06 watchdog installed: active; token present
+14:00:09 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+14:02:17 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+14:02:18 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+14:02:22 [il] server up; deadline written on the server
+2fdd2086b383e0de5724e68e29dae144e0ba8df4
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+14:04:08 [il] IL test running (commit 2fdd2086b383e0de5724e68e29dae144e0ba8df4)
+14:04:08 [il] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 21:52 (2.0 EUR)
+14:18:23 [il] projection after first units: finish about 14:57, about 0.31 EUR (cap 21:52; slowest unit 7.9 min)
+DONE: IL test finished
+15:34:32 [il] IL test home in /d/PP/cell-place-memory-a0/results/il_cloud
+15:34:32 [il] IL test done
+15:34:32 [il] exit code 0 after 101 min: bringing results home and the server down
+15:35:49 [il] IL test home in /d/PP/cell-place-memory-a0/results/il_cloud
+15:36:55 [il] full results tree home in /d/PP/cell-place-memory-a0/results/il_cloud/full
+15:36:58 bringing results, audits and run copies home
+15:37:15 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+15:37:15 refreshing the snapshot
+snapshot 452015880 (1 older removed)
+deleted neura-1
+15:38:13 deleted; billing stopped (snapshot kept for the next 'up')
+15:38:14 [il] server gone; billing stopped
+15:38:14 [il] job time 1.68 h, about 0.41 EUR at 0.2452 EUR/h

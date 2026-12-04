@@ -1,0 +1,67 @@
+{
+ "measures": {
+  "L1_old": {
+   "ca3_d5": 0.3271376883404716,
+   "dg_d5": 0.22661190135379533,
+   "ca3_bin_d5": 0.03397121710526316,
+   "recruited": 0.504,
+   "strict": 0.96,
+   "false_strict": 8.25
+  },
+  "se_old": {
+   "ca3_d5": 0.3296486766320636,
+   "dg_d5": 0.2270990841966297,
+   "ca3_bin_d5": 0.036110197368421054,
+   "recruited": 0.573,
+   "strict": 0.941,
+   "false_strict": 13.25
+  },
+  "se_hb": {
+   "ca3_d5": 0.32866153238002555,
+   "dg_d5": 0.2272588162762475,
+   "ca3_bin_d5": 0.04178536184210526,
+   "recruited": 0.586,
+   "strict": 0.953,
+   "false_strict": 11.0
+  }
+ },
+ "G2_vs_IL_old": {
+  "L1_old": {
+   "bite": 0.993,
+   "danger": 1.039
+  },
+  "se_old": {
+   "bite": 1.104,
+   "danger": 1.476
+  },
+  "se_hb": {
+   "bite": 1.007,
+   "danger": 2.307
+  }
+ },
+ "raised": {
+  "L1_old": {
+   "n": 2148,
+   "median_u": 10.860909461975098,
+   "at_cap": 7
+  },
+  "se_old": {
+   "n": 2858,
+   "median_u": 10.552318572998047,
+   "at_cap": 2
+  },
+  "se_hb": {
+   "n": 2846,
+   "median_u": 10.524520874023438,
+   "at_cap": 3
+  }
+ },
+ "lines": {
+  "recruited_ge_0.40": true,
+  "strict_ge_0.88": true,
+  "danger_le_1.4": false
+ },
+ "pass": false,
+ "P3_danger_above_se": true,
+ "P4_median_raised_above_se": false
+}

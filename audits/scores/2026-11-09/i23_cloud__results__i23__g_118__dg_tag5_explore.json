@@ -1,0 +1,78 @@
+{
+ "run": "i23_cloud/results/i23/g_118/r6a_q10_q5_q6_a36_cfg66d50_w1001_d5_pc1_rp_il_tcs3_c30_cap12_dge3_dgicore1.7_dgghardp5_ii4.5_s118",
+ "gated": true,
+ "check": {
+  "median_top_share": 0.003,
+  "frac_in_top10": 0.998
+ },
+ "wrong_raises": 2248,
+ "right_raises": 5975,
+ "leak_classes": {
+  "other_group_same_window": [
+   1529,
+   0.68
+  ],
+  "shared": [
+   422,
+   0.188
+  ],
+  "never_driven": [
+   0,
+   0.0
+  ],
+  "other": [
+   297,
+   0.132
+  ]
+ },
+ "argmax": {
+  "5": {
+   "block": 0.816,
+   "kept": 0.916,
+   "per_group_block": {
+    "same_window": 0.959,
+    "same_memory_later": 0.511,
+    "near_in_time": 0.62,
+    "shared_cell": 0.741,
+    "other_memory_far": 0.698,
+    "never_tagged": null
+   }
+  },
+  "6": {
+   "block": 0.907,
+   "kept": 0.822,
+   "per_group_block": {
+    "same_window": 0.993,
+    "same_memory_later": 0.638,
+    "near_in_time": 0.83,
+    "shared_cell": 0.8,
+    "other_memory_far": 0.796,
+    "never_tagged": null
+   }
+  },
+  "8": {
+   "block": 0.997,
+   "kept": 0.141,
+   "per_group_block": {
+    "same_window": 1.0,
+    "same_memory_later": 1.0,
+    "near_in_time": 1.0,
+    "shared_cell": 0.994,
+    "other_memory_far": 0.974,
+    "never_tagged": null
+   }
+  },
+  "10": {
+   "block": 1.0,
+   "kept": 0.007,
+   "per_group_block": {
+    "same_window": 1.0,
+    "same_memory_later": 1.0,
+    "near_in_time": 1.0,
+    "shared_cell": 1.0,
+    "other_memory_far": 1.0,
+    "never_tagged": null
+   }
+  }
+ }
+}

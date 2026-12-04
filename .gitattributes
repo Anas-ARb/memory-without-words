@@ -1,0 +1,2 @@
+*.sh text eol=lf
+a0/*.json text eol=lf

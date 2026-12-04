@@ -1,0 +1,160 @@
+Note on access: All sources below were retrieved via web search summaries only (marked SNIPPET) because no files were downloaded and no pages were opened directly. Where search snippets did not expose a specific figure/table number or exact reactivation count, that gap is stated explicitly rather than estimated.
+
+============================================================
+1. 2025-2026 STUDIES (NEWEST FIRST)
+============================================================
+
+1) Selective Hippocampal Reactivation Driven by Neocortical Feedback Supports Memory Transfer in Predictive-Coding Networks (also indexed as: Neocortical Feedback Biases Hippocampal Reactivation Toward Unconsolidated Memories in a Predictive-Coding Model of Systems Consolidation)
+- First author: Paul Saighi
+- Year: 2026 (posted September 29 / October 2026)
+- Venue: bioRxiv
+- DOI: 10.64898/2026.09.29.755342
+- Access: SNIPPET
+- Findings & numbers: Models systems consolidation as two asymmetrically coupled predictive-coding associative memory networks: a hippocampal teacher (T) and a neocortical student (S), analogous to CA1-prefrontal coupling (architecture in Figure 1). Instead of an explicit replay scheduler or uniform rehearsal, closed-loop neocortical feedback steers spontaneous hippocampal reactivation toward states of higher neocortical free energy (prediction error), automatically prioritizing unconsolidated or weakly learned memories and accelerating acquisition of correlated memory structures without access to the original training corpus. Exact replay step counts, pattern counts, and quantitative error curves were not visible in the search snippet.
+
+2) Nucleus reuniens is organised as parallel circuits rather than a prefrontal-hippocampal relay
+- First author: Jessica Passlack
+- Year: 2026 (posted August 11, 2026)
+- Venue: bioRxiv
+- DOI: 10.64898/2026.08.11.744129
+- Access: SNIPPET
+- Findings & numbers: Re-evaluates the canonical mPFC -> nucleus reuniens -> hippocampus feedback pathway, showing that nucleus reuniens is organized into parallel circuits rather than a simple single prefrontal-hippocampal relay. Specific cell counts, synaptic weights, and figure numbers were not visible in the search snippet.
+
+3) Generative replay across hippocampal-neocortical circuits
+- First author: Cal M. Shearer
+- Year: 2026 (posted July 24, 2026)
+- Venue: bioRxiv
+- DOI: 10.64898/2026.07.24.740539
+- Access: SNIPPET
+- Findings & numbers: Uses electrophysiology and calcium imaging in mice performing a 3-stage sensory-outcome inference task over 18 days in an open field (Figure 1a-e; dispenser zone defined as a 12 cm x 15 cm box, Figure 1d-e). Resting-state replay in primary visual cortex (V1) synthesizes novel, never-directly-experienced cue-outcome relationships predicted by preceding hippocampal SWR activity, acting as a generative teaching signal across hippocampal-neocortical circuits. Cross-correlogram windows were set to ~2x the optimal Time-Delayed Linear Modeling (TDLM) lag: -5 ms to +5 ms for spike electrophysiology and -400 ms to +400 ms for calcium imaging (exact figure for cross-correlogram window not specified in snippet; RSMs in Figure 3c-d and 3g; DABEST plots in Figures 1, 4, 5, and 7 used 10,000 bootstraps). Exact count of SWRs required per inferred link was not visible in the search snippet.
+
+4) An abstract relational map emerges in the human medial prefrontal cortex with consolidation
+- First author: Alon B. Baram
+- Year: 2026 (July 2026)
+- Venue: Current Biology
+- DOI: 10.1016/j.cub.2026.05.068
+- Access: SNIPPET
+- Findings & numbers: Human participants learned two separate sensory contexts sharing an identical abstract relational graph over 3 consecutive training days (Days 1-2 individual contexts, Day 3 both; Figure 1). fMRI Scan 1 was on Day 4 and Scan 2 was 1 day to 1 week after Scan 1. Cross-map relational repetition suppression (a context-independent schema map) was absent in Scan 1 and emerged in medial prefrontal cortex (mPFC) only by Scan 2 (Figure 4), demonstrating that cortical schema abstraction requires multi-day consolidation even after 3 days of training. Exact trial counts and participant N were not visible in the search snippet.
+
+5) Subspace communication in the hippocampal-retrosplenial axis
+- First author: Joaquin Gonzalez
+- Year: 2026
+- Venue: Nature, Vol. 655, pp. 192-201
+- DOI: 10.1038/s41586-026-10481-z
+- Access: SNIPPET
+- Findings & numbers: Large-scale mouse recordings (up to 1,024 channels) analyzed with partial canonical correlation analysis show that hippocampal CA1 operates as a switchboard using distinct low-dimensional communication subspaces: one firing configuration receives upstream DG/CA3/CA2 input, while a separate subspace routes output to retrosplenial cortex (RSC). During NREM sleep and SPW-Rs, input- and output-related subspaces are differentially reactivated, preventing cross-talk so cortex keeps stable spatial maps while hippocampus continues encoding new information. Exact subspace dimensionality, correlation coefficients, and figure numbers were not visible in the search snippet.
+
+6) Sharp wave-ripple clusters enhance hippocampal-neocortical engagement for memory consolidation
+- First author: Mihaly Voroslakos
+- Year: 2026 (posted March 31, 2026)
+- Venue: bioRxiv
+- DOI: 10.64898/2026.03.27.714843
+- Access: SNIPPET
+- Findings & numbers: Shows that hippocampal sleep output during cortical UP states is frequently organized into clusters of sharp wave-ripples (cSPW-Rs) phase-locked to troughs of thalamocortical sleep spindles (~10-16 Hz; exact figure number not visible in snippet). Because single ripples are too short for extended neocortical sequences, cSPW-Rs act as a higher-order syntactic unit that concatenates replayed trajectories and drives stronger hippocampal-neocortical (default mode and somatomotor network) engagement than isolated ripples. Exact ripples-per-cluster counts and inter-ripple intervals in ms were not visible in the search snippet.
+
+7) The Emergence of New Schema Memory Requires Sleep
+- First author: Maximilian Harkotte
+- Year: 2026 (February 25, 2026)
+- Venue: The Journal of Neuroscience, Vol. 46, Issue 8
+- DOI: 10.1523/JNEUROSCI.1810-25.2025
+- Access: SNIPPET
+- Findings & numbers: Male rats (n = 20) underwent 8 encoding episodes spaced 20 minutes apart (no intermittent sleep) in an object-place recognition schema task, followed by a 2-hour post-encoding window of either sleep or sleep deprivation, then 22 hours undisturbed before testing (exact figure numbers not visible in snippet). Abstraction of the spatial schema rule strictly required the initial 2-hour post-encoding sleep window, showing that 8 spaced exposures plus a single 2-hour sleep bout suffice to initiate schema emergence.
+
+8) Large sharp-wave ripples promote hippocampo-cortical memory reactivation and consolidation during sleep
+- First author: Heath Larsson Robinson
+- Year: 2026 (January 21, 2026)
+- Venue: Neuron, Vol. 114, Issue 2, pp. 226-236.e6
+- DOI: 10.1016/j.neuron.2025.10.003
+- Access: SNIPPET
+- Findings & numbers: Directly quantifies how many sleep SWRs carry meaningful reactivation. Only a minority - approximately 10% to 20% of sleep SWRs, specifically those with the largest amplitude and duration - are associated with memory reactivation in CA1 and prefrontal cortex (PFC). Overall SWR rates averaged 0.43 Hz to 0.47 Hz during pre-/post-sleep, rising up to 0.52 Hz after 15-minute effective learning sessions (exact figure numbers not visible in snippet). The fraction of large SWRs selectively increases after successful learning, and closed-loop optogenetic boosting of SWRs drives ensemble reactivation, CA1-PFC coordination, and improved retrieval.
+
+9) Human hippocampal ripples align new experiences with a grid-like schema
+- First author: Zhibing Xiao
+- Year: 2025 (November 2025; epub July 2025)
+- Venue: Neuron, Vol. 113, Issue 21, pp. 3661-3672.e4
+- DOI: 10.1016/j.neuron.2025.07.028
+- Access: SNIPPET
+- Findings & numbers: Intracranial EEG in 42 epilepsy patients learning 1D feature ranks combined into a 2D conceptual space (standard human ripple band ~80-250 Hz, with 80-120 Hz controls; exact figure numbers not visible in snippet). Hippocampal ripple rate reliably increased during brief inter-trial pauses, and post-learning rest ripples predicted emergence of hexagonal grid-like codes in entorhinal cortex (EC) and mPFC. Ripple-mPFC coordination selectively predicted schema-based inference across unlinked compounds rather than direct retrieval.
+
+10) A Neural Network Model of Complementary Learning Systems: Pattern Separation and Completion for Continual Learning
+- First author: James P. Jun
+- Year: 2025 (July 2025)
+- Venue: arXiv (arXiv:2507.11393 [cs.LG])
+- DOI: 10.48550/arXiv.2507.11393
+- Access: SNIPPET
+- Findings & numbers: Couples a Modern Hopfield Network (MHN, hippocampal pattern separation) with a Variational Autoencoder (VAE, neocortical pattern completion and generalization). Instead of raw input replay, settled MHN states are decoded through the VAE for latent-space generative replay interleaved with new tasks. Optimal latent dimensionality was 48, and replay ratio showed a quadratic effect with an optimum at a 1:1 ratio (replayed patterns to new task patterns; exact figure/table numbers not visible in snippet). On Split-MNIST continual learning, the selected VAE+MHN achieved 89.71% accuracy (top sweep variant 91.01%), vs. 95.55% upper bound for a non-continual VAE trained on all 10 classes simultaneously (evaluation MLP baseline 97.58%).
+
+11) Hippocampus shapes entorhinal cortical output and novelty coding through a direct feedback circuit
+- First author: Tanvi Butola
+- Year: 2025 (February 2025)
+- Venue: Nature Neuroscience
+- DOI: 10.1038/s41593-025-01883-9
+- Access: SNIPPET
+- Findings & numbers: Identifies a direct monosynaptic feedback projection from hippocampus (CA1/subiculum) to entorhinal cortex (EC) layer 2/3, distinct from the canonical disynaptic return via EC layer 5. This direct feedback shapes EC layer 2/3 output, novelty coding, and object-location memory. Specific physiological numbers and figure numbers were not visible in the search snippet.
+
+============================================================
+2. ESSENTIAL OLDER BENCHMARKS (MARKED OLD)
+============================================================
+
+12) [OLD] Selection of experience for memory by hippocampal sharp wave ripples
+- First author: Wannan Yang
+- Year: 2024 (March 29, 2024)
+- Venue: Science, Vol. 383, Issue 6690, pp. 1478-1483
+- DOI: 10.1126/science.adk8261
+- Access: SNIPPET
+- Findings & numbers: Shows in mouse CA1 that awake SPW-Rs during reward consumption tag specific trial blocks; subsequent NREM sleep SPW-Rs preferentially replay the trial blocks most frequently reactivated during waking SPW-Rs. Exact ripple counts per tagged trial block and figure numbers were not visible in the search snippet.
+
+13) [OLD] A generative model of memory construction and consolidation
+- First author: Eleanor Spens
+- Year: 2024
+- Venue: Nature Human Behaviour, Vol. 8, pp. 526-543
+- DOI: 10.1038/s41562-023-01799-z
+- Access: SNIPPET
+- Findings & numbers: Teacher-student CLS model where a hippocampal Modern Hopfield Network trains a neocortical VAE via interleaved offline replay. In the main simulations, neocortical VAEs trained for a maximum of 50 epochs (with early stopping) using AMSGrad Adam, learning rate 0.001, KL weight beta = 1, and latent dimension 20 (exact figure/table number not visible in snippet). Explains schema generalization, semantic extraction, and systematic memory distortions as neocortex takes over reconstruction.
+
+============================================================
+3. DIRECT ANSWERS TO THE THREE QUESTIONS
+============================================================
+
+A) How neocortex completes or consolidates hippocampal memories from a small number of replays:
+- Selective, error-driven replay rather than uniform rehearsal: Neocortical feedback steers hippocampal replay toward memories with high neocortical prediction error / free energy (Saighi 2026), while awake SWRs tag salient episodes for sleep replay (Yang et al. 2024 [OLD]).
+- Latent/generative replay and interleaving: Neocortex learns a compressed latent/generative model (VAE or predictive-coding hierarchy) from hippocampal replay interleaved with new input (Jun et al. 2025; Spens & Burgess 2024 [OLD]), and in vivo V1/mPFC replay synthesizes novel inferred links (Shearer et al. 2026; Xiao et al. 2025).
+- Schema scaffolding: Once a relational schema exists in mPFC/EC (emerging after 8 spaced episodes + 2 h sleep in rats, Harkotte et al. 2026, or across 1-7 days in humans, Baram et al. 2026), new experiences align to the grid/schema during brief inter-trial pauses and rest ripples (Xiao et al. 2025).
+
+B) How many reactivations are needed in data or models:
+- In vivo SWR selectivity (Robinson et al. 2026): Sleep SWRs occur at ~0.43-0.52 Hz (~1,550-1,870 total SWRs per hour of NREM), but only ~10%-20% (the largest-amplitude/longest-duration subset, roughly 155-375 large SWRs per hour) drive hippocampo-cortical memory reactivation.
+- Sleep bout duration for schema emergence (Harkotte et al. 2026): 8 encoding episodes (spaced 20 min) plus a single 2-hour post-encoding sleep window sufficed for schema emergence in rats; however, exact per-item replay counts were not reported in the snippets.
+- Ripple clustering (Voroslakos et al. 2026): Effective cortical engagement uses clustered ripples (cSPW-Rs) nested in 10-16 Hz spindle troughs rather than single isolated ripples.
+- In computational CLS models: Interleaving at a 1:1 replay-to-new ratio was optimal in Jun et al. (2025), and up to 50 training epochs with early stopping were used for VAE consolidation in Spens & Burgess (2024 [OLD]). Note: None of the 2025-2026 snippets reported a hard minimum single-digit reactivation count (e.g. "N = 5 replays") for a spiking neocortex; that remains an open quantitative question in the searched snippets.
+
+C) What loops back from cortex to hippocampus to improve recall:
+- Prediction-error / free-energy feedback (Saighi 2026): Neocortex sends top-down prediction error back to hippocampus, biasing reactivation toward unconsolidated or mismatched items (critical when new content is added to a known place).
+- Subspace-gated dialogue (Gonzalez et al. 2026): CA1 separates upstream (DG/CA3) input subspaces from downstream cortical (RSC) output subspaces, preventing new hippocampal learning from corrupting cortical maps and vice versa.
+- Direct hippocampal-EC feedback for novelty (Butola et al. 2025): Direct CA1/subiculum -> EC layer 2/3 feedback (bypassing layer 5) modulates EC novelty coding and object-location memory, which in turn feeds updated cues back into DG/CA3.
+- Prefrontal-hippocampal control and parallel reuniens routes (Passlack et al. 2026; Robinson et al. 2026; Xiao et al. 2025): mPFC/EC schema representations align hippocampal ripples during pauses and rest, though nucleus reuniens appears to act as parallel circuits rather than a single monolithic relay.
+
+============================================================
+4. WHAT A SPIKING CA3 MODEL COULD TAKE FROM THIS
+============================================================
+
+1) Add a slow-learning neocortical / EC-mPFC module with prediction-error feedback to fix "new content at a known place is rarely recalled":
+- Mechanism (Saighi 2026; Butola et al. 2025): Keep a low-dimensional cortical/EC predictor (latent dim ~20-48 as in Spens & Burgess 2024 / Jun et al. 2025) that predicts expected event features from the place cue. Compute mismatch (prediction error = observed EC input minus cortical prediction) and feed that error back as a depolarizing novelty gain into DG/CA3 (or EC L2/3 -> DG/CA3) during encoding and as a bias current during rest replay.
+- Why it helps your model: At a known place, the existing 3% CA3 core strongly completes the old memory and suppresses new cells. A cortical prediction-error signal explicitly boosts novel content cells at familiar places and prioritizes those newly updated assemblies during offline replay.
+
+2) Replace unconstrained rest replay with cortical UP-state / spindle-gated ripple bursts to fix "all-or-none runaway bursts":
+- Mechanism (Voroslakos et al. 2026; Robinson et al. 2026): Do not lower CA3 inhibition globally to trigger rest replay. Instead, drive CA3/EC with periodic slow-oscillation UP-state windows containing 10-16 Hz spindle-trough gating pulses (60-100 ms windows) paired with fast CA3 interneuron feedback inhibition and short-term synaptic depression (or spike-frequency adaptation) that forces each ripple to terminate cleanly.
+- Parameter / activity targets:
+  * Total spontaneous SWR rate during rest/sleep: ~0.43-0.52 Hz.
+  * Fraction of large, high-participation SWRs that actually recruit the cortical target: 10%-20% of total SWRs (avoiding 100% network-wide epileptic bursts).
+  * Allow 2-4 ripples to group into a cluster (cSPW-R) nested in 10-16 Hz troughs to replay multi-element place-event sequences without runaway recruitment.
+  * Target cross-region spike lag between CA3/CA1 and cortical learner: ~5 ms (matching Shearer et al. 2026 electrophysiology window of -5 ms to +5 ms).
+
+3) Interleave replayed old memories with new experiences at ~1:1 ratio to stop 10-day precision drift (0.88-0.93 -> 0.74-0.89):
+- Mechanism (Jun et al. 2025; Yang et al. 2024 [OLD]): During simulated rest at the end of each day (and briefly during inter-trial pauses, Xiao et al. 2025), tag newly active/rewarded CA3 assemblies via awake-pause SWRs and replay a mix of old + new cores at roughly a 1:1 replay-to-new ratio into the slow cortical learner. Use cortical-to-CA3 (via EC) replay bias only for high-error items so CA3 recurrent weights do not over-potentiate and bleed into neighboring 3% cores.
+- Measurable targets for your 10-day simulation:
+  * Maintain CA3 core precision >= 0.85-0.90 across 10 simulated days (preventing the drop to 0.74).
+  * Maintain single-ripple active fraction near the 3% core size (~240 of 8,000 CA3 cells) with zero runaway bursts (>15%-20% of CA3 firing simultaneously).
+  * Raise recall of newly added content at a familiar place from "rarely recalled" toward the baseline 0.45-0.60 core completion range after 1 simulated sleep cycle (analogous to Harkotte et al. 2026's 2-hour sleep window).
+
+4) Separate CA1 input and output subspaces to protect cortical schemas during ongoing hippocampal plasticity:
+- Mechanism (Gonzalez et al. 2026): In your CA1 layer, train/gate distinct projection weights or subpopulations for CA3->CA1 (input/encoding subspace) vs. CA1->cortex (output/consolidation subspace), opening the cortical plasticity gate selectively during large SWRs (top 10%-20% amplitude) and ripple clusters. This lets CA3 keep changing rapidly across 10 days while cortex steadily builds a clean, low-interference place-event schema that can feed back disambiguating context to CA3 during recall.

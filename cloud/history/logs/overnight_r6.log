@@ -1,0 +1,10 @@
+23:33 waiting for the r6 chain
+00:50 chain done; checker: VERDICT: FAIL: first failing check [phase1] day60_a look B: noticed True react none felt 0.3373 fear 1.312 dist 12.0; differs: ['felt_threat', 'fear', 'felt_threat!=spec 0.3783', 'fear!=spec 1.27'] @ arm day60_a call 53 gm 1935.0 path /senses field felt_threat,fear,felt_threat!=spec 0.3783,fear!=spec 1.27
+00:50 gate 16 not PASS: pair held for review
+00:50:56 bringing results, audits and run copies home
+00:53:06 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+00:53:06 refreshing the snapshot
+snapshot 449691942 (1 older removed)
+deleted neura-1
+00:53:48 deleted; billing stopped (snapshot kept for the next 'up')
+00:53 overnight done

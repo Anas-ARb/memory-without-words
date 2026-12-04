@@ -1,0 +1,31 @@
+01:52:33 [chain27f] i27 done (rc 126 end 1794264340 start 1794234149); starting the 27b follow-up on neura-1
+01:52:34 [i27f] begin: expected 130 min, hard limit 260 min (until 06:12)
+preflight: smoke 1 passed in 86 s (10.8 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.7 --w-ca3i-ca3 4.5 --cf g66d50 --world 1001 --seed 115 --dg-gate hard:p5:g6
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of 2bc58a9ac1ae3cd057955c5b76fb513857cc1aab
+01:54:09 [i27f] preflight smoke passed from a clean export of 2bc58a9ac1ae3cd057955c5b76fb513857cc1aab
+created neura-1 138.201.189.55
+01:55:03 watchdog installed: active; token present
+01:55:05 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+01:57:09 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+01:57:10 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+01:57:13 [i27f] server up; deadline written on the server
+16
+2bc58a9ac1ae3cd057955c5b76fb513857cc1aab
+1
+01:59:01 [i27f] i27f running (commit 2bc58a9ac1ae3cd057955c5b76fb513857cc1aab)
+01:59:01 [i27f] progress-aware limit on: units 1 per job, stall floor 10 min, money cap 09:51 (2.0 EUR)
+FAILED: wave 64 jobs started, 64 failed; lowest available 30088 MB
+02:11:00 [i27f] pulled i27f home into /d/PP/cell-place-memory-a0/results/i27f_cloud/results (try 1)
+02:11:00 [i27f] i27f done
+02:11:00 [i27f] exit code 0 after 18 min: bringing results home and the server down
+02:11:00 [i27f] results already home; duplicate copies skipped
+02:11:03 bringing results, audits and run copies home
+02:11:17 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+02:11:17 refreshing the snapshot
+snapshot 454285560 (1 older removed)
+deleted neura-1
+02:12:36 deleted; billing stopped (snapshot kept for the next 'up')
+02:12:36 [i27f] server gone; billing stopped
+02:12:36 [i27f] job time 0.30 h, about 0.07 EUR at 0.2452 EUR/h

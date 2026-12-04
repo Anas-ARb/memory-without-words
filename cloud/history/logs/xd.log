@@ -1,0 +1,35 @@
+08:46:39 [xd] begin: expected 75 min, hard limit 150 min (until 11:16)
+preflight: smoke 1 passed in 131 s (12.9 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --world 1001 --days 5 --xd
+preflight: smoke 2 passed in 111 s (13.4 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --world 1001 --days 5 --xd
+preflight: all 2 smoke(s) passed from a clean export of c9acccc9c76f61dbd8d1e462a070390d49929f78
+08:50:44 [xd] preflight smokes passed from a clean export of c9acccc9c76f61dbd8d1e462a070390d49929f78
+created neura-1 138.201.189.55
+08:51:23 watchdog installed: active; token present
+08:51:25 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+08:53:18 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+08:53:18 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+08:53:22 [xd] server up; deadline written on the server
+c9acccc9c76f61dbd8d1e462a070390d49929f78
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+08:55:07 [xd] XD test running (commit c9acccc9c76f61dbd8d1e462a070390d49929f78)
+08:55:07 [xd] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 16:46 (2.0 EUR)
+09:04:56 [xd] projection after first units: finish about 09:39, about 0.26 EUR (cap 16:46; slowest unit 7.0 min)
+DONE: XD test finished
+09:43:37 [xd] XD test home in /d/PP/cell-place-memory-a0/results/xd_cloud
+09:43:37 [xd] XD test done
+09:43:37 [xd] exit code 0 after 56 min: bringing results home and the server down
+09:44:04 [xd] XD test home in /d/PP/cell-place-memory-a0/results/xd_cloud
+09:44:35 [xd] full results tree home in /d/PP/cell-place-memory-a0/results/xd_cloud/full
+09:44:37 bringing results, audits and run copies home
+09:44:58 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+09:44:59 refreshing the snapshot
+snapshot 451922933 (1 older removed)
+deleted neura-1
+09:46:02 deleted; billing stopped (snapshot kept for the next 'up')
+09:46:03 [xd] server gone; billing stopped
+09:46:03 [xd] job time 0.93 h, about 0.23 EUR at 0.2452 EUR/h

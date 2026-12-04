@@ -1,0 +1,11 @@
+Memory Without Words
+Copyright (c) 2026 Anas M Albearoti
+Licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (see LICENSE),
+except where noted below.
+
+Third-party code
+- vendor/ca3net/: ported from https://github.com/KaliLab/ca3net (Ecker et al. 2022, eLife 11:e71850), commit
+  dc0cf27b863f6b00e93be6a4f932e334dd508e29, under the MIT licence. The licence text is in vendor/ca3net/LICENSE and
+  applies to those files and to the parts of other files that are marked as taken from ca3net.
+
+Third-party papers cited in facts/facts.csv are not included; the table gives their references.

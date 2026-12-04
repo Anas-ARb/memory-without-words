@@ -1,0 +1,5 @@
+12:24:28 [nr] begin: expected 85 min, hard limit 170 min (until 15:14)
+12:24:28 [nr] stage-a0 has uncommitted changes: refusing
+12:24:29 [nr] exit code 3 after 0 min: bringing results home and the server down
+12:24:30 [nr] server gone; billing stopped
+12:24:30 [nr] job time 0.00 h, about 0.00 EUR at 0.2452 EUR/h

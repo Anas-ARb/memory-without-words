@@ -1,0 +1,166 @@
+Note on scope and formatting: Per your rules, this response uses web search snippets only (no files were created or edited, and no pages were directly opened, so every source is marked SNIPPET). Where search snippets did not report an exact figure or table number, that is stated explicitly rather than guessed. Studies are ordered newest first (2026 to 2025), followed by one essential older computational classic marked OLD.
+
+1. 2025-2026 STUDIES ON HIPPOCAMPAL MEMORY UPDATING, NEUROMODULATION, ENGRAM ALLOCATION, AND ATTRACTOR MODELS
+
+[1]
+Title: An acetylcholine-inhibited sleep-active hippocampal interneuron orchestrates memory consolidation
+First author: Yili Feng
+Year: 2026 (published online October 19, 2026)
+Venue: Neuron
+DOI: 10.1016/j.neuron.2026.09.031
+Access: SNIPPET
+Findings and numbers: Identifies a sparse population of GABAergic interneurons expressing M2 muscarinic receptors (Chrm2+) that are inhibited by acetylcholine during wakefulness and become active during NREM sleep and quiet wakefulness. These interneurons impose widespread network inhibition at an infra-slow rhythm of ~0.015 Hz and bidirectionally modulate hippocampal sharp-wave ripple occurrence (figure/table number not shown in search snippet). Suppressing Chrm2+ interneurons specifically in dorsal CA3 impairs spatial memory, whereas suppressing them in ventral hippocampus impairs social memory (exact behavioral scores and figure/table numbers not shown in search snippet).
+Relevance: Shows an acetylcholine-gated inhibitory brake directly inside CA3 that paces offline ripple reactivation rather than letting CA3 fire in unchecked bursts.
+
+[2]
+Title: Hippocampal CA3 forms a two-layer network of molecularly distinct cell types in mice and humans
+First author: Rebecca J. Morse-Mora
+Year: 2026 (posted July 2026)
+Venue: bioRxiv
+DOI: 10.64898/2026.07.04.736487
+Access: SNIPPET
+Findings and numbers: Challenges the uniform-CA3 assumption by showing CA3 pyramidal cells split into two molecularly distinct layers defined by transcription factor St18: superficial St18- cells form the canonical broad recurrent network projecting to CA1, while deep St18+ cells form a CA3-restricted module. Reported local functional connection probabilities (mean +/- SD; associated with Figure 2 / connectivity plots in snippet): superficial-to-superficial (S->S) 3.64 +/- 0.47%, superficial-to-deep (S->D) 3.03 +/- 0.72%, deep-to-deep (D->D) 2.25 +/- 0.74%, and deep-to-superficial (D->S) 0.18 +/- 0.18%.
+Relevance: Asymmetric intra-CA3 layering (near-zero D->S feedback) suggests a structural separation between broad pattern-completion output to CA1 and a locally recurrent CA3 subnetwork.
+
+[3]
+Title: Adaptive processing of predictions and prediction errors in hippocampal subregions
+First author: Oded Bein
+Year: 2026 (July 2026)
+Venue: Philosophical Transactions of the Royal Society B: Biological Sciences
+DOI: 10.1098/rstb.2025.0239
+Access: SNIPPET
+Findings and numbers: Review synthesizing CA3, DG, and CA1 roles in prediction error and memory updating. CA3-DG predictions emerge early during learning and are relatively independent of current behavioral goals (DG providing fine-grained pattern separation and CA3 coarser predictions). CA1 represents well-learned predictions modulated by goals and top-down inputs (e.g., mPFC) and computes mismatch between CA3 predictions and direct entorhinal sensory input. Mnemonic prediction errors destabilize prior memories and route updating either toward integration into existing traces or separation into new traces depending on prediction strength and goal state. (Review; no single primary-data numerical table reported in search snippet.)
+Relevance: Clarifies why CA3 alone tends to pattern-complete the old place memory; CA1 comparator mismatch signals are what shift the circuit from CA3->CA1 retrieval toward EC->CA1 encoding.
+
+[4]
+Title: Old mice fail to integrate a memory update into an existing hippocampal engram
+First author: Chad A. Brunswick
+Year: 2026 (posted June 2026)
+Venue: bioRxiv
+DOI: 10.64898/2026.06.22.733721
+Access: SNIPPET
+Findings and numbers: Uses the Objects in Updated Locations (OUL) task and dorsal CA1 (dCA1) TetTag engram labeling in young vs. old mice. Both young and old mice retrieve the initial memory during the update session (Figure 1 / Extended Data: A3-A1 discrimination index one-sample t-test vs. 0: young t(7) = 4.37, p = 0.0033; old t(8) = 2.63, p = 0.030; between-group unpaired t(15) = 0.72). Young mice successfully update the memory by co-allocating the update into overlapping dCA1 engram cells that were active during initial training. Old mice recruit normal numbers of cells during training and during the update separately, but fail to re-engage enough original engram cells (failed co-allocation). Artificially reactivating/exciting the original engram during the update session via TetTag-hM3Dq DREADD (Figure 3 / Extended Data; tested with CNO up to 5 mg/kg) rescues memory updating in old mice. (Exact percent overlap numbers in Figures 2-5 were not shown in search snippet.)
+Relevance: Directly demonstrates that adding new content to a known place fails unless the new content is co-allocated into cells overlapping the reactivated original engram, and that boosting excitability of the original core during the update restores retrievability of the added content.
+
+[5]
+Title: CA3 Transiently Modulates Spatial Representation in CA1 (bioRxiv preprint title: Schaffer commissural inputs regulate the stability of CA1 spatial representation)
+First author: Cynthia Rais
+Year: 2026 (published online June 13, 2026; print August 2026; bioRxiv posted January 2025)
+Venue: Progress in Neurobiology, Vol. 263, 102935 (bioRxiv 2025)
+DOI: 10.1016/j.pneurobio.2026.102935 (preprint DOI: 10.1101/2025.01.24.634689)
+Access: SNIPPET
+Findings and numbers: Longitudinal two-photon imaging of CA1 place cells paired with optogenetic activation of presynaptic CA3 neurons. Direct CA3 drive transiently shifts existing CA1 place fields and recruits new CA1 place cells, but these shifts are largely transient and reset by the next day (exact shift percentages and figure/table numbers not shown in search snippet).
+Relevance: Shows that CA3-to-CA1 perturbations alone produce transient reorganization; persistent updating requires additional plasticity/neuromodulatory stabilization.
+
+[6]
+Title: Learning Hippo: Multi-attractor Dynamics and Stability Effects in a Biologically Detailed CA3 Extension of Hopfield Networks
+First author: Daniele Corradetti
+Year: 2026 (April 2026)
+Venue: arXiv
+URL: https://arxiv.org/abs/2604.20679 (arXiv:2604.20679)
+Access: SNIPPET
+Findings and numbers: Biologically detailed CA3 attractor extension of Hopfield networks with 10 neuronal populations (2 asymmetric pyramidal subtypes, 8 GABAergic interneuron classes), 47 active compartments, evaluated at N = 256 neurons. Uses multi-rule plasticity (recurrent Hebbian, BCM anti-saturation, mossy-fiber short-term plasticity, endocannabinoid iLTD, burst-gated Hebbian) plus a bimodal acetylcholine (ACh) scheduler: ACh = 1 sets positive Hebbian LTP (encoding), and ACh = 0 reverses plasticity to anti-Hebbian decorrelation (consolidation). Benchmarks (figure/table numbers not shown in search snippet): with K = 5 patterns, seeds converge to positive attractors with margin +0.10 to +0.22 (Cohen's d = 0.71, one-sided p = 0.08); in paired (A, B) associative recall (K >= 5), cueing partial A retrieves target B with Pearson margin Delta = +0.163 at K = 5 (whereas a minimal Hopfield baseline merely echoes A); cross-seed variance ratios stay between 1.0 and 3.0 under clean upstream input.
+Relevance: Directly addresses why a standard CA3 attractor only echoes the familiar place cue (A) instead of retrieving added paired content (B): asymmetric pyramidal/interneuron structure, BCM anti-saturation, iLTD, burst-gated plasticity, and ACh-switched encoding vs. anti-Hebbian decorrelation enabled target-selective retrieval of B from A and limited drift/interference.
+
+[7]
+Title: Efficient memory sampling by hippocampal attractor dynamics with intrinsic oscillation
+First author: Tatsuya Haga
+Year: 2026 (posted March 10, 2026)
+Venue: bioRxiv
+DOI: 10.64898/2026.03.05.709774
+Access: SNIPPET
+Findings and numbers: Computational CA3-CA1 attractor model ("momentum Hopfield network") that replaces static fixed-point settling with energy-conserving oscillatory dynamics (potential + kinetic energy = constant, integrated via leap-frog steps; states sampled via argmax every 5 time steps for TD updates; figure/table numbers not shown in search snippet). Kinetic energy built up while falling into one attractor lets the network escape that basin and hop to adjacent or biased attractors, implementing MCMC / prioritized experience replay. Adjustable bias/norm parameters (interpreted as reward or dopaminergic modulation) warp the energy landscape so selected memories are replayed more frequently.
+Relevance: Explains how intrinsic oscillation / momentum (biophysically realized by spike-frequency adaptation or slow inhibition) prevents an attractor network from getting locked in a single fixed point or exploding during rest replay, and how reward/novelty bias increases recall probability of newly updated content.
+
+[8]
+Title: Predictive coding of reward in the hippocampus
+First author: Mohammad Hassan Yaghoubi
+Year: 2026 (published online January 14, 2026)
+Venue: Nature
+DOI: 10.1038/s41586-025-09958-0
+Access: SNIPPET
+Findings and numbers: Longitudinal calcium imaging in dorsal CA1 across 7 to 8 mice and 181 to 188 imaging sessions during multi-week reward learning (exact figure/table numbers not shown in search snippet). As mice learn predictable rewards, both population encoding of reward and the proportion of reward-tuned cells decrease, while cells tuned to choice and reward-approach increase; individual reward cells shift ("backpropagate") their firing earlier toward predictive cues, consistent with temporal-difference (TD) prediction-error updating.
+Relevance: Demonstrates progressive predictive reorganization of hippocampal assemblies across days when outcomes are repeatedly experienced, driven by prediction-error dynamics rather than static place-only coding.
+
+[9]
+Title: Memory traces bias new learning for hippocampal generalization
+First author: Fish Kunxun Qian
+Year: 2025 (first posted November 25, 2025; updated November 10, 2026)
+Venue: bioRxiv
+DOI: 10.1101/2025.11.24.690297
+Access: SNIPPET
+Findings and numbers: Investigates how prior CA1 memory traces bias new learning in novel environments via behavioral timescale synaptic plasticity (BTSP). Weak residual activity traces from past memories align network activity with previously learned low-dimensional subspaces and guide BTSP to form new place fields that incorporate prior structure. (Exact numerical percentages and figure/table numbers not shown in search snippet.)
+Relevance: Provides a concrete plasticity mechanism (BTSP guided by residual trace activity) for binding new content onto an existing spatial scaffold without erasing the scaffold.
+
+[10]
+Title: How prediction error drives memory updating: role of locus coeruleus-hippocampal interactions
+First author: Isabelle Groves
+Year: 2025 (online October/November 2025)
+Venue: Trends in Neurosciences
+DOI: 10.1016/j.tins.2025.09.003
+Access: SNIPPET
+Findings and numbers: Review proposing a graded prediction-error (PE) switch mediated by hippocampus-locus coeruleus (LC) interactions. The hippocampus detects mismatch and scales PE magnitude; LC noradrenaline (and co-released dopamine) gates plasticity. Small PEs drive editing/updating of existing memories (reconsolidation), whereas large PEs trigger formation of a separate new episodic memory trace. (Review; no primary-data numerical table reported in search snippet.)
+Relevance: Gives a concrete rule for gating updates vs. new cores: moderate mismatch should trigger in-place labilization and co-allocation, while large mismatch should allocate a fresh core.
+
+[11]
+Title: Acetylcholine in the hippocampus: problems and achievements
+First author: Yulia V. Dobryakova
+Year: 2025 (April 30, 2025)
+Venue: Frontiers in Neural Circuits
+DOI: 10.3389/fncir.2025.1491820
+Access: SNIPPET
+Findings and numbers: Review of medial septal acetylcholine (ACh) dynamics in hippocampus, contrasting local vs. global release profiles and how high ACh biases the circuit toward external sensory encoding (suppressing CA3 recurrent retrieval interference) while low ACh permits recurrent retrieval and offline consolidation. (Review; exact numerical tables not shown in search snippet.)
+Relevance: Reinforces ACh as the key gain-control variable suppressing CA3->CA3 recurrent completion during novelty so new EC/DG content can actually enter CA3.
+
+[12]
+Title: Reconstructing a new hippocampal engram for systems reconsolidation and remote memory updating
+First author: Bo Lei
+Year: 2025 (February 5, 2025; Epub December 16, 2024)
+Venue: Neuron, 113(3):471-485.e6
+DOI: 10.1016/j.neuron.2024.11.010
+Access: SNIPPET
+Findings and numbers: Using a triple-event neuronal labeling tool and two-photon imaging in mice, shows that updating a remote consolidated memory recruits a de novo (new) hippocampal engram ensemble that has little to no above-chance overlap with the original hippocampal engram (exact overlap percentages and figure/table numbers not shown in search snippet). Adult hippocampal neurogenesis mediates silencing/suppression of the original hippocampal engram so the new ensemble can incorporate updated context while coordinating with mPFC and amygdala.
+Relevance: Contrasts recent vs. remote updating: recent updates (Brunswick 2026) co-allocate into overlapping cells of the existing engram, whereas remote updates can suppress the old hippocampal trace and build a linked new hippocampal ensemble.
+
+[13]
+Title: Oppositional and competitive instigation of hippocampal synaptic plasticity by the VTA and locus coeruleus
+First author: H. Hagena
+Year: 2025 (January 2025)
+Venue: Proceedings of the National Academy of Sciences (PNAS), 122(1), e2402356122
+DOI: 10.1073/pnas.2402356122
+Access: SNIPPET
+Findings and numbers: In freely behaving rats at Schaffer collateral-CA1 synapses (figure/table numbers not shown in search snippet): optogenetic activation of TH+ VTA neurons at 25 Hz paired with afferent test pulses induces persistent LTP lasting > 24 h (D1/D5 dopamine receptor-dependent), whereas 5 Hz VTA activation fails to induce LTP. Conversely, optogenetic activation of TH+ locus coeruleus (LC) neurons at 5 Hz induces persistent LTD lasting > 24 h (requiring both D1/D5R and beta-adrenergic receptors), whereas 1 Hz and 25 Hz LC stimulation do not induce this LTD.
+Relevance: Gives explicit neuromodulatory frequency and sign-of-plasticity rules: VTA dopamine drives persistent LTP (> 24 h) to bind new rewarded/salient content, while LC 5 Hz drives persistent LTD (> 24 h) to weaken outdated associations during updating.
+
+[14] [OLD - essential computational classic on attractor reconsolidation and updating]
+Title: A mismatch-based model for memory reconsolidation and extinction in attractor networks
+First author: Remus Osan
+Year: 2011 (OLD)
+Venue: PLoS ONE, 6(8): e23113
+DOI: 10.1371/journal.pone.0023113
+Access: SNIPPET
+Findings and numbers: Hopfield-style attractor model (N = 100 units, 10x10; tau = 1; baseline input s0 = 1; external input I_i in [-5, 5]; figure/table numbers not shown in search snippet) separating Hebbian strengthening (protein-synthesis factor S = 0.8 for training, S = 0.25 for brief reactivation) from mismatch-driven synaptic degradation/labilization (D = 0.95 standard, D = 0 when blocked). Shows that updating an attractor requires a mismatch term that actively weakens conflicting old weights (D > 0) while Hebbian plasticity (S > 0) strengthens the new pattern; without mismatch-driven labilization, cueing a known context simply snaps back to the old attractor and never makes the new content retrievable.
+
+---
+
+WHAT A SPIKING CA3 MODEL COULD TAKE FROM THIS
+
+1. Why added new content at a known place is rarely recalled (and how to fix it):
+   - Mechanism (ACh + mismatch gating): When the model revisits a known place with new content, strong CA3->CA3 recurrent weights immediately pattern-complete the old ~3% core (~240 cells) and suppress the new EC/DG input. Implement a CA1 comparator mismatch signal (difference between CA3->CA1 prediction and direct EC->CA1 sensory input; Bein 2026) that triggers two switches when mismatch is moderate (Groves 2025):
+     (a) High-ACh encoding gate (Dobryakova 2025; Corradetti 2026): transiently scale down CA3->CA3 recurrent synaptic gain (e.g., to 0.3-0.5x during the novelty window) while keeping EC/DG->CA3 feed-forward gain high, so the new content actually drives CA3 spikes alongside the place cue.
+     (b) Mismatch-driven labilization + co-allocation (Osan 2011 OLD; Brunswick 2026; Hagena 2025): pair LC-like LTD (weakening outdated recurrent/Schaffer weights on mismatched synapses, analogous to Osan's D term and Hagena's 5 Hz LC LTD) with VTA/dopamine-like LTP (Hagena's 25 Hz VTA D1/D5 LTP) and temporary intrinsic-excitability boost (or BTSP-like second-scale eligibility trace; Qian 2025) on a subset of the reactivated original place core. That co-allocates the new content into overlapping CA3 cells so the place cue recruits both the place core and the added content.
+   - Measurable target: In paired (place A, new content B) tests, cueing place A should recruit B significantly above baseline/echoing-only-A (analogous to Corradetti 2026's positive target-selective margin Delta = +0.163 over a standard Hopfield baseline), while preserving > 0.45 recall of the place core.
+
+2. Stopping precision decay over 10 lived days (from 0.88-0.93 down to 0.74-0.89):
+   - Mechanism (anti-saturation + offline anti-Hebbian decorrelation + inhibitory plasticity): Over 10 simulated days, purely Hebbian CA3 LTP inflates recurrent weights and cross-talk between overlapping cores. Adopt three mechanisms from Corradetti (2026): (a) BCM-style sliding threshold / anti-saturation on CA3->CA3 synapses, (b) inhibitory plasticity (e.g., iLTD/iSTDP on CA3 interneurons) to keep assembly competition sharp, and (c) low-ACh consolidation cycles with mild anti-Hebbian decorrelation (or heterosynaptic weight normalization) to prune spurious cross-core weights.
+   - Measurable target: Hold place-cue precision >= 0.85 across 10 simulated days without dropping core recall below 0.45-0.60, keeping active sparsity near 2-5% of the ~8,000 CA3 cells (160-400 cells).
+
+3. Fixing all-or-none runaway bursts during rest replay:
+   - Mechanism (oscillatory/adaptation escape + Chrm2-like slow inhibitory brake): In a spiking CA3 network of ~8,000 cells with ~3% cores, lowering ACh to allow replay removes recurrent suppression and triggers epileptic-like runaway bursts if inhibition is too slow or pyramids lack adaptation. Add:
+     (a) Fast perisomatic feedback inhibition (PV-like interneurons) scaled to keep active fraction capped near 2-5% (matching biological sparsity constraints).
+     (b) Pyramidal spike-frequency adaptation (or slow negative feedback / momentum-like oscillatory dynamics; Haga 2026) so an activated core self-terminates after ~50-150 ms and hands off to the next biased attractor instead of locking or exploding.
+     (c) An acetylcholine-inhibited, sleep-active slow inhibitory population (Chrm2+-like interneuron pool in CA3; Feng 2026) active during low-ACh rest with infra-slow modulation (~0.015 Hz) to gate discrete ripple-like replay packets rather than continuous runaway bursting.
+   - Measurable target: During simulated rest (low ACh), CA3 emits discrete, self-terminating reactivation events (~50-200 ms) recruiting ~3% of CA3 pyramidal cells per event (never > 10-15% global synchrony), with newly updated or reward-biased cores replayed at higher frequency than un-updated controls (Haga 2026).
+
+4. Optional structural upgrade for CA3 itself:
+   - Mechanism (two-layer CA3 asymmetry): If a single uniform CA3 layer still struggles to balance rigid pattern completion with flexible updating, split CA3 pyramidal cells into superficial (S, projecting to CA1) and deep (D, CA3-local) subpopulations using the empirical connection ratios from Morse-Mora (2026): S->S ~3.64%, S->D ~3.03%, D->D ~2.25%, D->S ~0.18%. Use D as a locally recurrent context/update buffer that does not destabilize S->S place attractors.

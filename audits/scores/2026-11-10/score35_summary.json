@@ -1,0 +1,54 @@
+{
+ "L1 all": {
+  "n": 18,
+  "r_own": 0.518,
+  "r_own_se": 0.022,
+  "r_other": 0.011,
+  "own_gt_other": "18 of 18",
+  "r_lesion": 0.082,
+  "lesion_ratio": 0.16,
+  "r_mis": 0.024,
+  "gain_own_spk": 20.6,
+  "gain_mis_spk": 19.1,
+  "ca3_rec_a1": 0.581
+ },
+ "L1 w1001": {
+  "n": 10,
+  "r_own": 0.51,
+  "r_own_se": 0.036,
+  "r_other": 0.02,
+  "own_gt_other": "10 of 10",
+  "r_lesion": 0.094,
+  "lesion_ratio": 0.18,
+  "r_mis": 0.023,
+  "gain_own_spk": 19.2,
+  "gain_mis_spk": 21.8,
+  "ca3_rec_a1": 0.607
+ },
+ "L1 w1170": {
+  "n": 8,
+  "r_own": 0.529,
+  "r_own_se": 0.022,
+  "r_other": -0.001,
+  "own_gt_other": "8 of 8",
+  "r_lesion": 0.067,
+  "lesion_ratio": 0.13,
+  "r_mis": 0.026,
+  "gain_own_spk": 22.2,
+  "gain_mis_spk": 15.6,
+  "ca3_rec_a1": 0.548
+ },
+ "g1": {
+  "n": 4,
+  "r_own": 0.568,
+  "r_own_se": 0.029,
+  "r_other": 0.055,
+  "own_gt_other": "4 of 4",
+  "r_lesion": 0.072,
+  "lesion_ratio": 0.13,
+  "r_mis": 0.01,
+  "gain_own_spk": 11.8,
+  "gain_mis_spk": 3.5,
+  "ca3_rec_a1": 0.164
+ }
+}

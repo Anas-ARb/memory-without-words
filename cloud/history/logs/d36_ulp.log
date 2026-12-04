@@ -1,0 +1,22 @@
+22:36:36 [d36_ulp] begin: expected 15 min, hard limit 30 min (until 23:06)
+created neura-1 2.31.140.178
+22:37:22 watchdog installed: active; token MISSING
+22:37:24 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+22:39:23 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+22:39:24 neura-1 ready at 2.31.140.178 (about 0.25 EUR an hour until 'down')
+22:39:27 [d36_ulp] server up; deadline written on the server
+22:40:40 [d36_ulp] D36 ULP check running (commit 9f2f9f94498b0dc73182312f1ee932d41e39f9cd)
+22:43:22 [d36_ulp] ULP check home in /d/PP/cell-place-memory-a0/results/d36_ulp_cloud
+22:43:22 [d36_ulp] D36 ULP check done
+22:43:23 [d36_ulp] exit code 0 after 6 min: bringing results home and the server down
+22:43:26 [d36_ulp] ULP check home in /d/PP/cell-place-memory-a0/results/d36_ulp_cloud
+22:50:20 [d36_ulp] full results tree home in /d/PP/cell-place-memory-a0/results/d36_ulp_cloud/full
+22:50:23 bringing results, audits and run copies home
+22:51:14 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+22:51:14 refreshing the snapshot
+snapshot 450918285 (1 older removed)
+deleted neura-1
+22:53:22 deleted; billing stopped (snapshot kept for the next 'up')
+22:53:22 [d36_ulp] server gone; billing stopped
+22:53:22 [d36_ulp] job time 0.10 h, about 0.02 EUR at 0.2452 EUR/h

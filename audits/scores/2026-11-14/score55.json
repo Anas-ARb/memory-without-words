@@ -1,0 +1,66 @@
+{
+ "measures": {
+  "L1_old": {
+   "ca3_d5": 0.3271376883404716,
+   "dg_d5": 0.22661190135379533,
+   "ca3_bin_d5": 0.03397121710526316,
+   "recruited": 0.504,
+   "strict": 0.96,
+   "false_strict": 8.25
+  },
+  "se_old": {
+   "ca3_d5": 0.3296486766320636,
+   "dg_d5": 0.2270990841966297,
+   "ca3_bin_d5": 0.036110197368421054,
+   "recruited": 0.573,
+   "strict": 0.941,
+   "false_strict": 13.25
+  },
+  "L1_ddc": {
+   "ca3_d5": 0.3207627810429245,
+   "dg_d5": 0.22794566421860413,
+   "ca3_bin_d5": 0.03697286184210526,
+   "recruited": 0.418,
+   "strict": 0.964,
+   "false_strict": 7.25
+  }
+ },
+ "G2": {
+  "L1_old": {
+   "vs_IL_old": {
+    "bite": 0.993,
+    "danger": 1.039
+   }
+  },
+  "se_old": {
+   "vs_IL_old": {
+    "bite": 1.104,
+    "danger": 1.476
+   }
+  },
+  "L1_ddc": {
+   "vs_IL_old": {
+    "bite": 0.868,
+    "danger": 0.87
+   },
+   "vs_IL_ddc": {
+    "bite": 0.821,
+    "danger": 0.809
+   }
+  }
+ },
+ "ca3_d5_over_L1_old": {
+  "L1_ddc": 0.9805130759164858
+ },
+ "lines_L1_ddc": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "G": true
+ },
+ "pass": true,
+ "beside": {
+  "se_ddc_R": null
+ },
+ "pred3_recruited_ge_0.554": false
+}

@@ -1,0 +1,29 @@
+{
+ "label": "D16 build check, not a result. Stage A0. Mechanism only, synthetic data. Not a Stage A result.",
+ "version": "77c57dc7bba94aa11032ce93e242b79f78d255634d0ff1f7b25e5e797ccba8f9",
+ "params_sha256": "d7ba0dec5b8e7b38a7c7b8dd1c55ac8d021db542160161f626a402ec9c2795bc",
+ "a": {
+  "pass": true,
+  "hashes_route_off": [
+   "aeaf84471a2625c7507f23dfd4fcf88b9e6ec580a2381c1d8d824ed7be0c6848",
+   "8b6770d7b3cefe5c72cf0ed16e0cd4c130acd33605d6250dab90216081f67751",
+   "08056ba14b52b80cab120107d40de91211802863b955b9a2379653993290882c",
+   "4b23f04c61ca93234d77f3f66cda0615c8a178cec841264f807f8b21b3e549c3"
+  ],
+  "hashes_d13": [
+   "aeaf84471a2625c7507f23dfd4fcf88b9e6ec580a2381c1d8d824ed7be0c6848",
+   "8b6770d7b3cefe5c72cf0ed16e0cd4c130acd33605d6250dab90216081f67751",
+   "08056ba14b52b80cab120107d40de91211802863b955b9a2379653993290882c",
+   "4b23f04c61ca93234d77f3f66cda0615c8a178cec841264f807f8b21b3e549c3"
+  ],
+  "synapse_arrays_equal": true,
+  "n_cells": [
+   4494,
+   4494
+  ],
+  "rates_and_g1_equal_d13b_resmoke_file": true,
+  "wall_s": 389.0,
+  "sim_s": 846.7377570519758
+ },
+ "wall_s": 389.1
+}

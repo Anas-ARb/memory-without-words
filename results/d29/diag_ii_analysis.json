@@ -1,0 +1,49 @@
+{
+ "day": 3,
+ "groups": {
+  "ensemble": {
+   "n": 1013,
+   "Y_per_syn": 3.4575115371320586,
+   "Al_per_syn": -2.52290939257678,
+   "X_per_syn": 0.6198691733857142,
+   "net_intended_per_syn": 1.554471317940993,
+   "realised_per_syn": 1.6037697085026277,
+   "coincidence_share": 0.6182792790327147,
+   "rate_over_r0": 1.292417517215337,
+   "frac_cells_net_positive_while_below_r0": 0.18657453109575517
+  },
+  "non_ens_low_r0": {
+   "n": 2393,
+   "Y_per_syn": 0.8559306690407901,
+   "Al_per_syn": -0.13668515408066886,
+   "X_per_syn": 0.10109198570556946,
+   "net_intended_per_syn": 0.8203375006656907,
+   "realised_per_syn": 0.8203375006656521,
+   "coincidence_share": 0.8749670801238082,
+   "rate_over_r0": 0.877333323754052,
+   "frac_cells_net_positive_while_below_r0": 0.7028834099456749
+  },
+  "non_ens_mid_r0": {
+   "n": 2269,
+   "Y_per_syn": 1.282618292381911,
+   "Al_per_syn": -0.46335006374135046,
+   "X_per_syn": 0.13072920662347462,
+   "net_intended_per_syn": 0.9499974352640354,
+   "realised_per_syn": 0.9499974352640067,
+   "coincidence_share": 0.7523781646356499,
+   "rate_over_r0": 0.7102011137040329,
+   "frac_cells_net_positive_while_below_r0": 0.8285588364918466
+  },
+  "non_ens_high_r0": {
+   "n": 2325,
+   "Y_per_syn": 2.4785471821003764,
+   "Al_per_syn": -1.485860319931338,
+   "X_per_syn": 0.238291027402601,
+   "net_intended_per_syn": 1.2309778895716397,
+   "realised_per_syn": 1.2315504799167603,
+   "coincidence_share": 0.6464001193800165,
+   "rate_over_r0": 0.8213408546683669,
+   "frac_cells_net_positive_while_below_r0": 0.7552688172043011
+  }
+ }
+}

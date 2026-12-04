@@ -1,0 +1,6 @@
+{
+ "from": "S10c gain measure, Q6 base, seeds [101, 102, 104, 105], R 8, steps {'s': 0.1, 'i4cm': 0.05}; not a package value until declared",
+ "pkg_g_ref_s": 12.851896574893313,
+ "pkg_v2_G_I_pop": 2.2884658713673036,
+ "pkg_v2_kappa_pop": 0.43697396256231863
+}

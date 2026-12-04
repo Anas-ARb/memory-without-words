@@ -1,0 +1,37 @@
+"""D36 (DEVIATIONS.md D36): set 2 as many weak, low-rate LEC-like inputs from a separate event-input population ELI(G);
+the event cells become the reader RD(G) only. D36Circuit subclasses PkgCircuit (the D31 to D35 package, its switches
+off unless named) and edits no frozen file.
+
+- Switch off (params "d36_set2" absent or false): D36Circuit is its base exactly (no cell, no synapse, no draw added;
+  the kernel's tagged lines are skipped by ext_on false).
+- Switch on, after the base has built everything with its own generators:
+  - ELI: 9 x n_eli Poisson sources appended after every existing cell; they are skipped in the membrane loop (no draw
+    from the kernel's stream) and their spikes come from their own generator default_rng([seed, 36, window index]),
+    per window, only while their group's events are on (rate d36_r_on; off rate 0);
+  - set 2 from ELI(G) to ens(G), p_eli_ca3 per pair, jump w_eli_ca3, drawn from default_rng([seed, 36]), plastic set 2
+    with every carried set-2 rule; appended after every existing synapse (pre indices are the largest, so the order by
+    pre is kept and no existing synapse index moves);
+  - the reader's old set-2 synapses (event cells to ens(G)) are kept in place, disabled, with w, w0, wcap, wstep (and
+    the package's scaling copies) at exactly 0, so no rule can move them (D36 build check B7);
+  - the reader gets no event kicks (ev_on_hz) and keeps its off kicks or the R1 background;
+  - D36a: the BTSP trigger is a per-cell stochastic schedule drawn by the runner (a0/d36.py), passed to the kernel as
+    plat_step (the window-local onset step, -1 for none); thr is unused when sched_on (build checks B5', B5'k, B6').
+- The kernel _kernel_d36 is generated from cpm.circuit_pkg._kernel_pkg's source by a0/d36_gen.py: lines tagged "# D36"
+  skip ELI cells in the membrane loop unconditionally (D36a addendum 2) and set their spikes from the per-step list (ext_ptr, ext_cell); the line tagged
+  "# D36a" is the trigger (the scheduled step when sched_on, the base threshold otherwise); with them removed and the
+  trigger restored the text is _kernel_pkg's. run() is generated from PkgCircuit.run the same way.
+"""
+from __future__ import annotations
+
+import numpy as np
+from numba import njit
+
+from cpm.circuit import DT
+from cpm.circuit_d18 import D18Circuit, btsp_dw  # noqa: F401
+from cpm.circuit_pkg import PkgCircuit
+from cpm.circuit_route import LAYERS6
+
+ELI_FIELDS = ("n_eli", "p_eli_ca3", "w_eli_ca3", "d36_r_on")
+
+
+@njit(cache=True)

@@ -1,0 +1,31 @@
+15:03:06 [i33b] begin: expected 340 min, hard limit 680 min (until 02:23)
+preflight: smoke 1 passed in 171 s (6.2 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-gate hard:p5:g6 --dg-instruct core:1.7 --w-ca3i-ca3 6.0 --world 1001 --cf g66d50 --seed 119
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of 9edbfa9b30413745cba9456b3a10107740764442
+15:06:10 [i33b] preflight smoke passed from a clean export of 9edbfa9b30413745cba9456b3a10107740764442
+created neura-1 138.201.189.55
+15:07:41 watchdog installed: active; token present
+15:07:43 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+15:09:56 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+15:09:56 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+15:10:00 [i33b] server up; deadline written on the server
+9edbfa9b30413745cba9456b3a10107740764442
+b0b51eee79ed18cba703f01cd1b724aa6b399537
+2
+15:11:58 [i33b] i33b running (commit 9edbfa9b30413745cba9456b3a10107740764442; identity against b0b51eee79ed18cba703f01cd1b724aa6b399537)
+15:11:58 [i33b] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 23:02 (2.0 EUR)
+15:35:56 [i33b] projection after first units: finish about 17:04, about 0.54 EUR (cap 23:02; slowest unit 17.7 min)
+DONE: Item 33b finished (states removed)
+17:48:05 [i33b] pulled i33b home without states (try 1)
+17:48:05 [i33b] i33b done
+17:48:05 [i33b] exit code 0 after 164 min: bringing results home and the server down
+17:48:05 [i33b] results already home; duplicate copies skipped
+17:48:08 bringing results, audits and run copies home
+17:49:53 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+17:49:53 refreshing the snapshot
+snapshot 454546394 (1 older removed)
+deleted neura-1
+17:52:20 deleted; billing stopped (snapshot kept for the next 'up')
+17:52:21 [i33b] server gone; billing stopped
+17:52:21 [i33b] job time 2.73 h, about 0.67 EUR at 0.2452 EUR/h

@@ -1,0 +1,25 @@
+16:44:51 [i74a] begin: expected 15 min, hard limit 30 min (until 17:14)
+created neura-1 2.31.67.85
+16:45:51 watchdog installed: active; token present
+16:45:53 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+16:48:04 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+16:48:05 neura-1 ready at 2.31.67.85 (about 0.25 EUR an hour until 'down')
+16:48:08 [i74a] server up; deadline written on the server
+07745e7e0698b3d7d861cc149ff22917eed5b75f
+818
+16
+16:49:59 [i74a] i74a running (commit 07745e7e0698b3d7d861cc149ff22917eed5b75f)
+OK
+16:50:05 [i74a] pulled i74a home into /d/PP/cell-place-memory-a0/results/i74a_cloud/results (try 1)
+16:50:05 [i74a] i74a done
+16:50:05 [i74a] exit code 0 after 5 min: bringing results home and the server down
+16:50:05 [i74a] results already home; duplicate copies skipped
+16:50:07 bringing results, audits and run copies home
+16:50:18 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+16:50:18 refreshing the snapshot
+snapshot 464687610 (1 older removed)
+deleted neura-1
+16:51:42 deleted; billing stopped (snapshot kept for the next 'up')
+16:51:43 [i74a] server gone; billing stopped
+16:51:43 [i74a] job time 0.08 h, about 0.02 EUR at 0.2452 EUR/h

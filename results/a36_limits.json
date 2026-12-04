@@ -1,0 +1,262 @@
+{
+ "115": {
+  "h_s_per_s": 0.026339992023537845,
+  "event_windows": 24,
+  "window_ms_median": 5823.473160282505,
+  "pw_at_m1_median_window": 0.14220508647452046,
+  "pairs": 19,
+  "ensemble_size": [
+   120
+  ],
+  "eligible_per_pair_median": 18.0,
+  "windows_per_pair": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3
+  ],
+  "ceiling_all_eligible_formed": 321,
+  "expected_plateaus": 56.0690819752837,
+  "observed_plateaus": 50,
+  "by_day": {
+   "1": {
+    "windows": 3,
+    "group_windows": 3,
+    "expected": 7.517972344290466,
+    "observed": 8
+   },
+   "2": {
+    "windows": 4,
+    "group_windows": 4,
+    "expected": 8.402969259088898,
+    "observed": 8
+   },
+   "3": {
+    "windows": 11,
+    "group_windows": 11,
+    "expected": 26.98137866995327,
+    "observed": 26
+   },
+   "4": {
+    "windows": 6,
+    "group_windows": 7,
+    "expected": 13.16676170195106,
+    "observed": 8
+   }
+  },
+  "m_range": [
+   1.0,
+   1.0
+  ]
+ },
+ "116": {
+  "h_s_per_s": 0.026339992023537845,
+  "event_windows": 24,
+  "window_ms_median": 5823.473160282505,
+  "pw_at_m1_median_window": 0.14220508647452046,
+  "pairs": 19,
+  "ensemble_size": [
+   120
+  ],
+  "eligible_per_pair_median": 17.0,
+  "windows_per_pair": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3
+  ],
+  "ceiling_all_eligible_formed": 318,
+  "expected_plateaus": 53.06659975475936,
+  "observed_plateaus": 57,
+  "by_day": {
+   "1": {
+    "windows": 3,
+    "group_windows": 3,
+    "expected": 5.776535186568774,
+    "observed": 8
+   },
+   "2": {
+    "windows": 4,
+    "group_windows": 4,
+    "expected": 8.39267262041563,
+    "observed": 9
+   },
+   "3": {
+    "windows": 11,
+    "group_windows": 11,
+    "expected": 24.531178902991208,
+    "observed": 21
+   },
+   "4": {
+    "windows": 6,
+    "group_windows": 7,
+    "expected": 14.366213044783763,
+    "observed": 19
+   }
+  },
+  "m_range": [
+   1.0,
+   1.0
+  ]
+ },
+ "117": {
+  "h_s_per_s": 0.026339992023537845,
+  "event_windows": 24,
+  "window_ms_median": 5823.473160282505,
+  "pw_at_m1_median_window": 0.14220508647452046,
+  "pairs": 19,
+  "ensemble_size": [
+   120
+  ],
+  "eligible_per_pair_median": 18.0,
+  "windows_per_pair": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3
+  ],
+  "ceiling_all_eligible_formed": 325,
+  "expected_plateaus": 55.35606707622911,
+  "observed_plateaus": 54,
+  "by_day": {
+   "1": {
+    "windows": 3,
+    "group_windows": 3,
+    "expected": 6.1041836886379075,
+    "observed": 4
+   },
+   "2": {
+    "windows": 4,
+    "group_windows": 4,
+    "expected": 8.43794040178572,
+    "observed": 8
+   },
+   "3": {
+    "windows": 11,
+    "group_windows": 11,
+    "expected": 25.863723368596116,
+    "observed": 27
+   },
+   "4": {
+    "windows": 6,
+    "group_windows": 7,
+    "expected": 14.95021961720937,
+    "observed": 15
+   }
+  },
+  "m_range": [
+   1.0,
+   1.0
+  ]
+ },
+ "118": {
+  "h_s_per_s": 0.026339992023537845,
+  "event_windows": 24,
+  "window_ms_median": 5823.473160282505,
+  "pw_at_m1_median_window": 0.14220508647452046,
+  "pairs": 19,
+  "ensemble_size": [
+   120
+  ],
+  "eligible_per_pair_median": 16.0,
+  "windows_per_pair": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3
+  ],
+  "ceiling_all_eligible_formed": 293,
+  "expected_plateaus": 53.35398924149305,
+  "observed_plateaus": 42,
+  "by_day": {
+   "1": {
+    "windows": 3,
+    "group_windows": 3,
+    "expected": 5.739098587670506,
+    "observed": 5
+   },
+   "2": {
+    "windows": 4,
+    "group_windows": 4,
+    "expected": 8.832690126379262,
+    "observed": 3
+   },
+   "3": {
+    "windows": 11,
+    "group_windows": 11,
+    "expected": 22.719759066155554,
+    "observed": 22
+   },
+   "4": {
+    "windows": 6,
+    "group_windows": 7,
+    "expected": 16.062441461287733,
+    "observed": 12
+   }
+  },
+  "m_range": [
+   1.0,
+   1.0
+  ]
+ }
+}

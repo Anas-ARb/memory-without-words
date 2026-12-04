@@ -1,0 +1,30 @@
+18:01:01 [q6b] begin: expected 60 min, hard limit 120 min (until 20:01)
+created neura-1 138.201.189.55
+18:02:23 watchdog installed: active; token present
+18:02:25 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+18:04:19 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+18:04:20 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+18:04:23 [q6b] server up; deadline written on the server
+038d3a0ce00da75f2fc6369b8e38d6b3c982c948
+manifest.json
+w1.pkl
+w9003.pkl
+1
+18:06:09 [q6b] Q6b test running (commit 038d3a0ce00da75f2fc6369b8e38d6b3c982c948)
+18:06:09 [q6b] progress-aware limit on: units 4 per job, stall floor 10 min, money cap 02:00 (2.0 EUR)
+18:15:59 [q6b] projection after first units: finish about 18:43, about 0.21 EUR (cap 02:00; slowest unit 7.2 min)
+DONE: Q6b test finished
+18:47:56 [q6b] Q6b test home in /d/PP/cell-place-memory-a0/results/q6b_cloud
+18:47:56 [q6b] Q6b test done
+18:47:56 [q6b] exit code 0 after 46 min: bringing results home and the server down
+18:48:14 [q6b] Q6b test home in /d/PP/cell-place-memory-a0/results/q6b_cloud
+18:48:34 [q6b] full results tree home in /d/PP/cell-place-memory-a0/results/q6b_cloud/full
+18:48:37 bringing results, audits and run copies home
+18:48:58 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+18:48:58 refreshing the snapshot
+snapshot 451670673 (1 older removed)
+deleted neura-1
+18:49:56 deleted; billing stopped (snapshot kept for the next 'up')
+18:49:57 [q6b] server gone; billing stopped
+18:49:57 [q6b] job time 0.77 h, about 0.19 EUR at 0.2452 EUR/h

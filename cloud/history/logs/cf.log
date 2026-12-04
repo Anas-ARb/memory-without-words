@@ -1,0 +1,30 @@
+19:09:29 [cf] begin: expected 80 min, hard limit 160 min (until 21:49)
+created neura-1 138.201.189.55
+19:10:19 watchdog installed: active; token present
+19:10:21 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+19:12:29 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+19:12:29 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+19:12:33 [cf] server up; deadline written on the server
+035fc6d3b577717f4abbeec8f6378ccee7979566
+manifest.json
+w1.pkl
+w9003.pkl
+1
+19:14:18 [cf] CF test running (commit 035fc6d3b577717f4abbeec8f6378ccee7979566)
+19:14:18 [cf] progress-aware limit on: units 4 per job, stall floor 10 min, money cap 03:08 (2.0 EUR)
+19:25:15 [cf] projection after first units: finish about 19:51, about 0.21 EUR (cap 03:08; slowest unit 7.1 min)
+DONE: CF test finished
+20:19:06 [cf] CF test home in /d/PP/cell-place-memory-a0/results/cf_cloud
+20:19:06 [cf] CF test done
+20:19:06 [cf] exit code 0 after 69 min: bringing results home and the server down
+20:19:23 [cf] CF test home in /d/PP/cell-place-memory-a0/results/cf_cloud
+20:20:09 [cf] full results tree home in /d/PP/cell-place-memory-a0/results/cf_cloud/full
+20:20:12 bringing results, audits and run copies home
+20:20:26 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+20:20:26 refreshing the snapshot
+snapshot 451672695 (1 older removed)
+deleted neura-1
+20:21:25 deleted; billing stopped (snapshot kept for the next 'up')
+20:21:26 [cf] server gone; billing stopped
+20:21:26 [cf] job time 1.15 h, about 0.28 EUR at 0.2452 EUR/h

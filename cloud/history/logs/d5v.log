@@ -1,0 +1,25 @@
+01:27:19 [d5v] begin: expected 100 min, hard limit 200 min (until 04:47)
+created neura-1 2.31.43.212
+01:28:07 watchdog installed: active; token MISSING
+01:28:09 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+01:30:11 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+01:30:12 neura-1 ready at 2.31.43.212 (about 0.25 EUR an hour until 'down')
+01:30:15 [d5v] server up; deadline written on the server
+0
+c14eecb4ba58a819cdbfa7a9965be8225695fb3d
+venv-ok
+2
+01:31:55 [d5v] d5v running (commit c14eecb4ba58a819cdbfa7a9965be8225695fb3d)
+01:45:23 [d5v] results/d5v home in /d/PP/cell-place-memory/results/d5v_cloud
+01:45:23 [d5v] d5v done
+01:45:23 [d5v] exit code 0 after 18 min: bringing results home and the server down
+01:45:25 [d5v] results/d5v home in /d/PP/cell-place-memory/results/d5v_cloud
+01:45:28 bringing results, audits and run copies home
+01:45:49 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+01:45:49 refreshing the snapshot
+snapshot 450148155 (1 older removed)
+deleted neura-1
+01:47:03 deleted; billing stopped (snapshot kept for the next 'up')
+01:47:04 [d5v] server gone; billing stopped
+01:47:04 [d5v] job time 0.30 h, about 0.07 EUR at 0.2452 EUR/h

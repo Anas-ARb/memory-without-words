@@ -1,0 +1,11 @@
+{
+ "label": "D47 step 5, gains check on the Q6 base, held-out seed 103, i4cm+- only",
+ "G_I_pop_103_q6": 1.892880223805254,
+ "G_I_pop_103_step4": 2.2948572930509497,
+ "K_pop_103_q6": 0.5817322406602059,
+ "K_pop_103_step4": 0.7052704435773599,
+ "ratio": 0.824835700911372,
+ "P10_within_20pct": true,
+ "complete": true,
+ "pass": true
+}

@@ -1,0 +1,35 @@
+05:45:03 [pc1] begin: expected 75 min, hard limit 150 min (until 08:15)
+preflight: smoke 1 passed in 117 s (13.6 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --world 1001 --days 5 --pc1
+preflight: smoke 2 passed in 113 s (14.1 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --world 1001 --days 5 --pc1
+preflight: all 2 smoke(s) passed from a clean export of 301e09ed760dae20155723fc9390115aa721c120
+05:48:54 [pc1] preflight smokes passed from a clean export of 301e09ed760dae20155723fc9390115aa721c120
+created neura-1 138.201.189.55
+05:49:45 watchdog installed: active; token present
+05:49:47 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+05:51:38 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+05:51:39 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+05:51:42 [pc1] server up; deadline written on the server
+301e09ed760dae20155723fc9390115aa721c120
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+1
+05:53:27 [pc1] PC1 test running (commit 301e09ed760dae20155723fc9390115aa721c120)
+05:53:27 [pc1] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 13:44 (2.0 EUR)
+06:02:12 [pc1] projection after first units: finish about 06:34, about 0.24 EUR (cap 13:44; slowest unit 6.5 min)
+DONE: PC1 test finished
+06:36:08 [pc1] PC1 test home in /d/PP/cell-place-memory-a0/results/pc1_cloud
+06:36:08 [pc1] PC1 test done
+06:36:08 [pc1] exit code 0 after 51 min: bringing results home and the server down
+06:36:23 [pc1] PC1 test home in /d/PP/cell-place-memory-a0/results/pc1_cloud
+06:36:50 [pc1] full results tree home in /d/PP/cell-place-memory-a0/results/pc1_cloud/full
+06:36:53 bringing results, audits and run copies home
+06:37:05 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+06:37:05 refreshing the snapshot
+snapshot 451876154 (1 older removed)
+deleted neura-1
+06:38:08 deleted; billing stopped (snapshot kept for the next 'up')
+06:38:08 [pc1] server gone; billing stopped
+06:38:09 [pc1] job time 0.85 h, about 0.21 EUR at 0.2452 EUR/h

@@ -1,0 +1,459 @@
+{
+ "schedule": {
+  "1": {
+   "groups": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "already_met_day1": 4,
+   "n_groups": 4
+  },
+  "2": {
+   "groups": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "already_met_day1": 3,
+   "n_groups": 4
+  },
+  "3": {
+   "groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "already_met_day1": 3,
+   "n_groups": 7
+  },
+  "4": {
+   "groups": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8
+   ],
+   "already_met_day1": 3,
+   "n_groups": 6
+  }
+ },
+ "arms": {
+  "ON": {
+   "115": {
+    "n_ensemble_cells": 1034,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7305913239154895,
+      "ensemble_share_of_spikes": 0.3041645884513855
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.73246655831979,
+      "ensemble_share_of_spikes": 0.4102134108543396
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9354294286785848,
+      "ensemble_share_of_spikes": 0.7570714354515076
+     },
+     "4": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9350543817977247,
+      "ensemble_share_of_spikes": 0.6326659917831421
+     }
+    }
+   },
+   "116": {
+    "n_ensemble_cells": 1005,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7110888861107638,
+      "ensemble_share_of_spikes": 0.30209869146347046
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.754469308663583,
+      "ensemble_share_of_spikes": 0.4035974144935608
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9371171396424554,
+      "ensemble_share_of_spikes": 0.7396970987319946
+     },
+     "4": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9368671083885486,
+      "ensemble_share_of_spikes": 0.6208450198173523
+     }
+    }
+   },
+   "117": {
+    "n_ensemble_cells": 1015,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.6940867608451057,
+      "ensemble_share_of_spikes": 0.29328301548957825
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7342167770971372,
+      "ensemble_share_of_spikes": 0.3915426433086395
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9366170771346418,
+      "ensemble_share_of_spikes": 0.6473166346549988
+     },
+     "4": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.935991998999875,
+      "ensemble_share_of_spikes": 0.6166625022888184
+     }
+    }
+   },
+   "118": {
+    "n_ensemble_cells": 1021,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7229653706713339,
+      "ensemble_share_of_spikes": 0.3108727037906647
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7583447930991374,
+      "ensemble_share_of_spikes": 0.4116135835647583
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9361170146268284,
+      "ensemble_share_of_spikes": 0.674334704875946
+     },
+     "4": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9357419677459683,
+      "ensemble_share_of_spikes": 0.6268606185913086
+     }
+    }
+   }
+  },
+  "B": {
+   "115": {
+    "n_ensemble_cells": 1034,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7305913239154895,
+      "ensemble_share_of_spikes": 0.3041645884513855
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.725528191023878,
+      "ensemble_share_of_spikes": 0.3275793492794037
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9246155769471184,
+      "ensemble_share_of_spikes": 0.41609957814216614
+     },
+     "4": {
+      "top1_share_ensemble": 0.95,
+      "ensemble_median_rate_percentile": 0.8897987248406051,
+      "ensemble_share_of_spikes": 0.33651524782180786
+     }
+    }
+   },
+   "116": {
+    "n_ensemble_cells": 1005,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7110888861107638,
+      "ensemble_share_of_spikes": 0.30209869146347046
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7435929491186398,
+      "ensemble_share_of_spikes": 0.3208419680595398
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9246155769471184,
+      "ensemble_share_of_spikes": 0.43890702724456787
+     },
+     "4": {
+      "top1_share_ensemble": 0.9625,
+      "ensemble_median_rate_percentile": 0.8917364670583823,
+      "ensemble_share_of_spikes": 0.32326123118400574
+     }
+    }
+   },
+   "117": {
+    "n_ensemble_cells": 1015,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.6940867608451057,
+      "ensemble_share_of_spikes": 0.29328301548957825
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7234654331791474,
+      "ensemble_share_of_spikes": 0.30621427297592163
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9251156394549319,
+      "ensemble_share_of_spikes": 0.4253446161746979
+     },
+     "4": {
+      "top1_share_ensemble": 0.9375,
+      "ensemble_median_rate_percentile": 0.8912364045505689,
+      "ensemble_share_of_spikes": 0.28655579686164856
+     }
+    }
+   },
+   "118": {
+    "n_ensemble_cells": 1021,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7229653706713339,
+      "ensemble_share_of_spikes": 0.3108727037906647
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7503437929741218,
+      "ensemble_share_of_spikes": 0.32971057295799255
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9274909363670458,
+      "ensemble_share_of_spikes": 0.4730411171913147
+     },
+     "4": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.8974871858982373,
+      "ensemble_share_of_spikes": 0.3403501808643341
+     }
+    }
+   }
+  },
+  "F": {
+   "115": {
+    "n_ensemble_cells": 1034,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7305913239154895,
+      "ensemble_share_of_spikes": 0.3041645884513855
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.73246655831979,
+      "ensemble_share_of_spikes": 0.3281407058238983
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9253031628953619,
+      "ensemble_share_of_spikes": 0.46811234951019287
+     },
+     "4": {
+      "top1_share_ensemble": 0.9875,
+      "ensemble_median_rate_percentile": 0.8941117639704963,
+      "ensemble_share_of_spikes": 0.31556132435798645
+     }
+    }
+   },
+   "116": {
+    "n_ensemble_cells": 1005,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7110888861107638,
+      "ensemble_share_of_spikes": 0.30209869146347046
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7403425428178523,
+      "ensemble_share_of_spikes": 0.3229292929172516
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9249906238279785,
+      "ensemble_share_of_spikes": 0.36761319637298584
+     },
+     "4": {
+      "top1_share_ensemble": 0.975,
+      "ensemble_median_rate_percentile": 0.9039879984998125,
+      "ensemble_share_of_spikes": 0.34531739354133606
+     }
+    }
+   },
+   "117": {
+    "n_ensemble_cells": 1015,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.6940867608451057,
+      "ensemble_share_of_spikes": 0.29328301548957825
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7220902612826603,
+      "ensemble_share_of_spikes": 0.3081173896789551
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9242405300662583,
+      "ensemble_share_of_spikes": 0.4328257441520691
+     },
+     "4": {
+      "top1_share_ensemble": 0.9375,
+      "ensemble_median_rate_percentile": 0.9013626703337917,
+      "ensemble_share_of_spikes": 0.33874252438545227
+     }
+    }
+   },
+   "118": {
+    "n_ensemble_cells": 1021,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7229653706713339,
+      "ensemble_share_of_spikes": 0.3108727037906647
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7575946993374172,
+      "ensemble_share_of_spikes": 0.3336229622364044
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9284910613826728,
+      "ensemble_share_of_spikes": 0.4214581251144409
+     },
+     "4": {
+      "top1_share_ensemble": 0.975,
+      "ensemble_median_rate_percentile": 0.9031128891111389,
+      "ensemble_share_of_spikes": 0.35558438301086426
+     }
+    }
+   }
+  },
+  "N": {
+   "115": {
+    "n_ensemble_cells": 1034,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7305913239154895,
+      "ensemble_share_of_spikes": 0.3041645884513855
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7285285660707588,
+      "ensemble_share_of_spikes": 0.41527295112609863
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9354294286785848,
+      "ensemble_share_of_spikes": 0.7814570069313049
+     },
+     "4": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9350543817977247,
+      "ensemble_share_of_spikes": 0.6933807134628296
+     }
+    }
+   },
+   "116": {
+    "n_ensemble_cells": 1005,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7110888861107638,
+      "ensemble_share_of_spikes": 0.30209869146347046
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7497187148393549,
+      "ensemble_share_of_spikes": 0.4076896905899048
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9371171396424554,
+      "ensemble_share_of_spikes": 0.7629619240760803
+     },
+     "4": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9371171396424554,
+      "ensemble_share_of_spikes": 0.683229386806488
+     }
+    }
+   },
+   "117": {
+    "n_ensemble_cells": 1015,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.6940867608451057,
+      "ensemble_share_of_spikes": 0.29328301548957825
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7377172146518315,
+      "ensemble_share_of_spikes": 0.3973020613193512
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9366170771346418,
+      "ensemble_share_of_spikes": 0.7617287039756775
+     },
+     "4": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9364920615076885,
+      "ensemble_share_of_spikes": 0.6911149621009827
+     }
+    }
+   },
+   "118": {
+    "n_ensemble_cells": 1021,
+    "days": {
+     "1": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7229653706713339,
+      "ensemble_share_of_spikes": 0.3108727037906647
+     },
+     "2": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.7640955119389924,
+      "ensemble_share_of_spikes": 0.4166554808616638
+     },
+     "3": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.9361170146268284,
+      "ensemble_share_of_spikes": 0.7796792984008789
+     },
+     "4": {
+      "top1_share_ensemble": 1.0,
+      "ensemble_median_rate_percentile": 0.935991998999875,
+      "ensemble_share_of_spikes": 0.692570686340332
+     }
+    }
+   }
+  }
+ }
+}

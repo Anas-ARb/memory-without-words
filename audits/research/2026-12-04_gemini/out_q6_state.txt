@@ -1,0 +1,137 @@
+Note on access: All sources below were gathered via web search summaries only (SNIPPET). Because full-text pages and PDFs were not opened, exact figure or table numbers and full effect-size tables are noted as not visible in snippet where applicable.
+
+2025-2026 STUDIES (NEWEST FIRST)
+
+1. Cholinergic blockade reveals a role for human hippocampal theta in memory encoding but not retrieval
+First author: Tamara Gedankien
+Year: 2026 (Version of Record: November 11, 2026)
+Venue: eLife
+DOI: https://doi.org/10.7554/eLife.108972
+Access: SNIPPET
+Findings and gating: Tested muscarinic cholinergic blockade (scopolamine) in neurosurgical patients with hippocampal intracranial EEG (iEEG) electrodes during episodic memory tasks. Focused on slow hippocampal theta in the 2 to 4 Hz band. Scopolamine during encoding disrupted slow theta power, phase reset, and pattern reinstatement, selectively impairing recollection-based memory. Scopolamine during retrieval altered theta phase dynamics (inter-trial phase clustering / phase reset) without causing behavioral retrieval deficits. This challenges symmetric dual-role models by arguing that cholinergic-dependent hippocampal theta primarily indexes an encoding state rather than being strictly required for retrieval.
+Measured numbers: Slow theta band 2 to 4 Hz; phase reset effects under scopolamine during encoding t = -2.07, p = 0.04; during retrieval t = -2.69, p = 0.01 (exact figure/table numbers and behavioral percent-drop effect sizes were not visible in snippet).
+
+2. A molecularly defined recurrent CA3 circuit regulates network dynamics and spatial working memory
+First author: Wanpeng Cui
+Year: 2026 (October 2026)
+Venue: bioRxiv
+DOI: https://doi.org/10.64898/2026.10.25.761711
+Access: SNIPPET
+Findings and gating: Identified St18 as a molecular marker for a deep-layer population of burst-firing CA3 pyramidal neurons using an St18-Cre mouse line. Unlike canonical CA3 neurons, St18+ neurons preferentially project bilaterally within CA3 itself with only sparse projections to CA1. They are highly active during endogenous sharp-wave ripples (SWRs). Optogenetic activation of St18+ cells drives local ripple-like activity in CA3 (not CA1), whereas chemogenetic suppression of St18+ cells reduces CA3 ripple occurrence without significantly altering CA1 ripples and impairs spatial working memory.
+Measured numbers: Theta vs non-theta states were separated using power spectral density in the 5 to 12 Hz theta band; exact ripple occurrence reduction percentages, working memory accuracy deltas, and figure/table numbers were not visible in snippet.
+
+3. Neural mechanisms of error-driven learning in retrieval practice: confidence gates memory and metamemory networks
+First author: Aike Shi
+Year: 2026 (July 9, 2026)
+Venue: Philosophical Transactions of the Royal Society B: Biological Sciences, Vol. 381, Issue 1954
+DOI: https://doi.org/10.1098/rstb.2025.0240
+Access: SNIPPET
+Findings and gating: Investigated internal monitoring of recall quality during retrieval practice using a continuous color-wheel recall task separating objective error (retrieval inaccuracy) from subjective error (confidence ratings). Both larger objective errors and lower confidence independently predicted greater subsequent memory updating. Subjective confidence gated which circuit processed retrieval errors: low-confidence states recruited memory-updating circuits (negative functional connectivity between hippocampus and inferior frontal gyrus channeling objective error into memory updating), whereas high-confidence states recruited metamemory monitoring circuits (striatum, thalamus, supramarginal gyrus) when unexpected retrieval failures violated confidence.
+Measured numbers: Exact beta weights, correlation values, and figure/table numbers were not visible in snippet.
+
+4. Hippocampal CA3 forms a two-layer network of molecularly distinct cell types in mice and humans
+First author: Rebecca J. Morse-Mora
+Year: 2026 (July 2026)
+Venue: bioRxiv
+DOI: https://doi.org/10.64898/2026.07.04.736487
+Access: SNIPPET
+Findings and gating: Demonstrated that CA3 is organized along the deep-superficial axis into two conserved pyramidal cell populations in mice, pigs, and humans: superficial St18- neurons and deep St18+ neurons. Superficial St18- cells form the classical broad autoassociative recurrent network across hemispheres and project to CA1; deep St18+ cells form a CA3-restricted, predominantly unilateral module that regulates the superficial recurrent layer.
+Measured numbers: Resting membrane potential (median, IQR): superficial St18- = -61.2 mV (-67.4 to -58.6 mV), deep St18+ = -66.1 mV (-69.7 to -62.1 mV). Rheobase current (median, IQR): superficial St18- = 150 pA (100 to 250 pA), deep St18+ = 100 pA (100 to 200 pA). Membrane capacitance: superficial St18- = 243 pF (deep St18+ capacitance and exact figure/table numbers were not visible in snippet).
+
+5. Episodic memory encoding fluctuates at a theta rhythm of 3-10 Hz
+First author: Thomas M. Biba
+Year: 2026 (Online March 2026; Issue May 2026)
+Venue: Nature Human Behaviour, Vol. 10, pp. 960-971
+DOI: https://doi.org/10.1038/s41562-026-02416-5
+Access: SNIPPET
+Findings and gating: Used dense behavioral sampling in humans to track millisecond-scale fluctuations in episodic memory encoding, directly testing predictions of the SPEAR (Separate Phases of Encoding and Retrieval) framework. Memory encoding fluctuated rhythmically at 3 to 10 Hz independently of rhythmic attention, and these rhythmic fluctuations were modulated by putative cholinergic markers, supporting a theta-phase and ACh-modulated encoding gate.
+Measured numbers: Sample size n = 125 participants; behavioral oscillation band 3 to 10 Hz; circular phase consistency reported at p < 0.01 (with secondary/trend-level distributions at p < 0.07). Exact modulation amplitude in percent recall and exact figure/table numbers were not visible in snippet.
+
+6. Acetylcholine: a candidate substrate for hippocampal predictive learning?
+First author: William de Cothi
+Year: 2026
+Venue: Nature Reviews Neuroscience
+DOI: https://doi.org/10.1038/s41583-026-01058-w
+Access: SNIPPET
+Findings and gating: Proposes a unifying computational framework in which hippocampal acetylcholine acts as a state transition prediction error (STPE) signal, analogous to dopamine for reward prediction error. Recurrent CA3 dynamics generate sequential predictions during theta sequences; these predictions are compared against actual sensory inputs via the septo-hippocampal loop, and discrepancies drive cholinergic feedback from the medial septum back to the hippocampus to gate synaptic plasticity and shift the network toward encoding/updating in proportion to mismatch.
+Measured numbers: Theoretical/review framework; no specific experimental effect sizes visible in snippet.
+
+7. A microcircuit model for initiation and reward-dependent termination of hippocampal replay
+First author: Hugo Musset
+Year: 2026 (January 19, 2026)
+Venue: bioRxiv
+DOI: https://doi.org/10.64898/2026.01.18.700234
+Access: SNIPPET
+Findings and gating (model implementation): Biologically grounded spiking/microcircuit model of CA3 containing pyramidal cells (PCs), parvalbumin-positive basket cells (PVBCs), cholecystokinin-positive basket cells (CCKBCs), and theta-OFF, ripple-ON (TORO) interneurons. Replay and SWRs are initiated by TORO-mediated disinhibition (TORO cells inhibit CCKBCs, releasing PCs from CCKBC inhibition). Crucially, short-term synaptic depression (STD) at TORO-to-CCKBC synapses automatically terminates replay events and regulates replay duration, preventing runaway bursts and reproducing shorter replays terminating at reward zones.
+Measured numbers: Exact conductance, STD time constants, ripple frequencies, and figure/table numbers were not visible in snippet.
+
+8. Septohippocampal acetylcholine and theta oscillations can modulate memory encoding and retrieval: Insights from a neural masses network
+First author: Gabriele Pirazzini
+Year: 2025 (September 2025)
+Venue: Brain Research Bulletin
+DOI: https://doi.org/10.1016/j.brainresbull.2025.111465
+Access: SNIPPET
+Findings and gating (model implementation): Neural mass network model of the septo-hippocampal circuit (including CA3 dynamics) testing how medial-septal acetylcholine and theta oscillations gate encoding versus retrieval. High ACh suppresses recurrent CA3 retrieval loops and enhances plasticity for external inputs; low ACh disinhibits CA3 recurrence for pattern completion and spontaneous retrieval. Critically, the model compares fast vs slow ACh kinetics: synchronizing ACh release to individual theta cycles requires millisecond-scale ACh time constants, whereas biologically realistic slower ACh kinetics operate as a slower macro-state switch (active encoding vs quiet rest/retrieval/consolidation), leaving fast within-cycle separation to theta-locked inhibition/excitation rather than phasic ACh alone.
+Measured numbers: Fast ACh time constant scale on the order of milliseconds vs slower physiological scale; exact parameter values and figure/table numbers were not visible in snippet.
+
+9. Theta-phase locking of single neurons during human spatial memory
+First author: Tim A. Guth
+Year: 2025
+Venue: Nature Communications, Vol. 16, Article 7402
+DOI: https://doi.org/10.1038/s41467-025-62553-9
+Access: SNIPPET
+Findings and gating: Recorded single neurons in human medial temporal lobe during spatial memory encoding and retrieval using frequency-adaptive theta-phase estimation across 1 to 10 Hz. Single-neuron theta-phase locking was widespread in both encoding and retrieval. Most neurons fired at similar preferred theta phases across both states, while a subpopulation shifted its preferred theta phase between encoding and retrieval, consistent with partial phase segregation. Notably, phase-locking strength did not differ significantly between successful and unsuccessful memory trials.
+Measured numbers: Frequency band 1 to 10 Hz; polar phase distributions in degrees shown in Figure 1 (exact percentage of phase-shifting neurons, mean phase shift in degrees, and statistical values were not visible in snippet).
+
+10. Regulation of sharp wave-ripples by cholecystokinin-expressing interneurons and parvalbumin-expressing basket cells in the hippocampal CA3 region
+First author: Yuchen Yang
+Year: 2025 (May 2025)
+Venue: Frontiers in Computational Neuroscience
+DOI: https://doi.org/10.3389/fncom.2025.1591003
+Access: SNIPPET
+Findings and gating (model implementation): Adaptive Exponential Integrate-and-Fire (AdEx) spiking network model of CA3 with pyramidal cells, PV basket cells (BCs), and CCK interneurons. Systematically varied membrane leak conductances (g_L, in nS) and peak synaptic conductances (in nS) to show how CCK inhibition suppresses SWR initiation while mutual inhibition among PV BCs and feedback inhibition onto pyramidal cells bound SWR amplitude and frequency.
+Measured numbers: Conductances parameterized in nS (exact numerical parameter table and ripple rate/duration values were not visible in snippet).
+
+ESSENTIAL OLDER CLASSICS (MARKED OLD)
+
+11. [OLD] Enhancement of encoding and retrieval functions through theta phase-specific manipulation of hippocampus
+First author: Joshua H. Siegle
+Year: 2014
+Venue: eLife
+DOI: https://doi.org/10.7554/eLife.03061
+Access: SNIPPET
+Relevance: Classic causal demonstration in rodents using closed-loop theta-phase-specific optogenetic inhibition showing that perturbing CA1 at theta peak vs trough selectively enhances encoding or retrieval performance on a spatial navigation task. Exact behavioral percent changes and figure numbers were not visible in snippet.
+
+12. [OLD] A Proposed Function for Hippocampal Theta Rhythm: Separate Phases of Encoding and Retrieval Enhance Reversal of Prior Learning
+First author: Michael E. Hasselmo
+Year: 2002
+Venue: Neural Computation
+DOI: https://doi.org/10.1162/089976602317318965
+Access: SNIPPET
+Relevance: Foundational SPEAR model specifying how opposite halves of each theta cycle (~8 Hz) separate EC/DG-driven encoding (strong feedforward input, strong LTP, suppressed CA3 recurrent gain) from CA3-driven retrieval (weak feedforward input, strong CA3 recurrent gain, weak or depotentiating plasticity) to prevent interference when updating or reversing prior learning at a familiar place. Exact parameter values and figure numbers were not visible in snippet.
+
+WHAT A SPIKING CA3 MODEL COULD TAKE FROM THIS
+
+1. Separate slow ACh macro-gating from fast theta-phase gating (Pirazzini & Ursino 2025; Gedankien et al. 2026; Biba et al. 2026; Guth et al. 2025; Hasselmo 2002 [OLD]):
+   - Do not try to oscillate ACh at 8 Hz. Use a slow cholinergic variable (seconds timescale) that is high during novelty/exploration and low during familiar recall and quiet rest.
+   - Run an explicit 4 to 8 Hz theta pacemaker (or 3 to 10 Hz range per Biba 2026) that alternates two half-cycles (~60 to 125 ms each): an encoding half-cycle (high EC/DG drive, high CA3 recurrent LTP, suppressed CA3-CA3 recurrent gain) and a retrieval half-cycle (reduced EC/DG drive, unmasked CA3-CA3 recurrent gain, plasticity off or weak LTD).
+   - Measurable target: Adding this phase separation should prevent existing 3% cores from co-activating and cross-wiring during new encoding, directly slowing or halting your 10-day precision decay (target: keep precision >= 0.88 after 10 lived days instead of dropping to 0.74 to 0.89).
+
+2. Fix "new content at a known place is rarely recalled" using a mismatch-driven ACh (STPE) gate (de Cothi et al. 2026; Shi et al. 2026):
+   - Why your model fails here: A familiar place cue immediately triggers pattern completion in the old CA3 core, which dominates activity and suppresses or outcompetes the new content input via feedback inhibition.
+   - Mechanism: Compute an internal mismatch / recall-confidence signal (for example, CA1 comparator mismatch between EC direct input and CA3 retrieved output, or low precision/overlap of the recalled CA3 core). When a familiar place is paired with unexpected new content (high state transition prediction error or low match), trigger a transient high-ACh pulse that temporarily lowers CA3-CA3 recurrent gain (for example by 50 to 80 percent) while raising EC/DG-to-CA3 drive and plasticity for a few theta cycles. This lets the new content bind into the place representation (or form a linked sub-core) instead of being overwritten by the old attractor.
+   - Measurable target: Increase recall of newly added content at a familiar place from near-zero to match baseline single-event recall (>= 0.45 of the new content core) without collapsing recall of the original place core.
+
+3. Fix "rest replay gave all-or-none runaway bursts" using two-class basket inhibition, TORO disinhibition, and short-term synaptic depression (Musset & Fukai 2026; Yang & Sun 2025):
+   - Why your model runs away: Lowering ACh globally unmasks strong CA3-CA3 recurrent excitation with only a single homogeneous interneuron pool and static synapses, creating an epileptic all-or-none ignition.
+   - Mechanism: Split your CA3 interneurons into at least two functional pools: fast-spiking PV basket cells (strong, fast feedback inhibition and PV-PV mutual inhibition to cap peak pyramidal firing rate and generate ripple-band 120 to 200 Hz modulation) and CCK basket cells (slower tonic brake that suppresses spontaneous ignition during rest). Add a TORO-like disinhibitory trigger onto CCK cells with short-term synaptic depression (STD) at the TORO-to-CCK synapse (and/or STD at CA3-CA3 recurrent synapses plus spike-frequency adaptation in pyramidal cells). When a core ignites, STD and adaptation naturally terminate the event after ~50 to 150 ms instead of locking into a runaway burst.
+   - Measurable target: Spontaneous rest replay events that activate ~2 to 5 percent of CA3 (matching your ~3% core size) for 50 to 150 ms with precision >= 0.85 and zero whole-network epileptic bursts.
+
+4. Consider splitting CA3 pyramidal cells into deep (St18+-like) vs superficial (St18--like) sublayers for recurrent gain control (Morse-Mora et al. 2026; Cui et al. 2026):
+   - Concrete electrophysiological parameters from Morse-Mora et al. (2026): superficial autoassociative CA3 cells have Vm around -61.2 mV, rheobase around 150 pA, capacitance around 243 pF; deep CA3-restricted regulatory cells have more hyperpolarized Vm around -66.1 mV but lower rheobase around 100 pA and burst-firing dynamics that selectively gate CA3 SWRs without flooding CA1.
+   - Measurable target: Modulating the deep subpopulation should tune CA3 replay rate and spatial working memory recall without altering CA1 baseline stability.
+
+5. Add an internal recall-quality readout to gate plasticity (Shi et al. 2026):
+   - Use the ratio of core-consistent activity to total active CA3/CA1 cells (or entropy/sharpness of the CA3 population vector during the retrieval half-cycle) as an internal confidence signal.
+   - Route low-confidence retrievals into error-driven synaptic updating (high plasticity / encoding bias on the next cycle), while high-confidence retrievals suppress plasticity unless a strong external sensory mismatch occurs.
+   - Measurable target: Stabilize recall precision across 10+ simulated days while preserving rapid single-trial updating when a familiar place changes.

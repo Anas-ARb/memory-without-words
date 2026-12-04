@@ -1,0 +1,38 @@
+05:10:18 [chain30b] i29 done (rc 0 end 1794276582 start 1794269195); starting Item 30b on neura-1
+05:10:18 [i30b] begin: expected 400 min, hard limit 800 min (until 18:30)
+preflight: smoke 1 passed in 87 s (11 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-gate hard:p5:g6 --cf g66d50 --world 1001 --seed 125 --dg-instruct core:1.4 --w-ca3i-ca3 6.0
+preflight: smoke 2 passed in 87 s (11.1 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-gate hard:p5:g6 --cf g66d50 --world 1170 --seed 116 --dg-instruct core:1.7 --w-ca3i-ca3 6.0
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of 414e75cae3d46397b6b44e50531605de9c1d71b1
+05:13:19 [i30b] preflight smokes passed from a clean export of 414e75cae3d46397b6b44e50531605de9c1d71b1
+created neura-1 138.201.189.55
+05:15:26 watchdog installed: active; token present
+05:15:28 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+05:17:30 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+05:17:31 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+05:17:35 [i30b] server up; deadline written on the server
+414e75cae3d46397b6b44e50531605de9c1d71b1
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+1
+05:19:22 [i30b] i30b running (commit 414e75cae3d46397b6b44e50531605de9c1d71b1)
+05:19:22 [i30b] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 13:09 (2.0 EUR)
+06:03:44 [i30b] projection after first units: finish about 07:36, about 0.64 EUR (cap 13:09; slowest unit 18.5 min)
+DONE: Item 30b finished
+09:55:26 [i30b] pulled i30b home into /d/PP/cell-place-memory-a0/results/i30b_cloud/results (try 1)
+09:55:27 [i30b] i30b done
+09:55:27 [i30b] exit code 0 after 285 min: bringing results home and the server down
+09:55:27 [i30b] results already home; duplicate copies skipped
+09:55:29 bringing results, audits and run copies home
+09:55:48 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+09:55:48 refreshing the snapshot
+snapshot 454420011 (1 older removed)
+deleted neura-1
+09:58:26 deleted; billing stopped (snapshot kept for the next 'up')
+09:58:26 [i30b] server gone; billing stopped
+09:58:26 [i30b] job time 4.75 h, about 1.16 EUR at 0.2452 EUR/h

@@ -1,0 +1,30 @@
+09:03:55 [i68a] begin: expected 100 min, hard limit 200 min (until 12:23)
+created neura-1 159.69.125.19
+09:04:59 watchdog installed: active; token present
+09:05:01 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+09:06:56 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+09:06:56 neura-1 ready at 159.69.125.19 (about 0.25 EUR an hour until 'down')
+09:07:00 [i68a] server up; deadline written on the server
+db62e922604301ebee155078dd6346d4de61018d
+manifest.json
+w1001.pkl
+w1170.pkl
+16
+1
+09:08:22 [i68a] i68a running (commit db62e922604301ebee155078dd6346d4de61018d)
+09:08:22 [i68a] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 10:19 (0.35 EUR)
+09:18:20 [i68a] projection after first units: finish about 10:05, about 0.29 EUR (cap 10:19; slowest unit 9.3 min)
+DONE: Item 68A finished (5 jobs)
+10:10:03 [i68a] pulled i68a home into /d/PP/cell-place-memory-a0/results/i68a_cloud/results (try 1)
+10:10:03 [i68a] i68a done
+10:10:03 [i68a] exit code 0 after 66 min: bringing results home and the server down
+10:10:03 [i68a] results already home; duplicate copies skipped
+10:10:05 bringing results, audits and run copies home
+10:10:18 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+10:10:18 refreshing the snapshot
+snapshot 458627502 (1 older removed)
+deleted neura-1
+10:11:43 deleted; billing stopped (snapshot kept for the next 'up')
+10:11:43 [i68a] server gone; billing stopped
+10:11:43 [i68a] job time 1.10 h, about 0.27 EUR at 0.2452 EUR/h

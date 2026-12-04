@@ -1,0 +1,36 @@
+20:23:02 [rcu8b] begin: expected 100 min, hard limit 200 min (until 23:43)
+preflight: smoke 1 passed in 91 s (8.7 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66d50 --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --memory-gate --rcu I:bite
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of 9100f995690e535ee5a5aa3d83778a5caaa8eb63
+20:24:42 [rcu8b] preflight smokes passed from a clean export of 9100f995690e535ee5a5aa3d83778a5caaa8eb63
+created neura-1 138.201.189.55
+20:25:47 watchdog installed: active; token present
+20:25:49 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+20:27:45 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+20:27:45 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+20:27:49 [rcu8b] server up; deadline written on the server
+9100f995690e535ee5a5aa3d83778a5caaa8eb63
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+1
+20:29:35 [rcu8b] RCU 8b running (commit 9100f995690e535ee5a5aa3d83778a5caaa8eb63)
+20:29:35 [rcu8b] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 04:22 (2.0 EUR)
+20:37:15 [rcu8b] projection after first units: finish about 21:09, about 0.23 EUR (cap 04:22; slowest unit 6.5 min)
+DONE: RCU 8b finished
+21:42:18 [rcu8b] pulled rcu8b home into /d/PP/cell-place-memory-a0/results/rcu8b_cloud/results (try 1)
+21:42:18 [rcu8b] RCU 8b done
+21:42:18 [rcu8b] exit code 0 after 79 min: bringing results home and the server down
+21:42:18 [rcu8b] results already home; duplicate copies skipped
+21:42:22 bringing results, audits and run copies home
+21:42:45 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+21:42:45 refreshing the snapshot
+snapshot 453783417 (1 older removed)
+deleted neura-1
+21:49:05 deleted; billing stopped (snapshot kept for the next 'up')
+21:49:05 [rcu8b] server gone; billing stopped
+21:49:06 [rcu8b] job time 1.32 h, about 0.32 EUR at 0.2452 EUR/h

@@ -1,0 +1,36 @@
+{
+ "fitted": {
+  "tau_et_s": 0.86391,
+  "tau_is_s": 0.54276,
+  "ap": 0.24,
+  "bp": 30.32,
+  "am": 0.09,
+  "bm": 2260.61,
+  "kp": 2.27,
+  "km": 0.33,
+  "wmax": 4.02
+ },
+ "d18": {
+  "tau_et_s": 0.864,
+  "tau_is_s": 0.543,
+  "ap": 0.24,
+  "bp": 30.3,
+  "am": 0.09,
+  "bm": 2261.0,
+  "kp": 2.27,
+  "km": 0.33,
+  "wmax": 3.0
+ },
+ "single_spike": {
+  "tau_et_s": 2.5,
+  "tau_is_s": 1.5,
+  "ap": 0.5,
+  "bp": 4.0,
+  "am": 0.01,
+  "bm": 44.44,
+  "kp": 1.7,
+  "km": 0.204,
+  "wmax": 5.0
+ },
+ "source": "Milstein et al. 2021 eLife 10:e73046 methods (fitted means, single-spike set); d18 = params_d18.json"
+}

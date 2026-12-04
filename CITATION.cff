@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Memory Without Words: a spiking hippocampus model"
+type: software
+authors:
+  - family-names: "Albearoti"
+    given-names: "Anas M"
+license: CC-BY-NC-SA-4.0
+doi: 10.5281/zenodo.24839824
+repository-code: "https://github.com/Anas-ARb/memory-without-words"
+url: "https://doi.org/10.5281/zenodo.24839824"
+date-released: 2026-12-05
+keywords:
+  - hippocampus
+  - CA3
+  - spiking neural network
+  - episodic memory
+  - pattern completion
+  - preregistration

@@ -1,0 +1,30 @@
+12:58:43 [i25_1] begin: expected 80 min, hard limit 160 min (until 15:38)
+preflight: smoke 1 passed in 145 s (10.1 GB free): --kind r6a --scale 0.01 --trigger d36a --cap 12 --world 1001 --days 5 --rp --iltd --tc s3 --pc1 --cue30 --dg-e3 --dg-instruct core:1.7 --w-ca3i-ca3 4.5 --seed 119 --cf g66d50 --dg-gate hard:p5:g5
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 1 smoke(s) passed from a clean export of d27666b20ffbb0167cdc4d6385fdbabaa0fd7b5e
+13:01:17 [i25_1] preflight smoke passed from a clean export of d27666b20ffbb0167cdc4d6385fdbabaa0fd7b5e
+created neura-1 138.201.189.55
+13:02:32 watchdog installed: active; token present
+13:02:34 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+13:04:30 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+13:04:31 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+13:04:35 [i25_1] server up; deadline written on the server
+d27666b20ffbb0167cdc4d6385fdbabaa0fd7b5e
+manifest.json
+w1001.pkl
+w1170.pkl
+w170.pkl
+w1.pkl
+w9003.pkl
+13:06:19 [i25_1] exit code 2 after 7 min: bringing results home and the server down
+13:06:22 [i25_1] pulled i25_1 home into /d/PP/cell-place-memory-a0/results/i25_cloud/results (try 1)
+13:06:24 [i25_1] full results tree home in /d/PP/cell-place-memory-a0/results/i25_cloud/full_1
+13:06:27 bringing results, audits and run copies home
+13:07:13 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+13:07:13 refreshing the snapshot
+snapshot 454024117 (1 older removed)
+deleted neura-1
+13:08:53 deleted; billing stopped (snapshot kept for the next 'up')
+13:08:53 [i25_1] server gone; billing stopped
+13:08:53 [i25_1] job time 0.12 h, about 0.03 EUR at 0.2452 EUR/h

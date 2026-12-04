@@ -1,0 +1,28 @@
+06:08:21 [s10c_retune_takeover] begin: expected 160 min, hard limit 320 min (until 11:28)
+1793521701
+06:08:22 [s10c_retune_takeover] new server deadline written (11:28)
+06:08:23 [s10c_retune_takeover] took over from run_s10c_retune.sh
+STOP: both ranked candidates failed confirmation (B01, B02)
+2026-11-01T01:49:58Z 4. stage B on A08
+2026-11-01T03:36:20Z stage B winner B01 (second B02)
+2026-11-01T03:36:20Z 5. confirmation of B01
+2026-11-01T04:16:59Z confirmation of B01 failed: second-ranked B02 once
+2026-11-01T04:53:24Z STATUS: STOP: both ranked candidates failed confirmation (B01, B02)
+07:56:19 [s10c_retune_takeover] results/s10c_retune home in /d/PP/cell-place-memory/results/s10c_retune_cloud
+07:56:19 [s10c_retune_takeover] S10c re-tune done
+07:56:19 [s10c_retune_takeover] exit code 0 after 107 min: bringing results home and the server down
+07:59:05 [s10c_retune_takeover] results/s10c_retune home in /d/PP/cell-place-memory/results/s10c_retune_cloud
+07:59:07 bringing results, audits and run copies home
+07:59:29 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+07:59:29 refreshing the snapshot
+HTTP 423: {
+ "error": {
+  "code": "locked",
+  "message": "cannot perform operation because resource is locked",
+  "details": {}
+ }
+}
+
+07:59:35 [s10c_retune_takeover] DOWN FAILED: the PC watchdog takes it down after 10 idle min
+07:59:35 [s10c_retune_takeover] WARNING: neura-1 still exists
+07:59:35 [s10c_retune_takeover] job time 1.78 h, about 0.44 EUR at 0.2452 EUR/h

@@ -1,0 +1,5 @@
+14:34:10 [dgtlog_47a] begin: expected 80 min, hard limit 160 min (until 17:14)
+14:34:10 [dgtlog_47a] stage-a0 has uncommitted changes: refusing
+14:34:10 [dgtlog_47a] exit code 3 after 0 min: bringing results home and the server down
+14:34:12 [dgtlog_47a] server gone; billing stopped
+14:34:12 [dgtlog_47a] job time 0.00 h, about 0.00 EUR at 0.2452 EUR/h

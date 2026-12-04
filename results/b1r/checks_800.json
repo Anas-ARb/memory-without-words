@@ -1,0 +1,25 @@
+{
+ "i_dry_equals_off": {
+  "rates": true,
+  "w": true,
+  "dry_plateaus": 10
+ },
+ "ii_changes_only_on_plateau_cells": {
+  "n_changed": 287,
+  "all_on_plateau_cells": true,
+  "n_plateau_cells": 8,
+  "plateaus": 10,
+  "n_set5": 8598
+ },
+ "iii_bounds": {
+  "min_W": 0.8862821180243242,
+  "max_W": 1.703790846440741,
+  "ok": true
+ },
+ "iv_own_event_windows": {
+  "ok": true,
+  "windows_with_plateaus": 5
+ },
+ "pass": true,
+ "wall_s": 467.6653226001654
+}

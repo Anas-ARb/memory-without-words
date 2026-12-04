@@ -1,0 +1,35 @@
+{
+ "cand": "A01",
+ "seed": 101,
+ "days": 2,
+ "params_sha256": "144423a21e6bde399191e4736784a6ee14302fef6cd099f4f887971a98a239a2",
+ "status": "stopped_H2",
+ "fault": null,
+ "wall_s": 768.673125839,
+ "sim_s": 8.912889336229963,
+ "wall_per_sim_s": 86.24286663645921,
+ "peak_rss_mb": 1471.99609375,
+ "rates": [],
+ "cue_mean": {},
+ "cues_below_5pct": {},
+ "filters": {
+  "pass": false,
+  "H2": [
+   [
+    "stopped",
+    {
+     "layer": "ca1r",
+     "max1s_hz": 51.31018518518518,
+     "day": 1,
+     "sim_s": 8.912889336229963
+    }
+   ]
+  ]
+ },
+ "stop": {
+  "layer": "ca1r",
+  "max1s_hz": 51.31018518518518,
+  "day": 1,
+  "sim_s": 8.912889336229963
+ }
+}

@@ -1,0 +1,33 @@
+22:30:55 [ca2_44a] begin: expected 30 min, hard limit 60 min (until 23:30)
+22:30:55 [ca2_44a] stage-a0 has uncommitted changes: refusing
+22:30:56 [ca2_44a] exit code 3 after 0 min: bringing results home and the server down
+22:30:58 [ca2_44a] server gone; billing stopped
+22:30:58 [ca2_44a] job time 0.00 h, about 0.00 EUR at 0.2452 EUR/h
+22:31:35 [ca2_44a] begin: expected 30 min, hard limit 60 min (until 23:31)
+created neura-1 138.201.189.55
+22:33:18 watchdog installed: active; token present
+22:33:21 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+22:35:36 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+22:35:36 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+22:35:40 [ca2_44a] server up; deadline written on the server
+6398d4fc79d7a6206325b441f357a2af7ec169c1
+manifest.json
+w1001.pkl
+w1170.pkl
+1
+22:36:56 [ca2_44a] ca2_44a running (commit 6398d4fc79d7a6206325b441f357a2af7ec169c1)
+DONE: Item 44a checks passed (identity, calibration g=0.5, CA2-on smoke)
+23:01:48 [ca2_44a] pulled ca2_44a home into /d/PP/cell-place-memory-a0/results/ca2_44a_cloud/results (try 1)
+23:01:48 [ca2_44a] ca2_44a done
+23:01:48 [ca2_44a] exit code 0 after 30 min: bringing results home and the server down
+23:01:48 [ca2_44a] results already home; duplicate copies skipped
+23:01:51 bringing results, audits and run copies home
+23:02:18 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+23:02:18 refreshing the snapshot
+snapshot 455055114 (1 older removed)
+ into /d/PP/cell-place-memory-a0/results/ca2_44a_cloud/results (try 1)
+deleted neura-1
+23:07:45 deleted; billing stopped (snapshot kept for the next 'up')
+23:07:45 [ca2_44a] server gone; billing stopped
+23:07:46 [ca2_44a] job time 0.50 h, about 0.12 EUR at 0.2452 EUR/h

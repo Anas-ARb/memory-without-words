@@ -1,0 +1,5 @@
+00:21:17 [c2se_47c] begin: expected 85 min, hard limit 170 min (until 03:11)
+00:21:17 [c2se_47c] stage-a0 has uncommitted changes: refusing
+00:21:17 [c2se_47c] exit code 3 after 0 min: bringing results home and the server down
+00:21:18 [c2se_47c] server gone; billing stopped
+00:21:19 [c2se_47c] job time 0.00 h, about 0.00 EUR at 0.2452 EUR/h

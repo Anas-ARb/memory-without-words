@@ -1,0 +1,109 @@
+{
+ "seeds": {
+  "w1170_s117": {
+   "recruited": 0.633,
+   "strict": 0.917,
+   "L1_recruited": 0.504,
+   "L1_strict": 0.96,
+   "gain": 0.129,
+   "G2a": {
+    "bite": 0.993,
+    "danger": 1.039
+   },
+   "G2a_equals_L1": true,
+   "G2_L1": {
+    "bite": 0.993,
+    "danger": 1.039
+   },
+   "G2b_recall_state_on_no_cue": {
+    "bite": 1.247,
+    "danger": 1.484
+   },
+   "arrays_different_n": 20,
+   "arrays_different_other_than_cue_trials": []
+  },
+  "w1170_s119": {
+   "recruited": 0.671,
+   "strict": 0.901,
+   "L1_recruited": 0.538,
+   "L1_strict": 0.951,
+   "gain": 0.133,
+   "G2a": {
+    "bite": 0.891,
+    "danger": 0.81
+   },
+   "G2a_equals_L1": true,
+   "G2_L1": {
+    "bite": 0.891,
+    "danger": 0.81
+   },
+   "G2b_recall_state_on_no_cue": {
+    "bite": 1.182,
+    "danger": 1.217
+   },
+   "arrays_different_n": 20,
+   "arrays_different_other_than_cue_trials": []
+  },
+  "w1001_s128": {
+   "recruited": 0.786,
+   "strict": 0.876,
+   "L1_recruited": 0.658,
+   "L1_strict": 0.925,
+   "gain": 0.128,
+   "G2a": {
+    "bite": 0.67,
+    "danger": 0.976
+   },
+   "G2a_equals_L1": true,
+   "G2_L1": {
+    "bite": 0.67,
+    "danger": 0.976
+   },
+   "G2b_recall_state_on_no_cue": {
+    "bite": 0.764,
+    "danger": 1.066
+   },
+   "arrays_different_n": 20,
+   "arrays_different_other_than_cue_trials": []
+  },
+  "w1001_s127": {
+   "recruited": 0.678,
+   "strict": 0.883,
+   "L1_recruited": 0.523,
+   "L1_strict": 0.925,
+   "gain": 0.155,
+   "G2a": {
+    "bite": 0.815,
+    "danger": 0.871
+   },
+   "G2a_equals_L1": true,
+   "G2_L1": {
+    "bite": 0.815,
+    "danger": 0.871
+   },
+   "G2b_recall_state_on_no_cue": {
+    "bite": 1.352,
+    "danger": 1.387
+   },
+   "arrays_different_n": 20,
+   "arrays_different_other_than_cue_trials": []
+  },
+  "w1170_s120": "missing run"
+ },
+ "line_R": {
+  "seeds_meeting": 3,
+  "of": 4,
+  "pass": null
+ },
+ "G2a": {
+  "memory_seeds_le_1.25": 8,
+  "of": 8,
+  "all_equal_L1": true
+ },
+ "G2b_danger_median": 1.302,
+ "identity_ok": true,
+ "predictions": {
+  "P1_gain_ge_0.05_on_4_of_5": null,
+  "P2_G2b_danger_median_le_1.25": false
+ }
+}

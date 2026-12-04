@@ -1,0 +1,200 @@
+{
+ "G": {
+  "1.5": {
+   "w1170_s117": {
+    "gain": 0.194,
+    "strict": 0.82,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 1.391,
+     "danger": 2.207
+    }
+   },
+   "w1170_s119": {
+    "gain": 0.218,
+    "strict": 0.834,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 1.764,
+     "danger": 1.615
+    }
+   },
+   "w1001_s128": {
+    "gain": 0.214,
+    "strict": 0.813,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 1.107,
+     "danger": 1.345
+    }
+   },
+   "w1001_s127": {
+    "gain": 0.223,
+    "strict": 0.811,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 1.574,
+     "danger": 1.645
+    }
+   }
+  },
+  "1.25": {
+   "w1170_s117": {
+    "recruited": 0.633,
+    "L1_recruited": 0.504,
+    "gain": 0.129,
+    "strict": 0.917,
+    "G2a": {
+     "bite": 0.993,
+     "danger": 1.039
+    },
+    "G2a_equals_L1": true,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 1.247,
+     "danger": 1.484
+    },
+    "arrays_different_other_than_cue_trials": []
+   },
+   "w1170_s119": {
+    "recruited": 0.671,
+    "L1_recruited": 0.538,
+    "gain": 0.133,
+    "strict": 0.901,
+    "G2a": {
+     "bite": 0.891,
+     "danger": 0.81
+    },
+    "G2a_equals_L1": true,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 1.182,
+     "danger": 1.217
+    },
+    "arrays_different_other_than_cue_trials": []
+   },
+   "w1001_s128": {
+    "recruited": 0.786,
+    "L1_recruited": 0.658,
+    "gain": 0.128,
+    "strict": 0.876,
+    "G2a": {
+     "bite": 0.67,
+     "danger": 0.976
+    },
+    "G2a_equals_L1": true,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 0.764,
+     "danger": 1.066
+    },
+    "arrays_different_other_than_cue_trials": []
+   },
+   "w1001_s127": {
+    "recruited": 0.678,
+    "L1_recruited": 0.523,
+    "gain": 0.155,
+    "strict": 0.883,
+    "G2a": {
+     "bite": 0.815,
+     "danger": 0.871
+    },
+    "G2a_equals_L1": true,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 1.352,
+     "danger": 1.387
+    },
+    "arrays_different_other_than_cue_trials": []
+   },
+   "LINE_S": {
+    "seeds_meeting": [
+     "w1170_s117",
+     "w1170_s119",
+     "w1001_s127"
+    ],
+    "n": 3,
+    "of": 4,
+    "pass": true
+   }
+  },
+  "1.15": {
+   "w1170_s117": {
+    "recruited": 0.595,
+    "L1_recruited": 0.504,
+    "gain": 0.091,
+    "strict": 0.934,
+    "G2a": {
+     "bite": 0.993,
+     "danger": 1.039
+    },
+    "G2a_equals_L1": true,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 1.038,
+     "danger": 1.549
+    },
+    "arrays_different_other_than_cue_trials": []
+   },
+   "w1170_s119": {
+    "recruited": 0.631,
+    "L1_recruited": 0.538,
+    "gain": 0.093,
+    "strict": 0.927,
+    "G2a": {
+     "bite": 0.891,
+     "danger": 0.81
+    },
+    "G2a_equals_L1": true,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 0.993,
+     "danger": 0.873
+    },
+    "arrays_different_other_than_cue_trials": []
+   },
+   "w1001_s128": {
+    "recruited": 0.742,
+    "L1_recruited": 0.658,
+    "gain": 0.084,
+    "strict": 0.897,
+    "G2a": {
+     "bite": 0.67,
+     "danger": 0.976
+    },
+    "G2a_equals_L1": true,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 0.764,
+     "danger": 1.121
+    },
+    "arrays_different_other_than_cue_trials": []
+   },
+   "w1001_s127": {
+    "recruited": 0.65,
+    "L1_recruited": 0.523,
+    "gain": 0.127,
+    "strict": 0.905,
+    "G2a": {
+     "bite": 0.815,
+     "danger": 0.871
+    },
+    "G2a_equals_L1": true,
+    "G2b_recall_state_on_no_cue": {
+     "bite": 1.056,
+     "danger": 1.135
+    },
+    "arrays_different_other_than_cue_trials": []
+   },
+   "LINE_S": {
+    "seeds_meeting": [
+     "w1170_s117",
+     "w1170_s119",
+     "w1001_s128",
+     "w1001_s127"
+    ],
+    "n": 4,
+    "of": 4,
+    "pass": true
+   }
+  }
+ },
+ "predictions": {
+  "P1_some_G_passes_S": true,
+  "P2_gain125_ge_half_gain15": true,
+  "P3_strict125_ge_0.88_on_3of4": true
+ },
+ "passing_G": [
+  "1.25",
+  "1.15"
+ ]
+}

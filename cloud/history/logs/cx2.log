@@ -1,0 +1,23 @@
+16:14:25 [cx2] begin: expected 75 min, hard limit 150 min (until 18:44)
+preflight: smoke 1 passed in 134 s (10.6 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --world 1001 --days 5 --rp --iltd --cx --pc1
+preflight: smoke 2 passed in 124 s (10.6 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --s3norm-off --world 1001 --days 5 --rp --iltd --cx --pc1
+preflight: all 2 smoke(s) passed from a clean export of 6844946b398c05abacd1531d043d365611d2f534
+16:18:44 [cx2] preflight smokes passed from a clean export of 6844946b398c05abacd1531d043d365611d2f534
+HTTP 403: {
+ "error": {
+  "code": "resource_limit_exceeded",
+  "message": "shared core limit exceeded",
+  "details": {
+   "limits": [
+    {
+     "name": "server_shared_cores_limit"
+    }
+   ]
+  }
+ }
+}
+
+16:18:45 [cx2] up failed
+16:18:45 [cx2] exit code 2 after 4 min: bringing results home and the server down
+16:18:47 [cx2] server gone; billing stopped
+16:18:47 [cx2] job time 0.07 h, about 0.02 EUR at 0.2452 EUR/h

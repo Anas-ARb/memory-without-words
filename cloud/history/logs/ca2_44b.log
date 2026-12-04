@@ -1,0 +1,85 @@
+23:13:11 [ca2_44b] begin: expected 225 min, hard limit 450 min (until 06:43)
+created neura-1 138.201.189.55
+23:14:05 watchdog installed: active; token present
+23:14:07 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+23:16:15 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+23:16:15 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+23:16:19 [ca2_44b] server up; deadline written on the server
+ea0f908b716bdec2165d694b2caf1c43e4c6d19e
+manifest.json
+w1001.pkl
+w1170.pkl
+1
+23:17:36 [ca2_44b] ca2_44b running (commit ea0f908b716bdec2165d694b2caf1c43e4c6d19e)
+23:17:36 [ca2_44b] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 06:48 (1.90 EUR)
+FAILED: CA2 probes empty in the 5-day smoke
+23:18:52 [ca2_44b] pulled ca2_44b home into /d/PP/cell-place-memory-a0/results/ca2_44b_cloud/results (try 1)
+23:18:52 [ca2_44b] ca2_44b done
+23:18:52 [ca2_44b] exit code 0 after 5 min: bringing results home and the server down
+23:18:52 [ca2_44b] results already home; duplicate copies skipped
+23:18:55 bringing results, audits and run copies home
+23:19:13 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+23:19:13 refreshing the snapshot
+snapshot 455055249 (1 older removed)
+deleted neura-1
+23:20:33 deleted; billing stopped (snapshot kept for the next 'up')
+23:20:34 [ca2_44b] server gone; billing stopped
+23:20:34 [ca2_44b] job time 0.08 h, about 0.02 EUR at 0.2452 EUR/h
+23:22:04 [ca2_44b] begin: expected 225 min, hard limit 450 min (until 06:52)
+created neura-1 138.201.189.55
+23:23:21 watchdog installed: active; token present
+23:23:23 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+23:25:21 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+23:25:21 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+23:25:25 [ca2_44b] server up; deadline written on the server
+88dbfb628b02daccc1993827aeb8843410a5a5a1
+manifest.json
+w1001.pkl
+w1170.pkl
+1
+23:26:41 [ca2_44b] ca2_44b running (commit 88dbfb628b02daccc1993827aeb8843410a5a5a1)
+23:26:41 [ca2_44b] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 06:56 (1.90 EUR)
+FAILED: CA2 probes empty in the 5-day smoke
+23:27:56 [ca2_44b] pulled ca2_44b home into /d/PP/cell-place-memory-a0/results/ca2_44b_cloud/results (try 1)
+23:27:56 [ca2_44b] ca2_44b done
+23:27:56 [ca2_44b] exit code 0 after 5 min: bringing results home and the server down
+23:27:56 [ca2_44b] results already home; duplicate copies skipped
+23:27:59 bringing results, audits and run copies home
+23:28:11 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+23:28:12 refreshing the snapshot
+snapshot 455055298 (1 older removed)
+deleted neura-1
+23:29:57 deleted; billing stopped (snapshot kept for the next 'up')
+23:29:58 [ca2_44b] server gone; billing stopped
+23:29:58 [ca2_44b] job time 0.08 h, about 0.02 EUR at 0.2452 EUR/h
+23:31:26 [ca2_44b] begin: expected 225 min, hard limit 450 min (until 07:01)
+created neura-1 138.201.189.55
+23:33:09 watchdog installed: active; token present
+23:33:11 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+23:35:07 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+23:35:07 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+23:35:11 [ca2_44b] server up; deadline written on the server
+878c0efda4f4c4c5d37ca671057b067df0d87d46
+manifest.json
+w1001.pkl
+w1170.pkl
+1
+23:36:27 [ca2_44b] ca2_44b running (commit 878c0efda4f4c4c5d37ca671057b067df0d87d46)
+23:36:27 [ca2_44b] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 07:06 (1.90 EUR)
+23:58:13 [ca2_44b] projection after first units: finish about 01:34, about 0.54 EUR (cap 07:06; slowest unit 19.3 min)
+DONE: Item 44b wave finished (18 jobs)
+04:40:41 [ca2_44b] pulled ca2_44b home into /d/PP/cell-place-memory-a0/results/ca2_44b_cloud/results (try 1)
+04:40:41 [ca2_44b] ca2_44b done
+04:40:41 [ca2_44b] exit code 0 after 309 min: bringing results home and the server down
+04:40:41 [ca2_44b] results already home; duplicate copies skipped
+04:40:44 bringing results, audits and run copies home
+04:41:00 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+04:41:00 refreshing the snapshot
+snapshot 455125890 (1 older removed)
+deleted neura-1
+04:42:51 deleted; billing stopped (snapshot kept for the next 'up')
+04:42:52 [ca2_44b] server gone; billing stopped
+04:42:52 [ca2_44b] job time 5.15 h, about 1.26 EUR at 0.2452 EUR/h

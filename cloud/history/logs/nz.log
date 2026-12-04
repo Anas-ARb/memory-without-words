@@ -1,0 +1,36 @@
+22:47:51 [nz] begin: expected 90 min, hard limit 180 min (until 01:47)
+preflight: smoke 1 passed in 174 s (7.8 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g66 --s3norm-off --noise zig --world 1001 --days 5 --rp --iltd --cx --pc1
+preflight: smoke 2 passed in 204 s (5.7 GB free): --kind r6a --seed 115 --scale 0.01 --trigger d36a --cf g1 --s3norm-off --noise-seed 1 --world 1001 --days 5 --rp --iltd --cx --pc1
+preflight: ledger: unchanged within 5% (10,735,163 synapses, 723 MB live, 1041 MB in arrays)
+preflight: all 2 smoke(s) passed from a clean export of 734309775b7804cc03511e326fc5bf2957091da6
+22:54:27 [nz] preflight smokes passed from a clean export of 734309775b7804cc03511e326fc5bf2957091da6
+created neura-1 138.201.189.55
+22:55:10 watchdog installed: active; token present
+22:55:12 sending code, live brains and kept slots
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+22:57:34 PC manifest c412115fa5b17f04 / server manifest c412115fa5b17f04
+22:57:35 neura-1 ready at 138.201.189.55 (about 0.25 EUR an hour until 'down')
+22:57:39 [nz] server up; deadline written on the server
+734309775b7804cc03511e326fc5bf2957091da6
+manifest.json
+w1001.pkl
+w1.pkl
+w9003.pkl
+3
+22:59:25 [nz] NZ running (commit 734309775b7804cc03511e326fc5bf2957091da6)
+22:59:26 [nz] progress-aware limit on: units 5 per job, stall floor 10 min, money cap 06:47 (2.0 EUR)
+23:03:54 [nz] projection after first units: finish about 23:20, about 0.18 EUR (cap 06:47; slowest unit 3.4 min)
+DONE: NZ finished
+23:51:06 [nz] NZ home in /d/PP/cell-place-memory-a0/results/nz_cloud
+23:51:06 [nz] NZ done
+23:51:06 [nz] exit code 0 after 63 min: bringing results home and the server down
+23:51:54 [nz] NZ home in /d/PP/cell-place-memory-a0/results/nz_cloud
+23:53:05 [nz] full results tree home in /d/PP/cell-place-memory-a0/results/nz_cloud/full
+23:53:08 bringing results, audits and run copies home
+23:53:27 home: latency-lab/_cloud (results, audits, specs, server WORKLOG) and D:/PP/neura-runs/cloud (run copies)
+23:53:28 refreshing the snapshot
+snapshot 452981116 (1 older removed)
+deleted neura-1
+23:54:16 deleted; billing stopped (snapshot kept for the next 'up')
+23:54:16 [nz] server gone; billing stopped
+23:54:17 [nz] job time 1.05 h, about 0.26 EUR at 0.2452 EUR/h
