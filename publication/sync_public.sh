@@ -19,14 +19,10 @@ rm -rf "$T/publication/private" "$T/docs/backlog" "$T/publication/public_overlay
 cp -r "$REPO/publication/public_overlay/." "$T/"
 mv "$T/gitignore.public" "$T/.gitignore"
 mkdir -p "$T/results/worlds" && cp "$REPO/results/worlds/"* "$T/results/worlds/"
-# scans (refuse on any hit). Each scan runs on its own and its OUTPUT is checked (security review 5 Dec: piping into
-# "grep -q" under pipefail fails open, because the early exit makes the first grep die on SIGPIPE).
-hits=$(grep -rIlE "[A-Za-z0-9._%+-]+@(gmail|outlook|hotmail|yahoo|icloud)\.[a-z]+" "$T" || true)
-[ -z "$hits" ] || { echo "email address found, refusing:"; echo "$hits"; exit 4; }
-hits=$(grep -rIlE "(sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|xox[bp]-|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY)" "$T" || true)
-[ -z "$hits" ] || { echo "key-like string found, refusing:"; echo "$hits"; exit 4; }
-hits=$(find "$T" \( -iname ".env*" -o -iname "*.pem" -o -iname "*secret*" \) -print)
-[ -z "$hits" ] || { echo "secret-looking file found, refusing:"; echo "$hits"; exit 4; }
+# Leak check (owner 5 Dec: multiple checks before any push): the 5-layer scan of publication/leak_check.sh on the
+# whole public copy; any finding refuses the sync before the public tree is touched. (Its scans check their own output:
+# the 5 Dec security review found that piping into "grep -q" under pipefail fails open.)
+bash "$REPO/publication/leak_check.sh" "$T" || { echo "sync refused by the leak check (nothing changed in $PUB)"; rm -rf "$T"; exit 4; }
 # replace the public tree (keep its .git)
 find "$PUB" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
 cp -r "$T/." "$PUB/"
